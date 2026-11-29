@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ग्रह तक्ता व राशी प्रवेश — वैदिक कालचक्र कुंडली</title><meta name="description" content="कोणत्याही तारखेला ग्रह कुठे असतील, कधी राशी बदलतील आणि कधी वक्री होतील ते पाहा.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>.f{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}.f label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:2px}
+select,input{font:inherit;padding:6px 8px;border:1px solid var(--gold);border-radius:6px;background:var(--bg);color:var(--ink)}input[type=number]{width:90px}input[type=checkbox]{width:auto}
+button{font:inherit;cursor:pointer;padding:8px 14px;border-radius:8px;border:2px solid var(--gold);background:var(--btn);color:var(--btnt);font-weight:700}button.s{background:var(--card);color:var(--ink)}
+.pk{display:inline-flex;align-items:center;gap:4px;margin-right:10px;font-size:14px}td.c2{background:rgba(199,154,58,.28);font-weight:700}main{max-width:1100px}</style></head><body>
+<nav><b><a href="index.html" style="text-decoration:none">ॐ कालचक्र</a></b><a href="guide.html">मार्गदर्शक</a><a href="ephemeris.html" class="on">ग्रह तक्ता</a><a href="grah.html">नवग्रह</a><a href="rashi.html">राशी-नक्षत्र</a><a href="about.html">आमच्याबद्दल</a><a href="contact.html">संपर्क</a><a class="btn" href="app/">अ‍ॅप उघडा</a></nav>
+<div class="ph"><h1>ग्रह तक्ता व राशी प्रवेश</h1><p>कोणत्याही दिवशी ग्रह कुठे असतील आणि कधी बदलतील</p></div>
+<main>
+<h2>१. दिनांकानुसार ग्रह तक्ता</h2>
+<div class="card f"><label>शहर (लग्नासाठी)<select id="city"></select></label><label>सुरुवात दिनांक<input type="date" id="sd" min="1900-01-01" max="2100-12-31"></label><label>वेळ (IST)<input type="time" id="st" value="06:00"></label>
+<label>अंतर<select id="iv"><option value="1">दररोज</option><option value="7">दर ७ दिवस</option><option value="15">दर १५ दिवस</option><option value="30">दर ३० दिवस</option></select></label><label>ओळी<input type="number" id="cn" value="31" min="1" max="400"></label>
+<button id="go1">तक्ता दाखवा</button><button class="s" id="csv">CSV डाउनलोड</button></div>
+<div class="tw" id="o1"><p class="mut">वरील "तक्ता दाखवा" दाबा.</p></div>
+<h2>२. राशी प्रवेश आणि वक्री-मार्गी शोधक</h2>
+<div class="card"><div class="f"><label>सुरुवात दिनांक<input type="date" id="sd2" min="1900-01-01" max="2100-12-31"></label><label>किती वर्षे (१–५)<input type="number" id="yr" value="1" min="0.25" max="5" step="0.25"></label><button id="go2">शोधा</button></div>
+<p style="margin:10px 0 0" id="pks"></p></div>
+<div class="tw" id="o2"></div>
+<p class="mut">टीप: गणना अंदाजे आहे (सुमारे १–२ कला). प्रवेश आणि वक्री-मार्गीच्या वेळा काही मिनिटे ते तास चुकू शकतात. महत्त्वाच्या निर्णयांसाठी प्रमाणित पंचांग पडताळा. वैध श्रेणी: १९००–२१००.</p>
+</main>
+<footer><a href="guide.html">मार्गदर्शक</a><a href="privacy.html">गोपनीयता</a><a href="contact.html">संपर्क</a><br>ॐ वैदिक कालचक्र कुंडली · ही गणना माहितीसाठी आहे, भविष्यकथनासाठी नाही.</footer>
+<script src="kundali.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+CITIES.forEach((c,i)=>$("city").add(new Option(c[0],i)));
+const nw=new Date(Date.now()+330*6e4),today=nw.getUTCFullYear()+"-"+p2(nw.getUTCMonth()+1)+"-"+p2(nw.getUTCDate());$("sd").value=today;$("sd2").value=today;
+$("pks").innerHTML="ग्रह: "+PL.map(p=>`<label class="pk"><input type="checkbox" class="pk" value="${p[0]}"${p[0]=="mo"?"":" checked"}>${p[1]}</label>`).join("");
+let rows1=[];
+$("go1").onclick=()=>{
+ const[y,m,d]=$("sd").value.split("-").map(Number),[h,mi]=$("st").value.split(":").map(Number);
+ if(!y){$("o1").innerHTML="<p>कृपया दिनांक निवडा.</p>";return}
+ const c=CITIES[$("city").value],iv=+$("iv").value,cn=Math.min(400,Math.max(1,+$("cn").value||1));
+ let html='<table><tr><th>दिनांक (IST)</th>'+PL.map(p=>`<th>${p[1]}</th>`).join("")+'<th>लग्न</th></tr>',prev=null;
+ rows1=[["दिनांक",...PL.map(p=>p[1]),"लग्न"]];
+ for(let i=0;i<cn;i++){const jd=jdOf(y,m,d+i*iv,h||0,mi||0),s=sid(jd),r=retro(jd),lg=mod(asc(jd,c[1],c[2])-ayan(jd)),ds=fmtDate(jd);
+  const cells=[...PL.map(([k])=>[s[k],r[k]]),[lg,false]],sg=cells.map(([x])=>info(x).s);
+  html+=`<tr><td>${ds}</td>`+cells.map(([x,rt],j)=>{const q=info(x);return `<td${prev&&prev[j]!=q.s?' class="c2"':""}>${RS[q.s]} ${dm(q.d)}${rt?" ↺":""}</td>`}).join("")+"</tr>";
+  rows1.push([ds,...cells.map(([x,rt])=>{const q=info(x);return RS[q.s]+" "+dm(q.d)+(rt?" (वक्री)":"")})]);prev=sg}
+ $("o1").innerHTML=html+'</table><p class="mut">रंगीत खाना = मागील ओळीपेक्षा राशी बदलली. ↺ = वक्री.</p>'};
+$("csv").onclick=()=>{if(!rows1.length){$("go1").click()}
+ const t="\ufeff"+rows1.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(",")).join("\n"),a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([t],{type:"text/csv;charset=utf-8"}));a.download="grah-takta.csv";document.body.appendChild(a);a.click();a.remove()};
+function bis(a,b,k,ty){const f=j=>ty?retro(j)[k]:Math.floor(sid(j)[k]/30),v=f(a);for(let i=0;i<14;i++){const m=(a+b)/2;if(f(m)==v)a=m;else b=m}return(a+b)/2}
+$("go2").onclick=()=>{
+ const[y,m,d]=$("sd2").value.split("-").map(Number);if(!y){$("o2").innerHTML="<p>कृपया दिनांक निवडा.</p>";return}
+ const yrs=Math.min(5,Math.max(.25,+$("yr").value||1)),sel=[...document.querySelectorAll("input.pk:checked")].map(x=>x.value);
+ if(!sel.length){$("o2").innerHTML="<p>किमान एक ग्रह निवडा.</p>";return}
+ $("o2").innerHTML="<p>गणना सुरू आहे…</p>";
+ setTimeout(()=>{
+  const j0=jdOf(y,m,d,0,0),j1=j0+yrs*365.25,st=jd=>{const s=sid(jd),r=retro(jd),o={};for(const k of sel)o[k]=[Math.floor(s[k]/30),r[k]];return o};
+  let ev=[],a=j0,sa=st(a);
+  for(let t=j0+.25;t<=j1;t+=.25){const sb=st(t);
+   for(const k of sel){const[s1,r1]=sa[k],[s2,r2]=sb[k];
+    if(s1!=s2)ev.push([bis(a,t,k,0),k,"ing",s2]);
+    if(r1!=r2&&k!="ra"&&k!="ke")ev.push([bis(a,t,k,1),k,r2?"vak":"mar",s2])}
+   sa=sb;a=t}
+  ev.sort((p,q)=>p[0]-q[0]);const nm=Object.fromEntries(PL.map(p=>[p[0],p[1]]));
+  const tx={ing:"राशी प्रवेश",vak:"वक्री होतो",mar:"मार्गी होतो"};
+  const rows=ev.slice(0,800).map(([jd,k,t,s2])=>{const q=info(sid(jd)[k]);return `<tr><td>${fmtDate(jd)}</td><td>${nm[k]}</td><td>${tx[t]}</td><td>${t=="ing"?"→ "+RS[s2]:RS[q.s]+" "+dm(q.d)}</td></tr>`}).join("");
+  $("o2").innerHTML=ev.length?`<table><tr><th>दिनांक व वेळ (IST)</th><th>ग्रह</th><th>घटना</th><th>राशी / अंश</th></tr>${rows}</table>`+(ev.length>800?"<p class='mut'>पहिल्या ८०० घटना दाखवल्या आहेत.</p>":""):"<p>या कालावधीत कोणतीही घटना सापडली नाही.</p>"},30)};
+</script></body></html>
