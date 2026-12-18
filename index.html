@@ -1,79 +1,696 @@
 <!DOCTYPE html>
 <html lang="mr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>वैदिक कालचक्र कुंडली — काळाचा अनुभव</title>
-<meta name="description" content="१९५० ते २०५० पर्यंत कोणत्याही दिवशी ग्रह आणि लग्न कुठे असेल ते पाहा. निरयण लाहिरी अयनांश.">
+<title>ज्योतिष संकेत</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
---bg:#f6ecd3;--card:#fbf3de;--ink:#3b2410;--mut:#7a5a3a;--hd:#6e1418;--hd2:#3d080b;--gold:#c79a3a;--btn:#6e1418;--btnt:#fbe7b0;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a120d;--card:#271b13;--ink:#f1e2c4;--mut:#c2a77d;--hd:#5a1014;--hd2:#2a0608;--btn:#c79a3a;--btnt:#2a1606;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1a120d;--card:#271b13;--ink:#f1e2c4;--mut:#c2a77d;--hd:#5a1014;--hd2:#2a0608;--btn:#c79a3a;--btnt:#2a1606;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif Devanagari",Georgia,serif;line-height:1.65;font-size:16px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd2);z-index:30}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hd2);color:#f7dfa0;display:flex;align-items:center;gap:16px;padding:10px 18px;border-bottom:2px solid var(--gold)}
-nav b{font-size:18px;margin-right:auto}nav a{color:#f1e2c4;text-decoration:none;font-size:14px}nav a:hover{color:#fff}
-.btn{display:inline-block;background:var(--btn);color:var(--btnt);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;border:2px solid var(--gold)}
-.btn.alt{background:transparent;color:#f7dfa0}
-.hero{background:radial-gradient(circle at 70% 40%,var(--hd) 0,var(--hd2) 70%);color:#f7dfa0;padding:56px 20px 64px}
-.in{max-width:1080px;margin:0 auto}.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
-.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.2;margin:0 0 12px}.hero p{color:#f1e2c4;font-size:18px;margin:0 0 22px}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px}.om{font-size:44px;line-height:1}
-.wheel{width:100%;max-width:380px;margin:0 auto;display:block}
-.ring{transform-origin:200px 200px;animation:sp 60s linear infinite}.o1{transform-origin:200px 200px;animation:sp 14s linear infinite}.o2{transform-origin:200px 200px;animation:sp 26s linear infinite reverse}.o3{transform-origin:200px 200px;animation:sp 40s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.ring,.o1,.o2,.o3{animation:none}}
-section{padding:54px 20px}section h2{text-align:center;color:var(--hd);font-size:clamp(22px,3.6vw,32px);margin:0 0 8px}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) section h2{color:#f7dfa0}}
-.sub{text-align:center;color:var(--mut);margin:0 auto 30px;max-width:640px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.c{background:var(--card);border:1.5px solid var(--gold);border-radius:10px;padding:18px;box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 4px var(--gold)}
-.c h3{margin:0 0 6px;font-size:17px}.c .i{font-size:28px}.c p{margin:0;color:var(--mut);font-size:15px}
-.alt-bg{background:var(--card);border-block:1px solid var(--gold)}
-.st{counter-reset:s;display:grid;gap:14px;max-width:720px;margin:0 auto}.st div{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
-.st div::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--btn);color:var(--btnt);display:grid;place-items:center;font-weight:700}
-details{background:var(--card);border:1px solid var(--gold);border-radius:8px;padding:12px 16px;margin:0 auto 10px;max-width:720px}summary{cursor:pointer;font-weight:700}details p{margin:8px 0 0;color:var(--mut)}
-.cta{text-align:center;background:linear-gradient(var(--hd),var(--hd2));color:#f7dfa0}.cta p{color:#f1e2c4}
-footer{text-align:center;padding:22px;color:var(--mut);font-size:13px}
-@media(max-width:760px){.hero .in{grid-template-columns:1fr}nav{flex-wrap:wrap}nav a.h{font-size:13px}}
-</style></head><body>
-<nav><b>ॐ कालचक्र</b><a class="h" href="guide.html">मार्गदर्शक</a><a class="h" href="ephemeris.html">ग्रह तक्ता</a><a class="h" href="grah.html">नवग्रह</a><a class="h" href="rashi.html">राशी-नक्षत्र</a><a class="h" href="about.html">आमच्याबद्दल</a><a class="h" href="contact.html">संपर्क</a><a class="btn" style="padding:6px 14px;font-size:14px" href="app/">अ‍ॅप उघडा</a></nav>
-<header class="hero"><div class="in"><div>
-<div class="om">ॐ</div>
-<h1>मुहूर्ताचा नाही, तर कालचक्राचा अनुभव</h1>
-<p>कोणतीही तारीख निवडा किंवा स्लायडर हलवा, आणि नऊ ग्रह व लग्न कुंडलीत कसे फिरतात ते प्रत्यक्ष पाहा. १९५० ते २०५०, १४ शहरे, निरयण लाहिरी अयनांश.</p>
-<div class="acts"><a class="btn" href="app/">▶ टाईम-लॅप्स सुरू करा</a><a class="btn alt" href="#get">फोनवर मिळवा</a></div></div>
-<svg class="wheel" viewBox="0 0 400 400" role="img" aria-label="फिरते राशीचक्र">
-<circle cx="200" cy="200" r="190" fill="none" stroke="#c79a3a" stroke-width="3"/><circle cx="200" cy="200" r="150" fill="none" stroke="#c79a3a" stroke-width="1.5"/>
-<g class="ring" stroke="#c79a3a" stroke-width="1.5"><path d="M200 10V50M200 350V390M10 200H50M350 200H390M65 65L93 93M307 307L335 335M335 65L307 93M93 307L65 335M105 20L118 55M295 380L282 345M380 105L345 118M20 295L55 282"/></g>
-<rect x="110" y="110" width="180" height="180" fill="none" stroke="#f7dfa0" stroke-width="2"/><path d="M110 110L290 290M290 110L110 290M200 110L290 200L200 290L110 200Z" fill="none" stroke="#f7dfa0" stroke-width="1.5"/>
-<g class="o1"><circle cx="200" cy="40" r="13" fill="#e08a1a"/></g><g class="o2"><circle cx="200" cy="62" r="11" fill="#6f8aa8"/></g><g class="o3"><circle cx="200" cy="350" r="12" fill="#3a4f9a"/></g><g class="o1"><circle cx="360" cy="200" r="10" fill="#c0281c"/></g><g class="o2"><circle cx="40" cy="200" r="12" fill="#c9961a"/></g>
-<circle cx="200" cy="200" r="16" fill="#b3121f" stroke="#f7dfa0" stroke-width="2"/><text x="200" y="206" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">ल</text></svg>
-</div></header>
+--bg:#f3e6c6;--card:#fbf3de;--ink:#3b2410;--mut:#7a5a3a;--hd:#6e1418;--hd2:#4a0c10;--gold:#c79a3a;--line:#8a5a1c;--ok:#1a7a3a;--bad:#c0281c;--btn:#fff6dd;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1510;--card:#2b1f16;--ink:#f1e2c4;--mut:#c2a77d;--hd:#5a1014;--hd2:#35080b;--gold:#c79a3a;--line:#c79a3a;--ok:#5fd08a;--bad:#ff7a6b;--btn:#3a2a1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1510;--card:#2b1f16;--ink:#f1e2c4;--mut:#c2a77d;--hd:#5a1014;--hd2:#35080b;--gold:#c79a3a;--line:#c79a3a;--ok:#5fd08a;--bad:#ff7a6b;--btn:#3a2a1c;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Serif Devanagari",Georgia,serif;font-size:14px}
+header{background:linear-gradient(var(--hd),var(--hd2));color:#f7dfa0;text-align:center;padding:10px 12px;border-bottom:3px solid var(--gold)}
+header h1{margin:0;font-size:clamp(28px,6vw,48px);letter-spacing:1px}header p{margin:2px 0 0;font-size:13px;color:#f1e2c4}
+.wrap{max-width:1250px;margin:0 auto;padding:10px;display:grid;gap:10px}
+.card{background:var(--card);border:1.5px solid var(--gold);border-radius:8px;padding:10px}
+.card h3{margin:0 0 6px;font-size:15px;color:var(--hd)}
+:root[data-theme="dark"] .card h3{color:#f7dfa0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .card h3{color:#f7dfa0}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.ctl label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:2px}
+select,input[type=number]{font:inherit;padding:5px 6px;border:1px solid var(--line);border-radius:5px;background:var(--btn);color:var(--ink);width:auto}
+input[type=number]{width:80px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--btn);color:var(--ink);border-radius:6px;padding:7px 12px}
+button.go{background:#1a6b36;color:#fff;border-color:#0f4d25}button.now{background:#1f5fa8;color:#fff;border-color:#164a85}
+button.on{background:var(--gold);color:#2a1606;font-weight:700}
+.sl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.sl input[type=range]{width:100%;accent-color:#b8892b}.sl .r{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+main{display:grid;grid-template-columns:minmax(230px,1fr) minmax(300px,1.7fr) minmax(230px,1fr);gap:10px;align-items:start}
+.pl{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed var(--gold)}
+.dot{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+.pl .t{flex:1;line-height:1.25}.pl small{color:var(--mut)}
+.m{color:var(--ok);font-weight:700}.v{color:var(--bad);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{padding:4px 3px;border-bottom:1px solid var(--gold);text-align:left}th{color:var(--mut)}
+.info div{display:flex;justify-content:space-between;gap:8px;padding:2px 0;font-size:13px}.info span:first-child{color:var(--mut)}
+svg.k{width:100%;max-width:560px;display:block;margin:0 auto}
+svg.k text{font-family:inherit}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.big{font-size:18px;font-weight:700;color:var(--hd)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .big{color:#f7dfa0}}
+@media(max-width:900px){main{grid-template-columns:1fr}#c{order:-1}.sl{grid-template-columns:1fr}}
+header{position:relative}.om{position:absolute;left:14px;top:4px;font-size:42px;color:#f7dfa0;text-shadow:0 0 10px #c79a3a}.om.rt{left:auto;right:14px;font-size:34px;top:10px}
+.card{box-shadow:inset 0 0 0 3px var(--card),inset 0 0 0 4.5px var(--gold),0 2px 8px rgba(0,0,0,.18)}
+.card h3::before{content:"✦ ";color:var(--gold)}.card h3::after{content:" ✦";color:var(--gold)}
+body{background-image:radial-gradient(circle at 50% 0,rgba(199,154,58,.18),transparent 60%)}
+.orb{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:18px;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.7),transparent 42%),var(--c);box-shadow:0 0 14px var(--c),inset -6px -8px 12px rgba(0,0,0,.35);position:relative}
+.orb.ring::after{content:"";position:absolute;width:78px;height:20px;border:3px solid #d9b45a;border-radius:50%;transform:rotate(-18deg)}
+.ng{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}.ngi{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:90px;text-align:center}.ngi small{color:var(--mut);font-size:11px}
+.ap{display:flex;gap:6px;margin-top:6px}
+.ic{width:32px;height:32px;flex:none}.ic2{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 4px;border-radius:50%;background:var(--card);border:2px solid var(--gold);box-shadow:0 2px 8px #0006}#indB ul{margin:6px 0 0;padding-left:18px}#indB li{margin:3px 0;font-size:13.5px}
+input[type=date],input[type=time]{font:inherit;padding:5px 6px;border:1px solid var(--line);border-radius:5px;background:var(--btn);color:var(--ink)}#bOut table{width:100%;border-collapse:collapse;font-size:12.5px}#bOut th,#bOut td{border-bottom:1px solid var(--gold);padding:4px;text-align:left;vertical-align:top}
+.tabs{display:flex;gap:6px;align-items:center;flex-wrap:wrap;border-bottom:2px solid var(--gold);padding-bottom:0}.tabs button{padding:10px 18px;border-radius:8px 8px 0 0;font-weight:700;border-bottom:none}.tabs button.on{background:var(--gold);color:#2a1606}.tabs .lg{font-size:13px;padding-bottom:4px}
+.topbar{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#2a0608;color:#f7dfa0;position:sticky;top:0;z-index:30;border-bottom:1px solid #c79a3a}.topbar .lg{color:#f7dfa0;font-size:13px}.topbar button{padding:6px 14px}
+#paneHome{min-height:calc(100vh - 52px);flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px 16px 40px;color:#f7dfa0;background:radial-gradient(circle at 50% 18%,#7d1a1f 0,#3d080b 62%,#240406 100%);background-image:radial-gradient(circle at 50% 18%,#7d1a1f 0,#3d080b 62%,#240406 100%),radial-gradient(circle at 1px 1px,#f7dfa044 1px,transparent 0);background-size:auto,26px 26px}
+.hero{text-align:center}.hom{font-size:clamp(50px,10vw,84px);line-height:1;text-shadow:0 0 22px #c79a3a}.hh{font-size:clamp(44px,11vw,88px);margin:0;letter-spacing:2px;color:#f7dfa0;text-shadow:0 0 18px #c79a3a88}.hs{margin:6px 0 0;font-size:clamp(14px,2.6vw,18px);color:#f1e2c4}
+.hpl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}.hpl svg{width:44px;height:44px;filter:drop-shadow(0 0 6px #c79a3a99)}
+.hcards{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;width:100%;max-width:900px}
+.hc{flex:1 1 280px;max-width:420px;background:rgba(251,243,222,.08);border:2px solid #c79a3a;border-radius:14px;color:#f7dfa0;padding:20px;text-align:left;display:flex;flex-direction:column;gap:8px;cursor:pointer;font:inherit}.hc:hover{background:rgba(251,243,222,.18)}.hc b{font-size:22px}.hc span{color:#f1e2c4;font-size:14px;font-weight:400}
+#cardH{background:transparent;border:2px solid #c79a3a;color:#f7dfa0;border-radius:24px;padding:9px 26px;cursor:pointer;font:inherit}#cardH:hover{background:rgba(251,243,222,.14)}
+</style><meta name="theme-color" content="#4a0c10"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}button,select{min-height:40px}input[type=range]{height:32px}@media(max-width:600px){.wrap{padding:6px}.ctl label{flex:1 1 30%}}</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#3d080b"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="g-su" viewBox="-12 -12 24 24"><path d="M0-12V-8M0 8V12M-12 0H-8M8 0H12M-8.5-8.5L-6-6M6 6L8.5 8.5M8.5-8.5L6-6M-6 6L-8.5 8.5" stroke="#e08a1a" stroke-width="1.7"/><circle r="6" fill="#ffb02e" stroke="#c76b00"/></symbol>
+<symbol id="g-mo" viewBox="-12 -12 24 24"><path d="M4-10A10 10 0 1 0 4 10A7.5 7.5 0 1 1 4-10Z" fill="#e8eef7" stroke="#6f8aa8" stroke-width="1.2"/><circle cx="7" cy="-6" r="1" fill="#6f8aa8"/><circle cx="9" cy="2" r=".8" fill="#6f8aa8"/></symbol>
+<symbol id="g-ma" viewBox="-12 -12 24 24"><circle r="6.5" fill="#d6361f" stroke="#8a1a0e"/><path d="M-10 10L8-8" stroke="#4a2b12" stroke-width="1.7"/><path d="M11-11L4-9 9-4Z" fill="#4a2b12"/></symbol>
+<symbol id="g-me" viewBox="-12 -12 24 24"><circle cy="-1" r="5" fill="#2e9b5a" stroke="#1a6b3a"/><path d="M-4-8A4 4 0 0 0 4-8" stroke="#1a6b3a" fill="none" stroke-width="1.6"/><path d="M0 4V11M-3 8H3" stroke="#1a6b3a" stroke-width="1.6"/></symbol>
+<symbol id="g-ju" viewBox="-12 -12 24 24"><circle r="7.5" fill="#e6b422" stroke="#a87a00"/><path d="M-6.5-3H6.5M-7 .5H7M-6 4H6" stroke="#b8860b" stroke-width="1.1"/><path d="M-3-9L0-12 3-9" stroke="#a87a00" fill="none" stroke-width="1.3"/></symbol>
+<symbol id="g-ve" viewBox="-12 -12 24 24"><circle r="7.5" fill="#fdf1f8" stroke="#b8559f" stroke-width="1.3"/><path d="M0-5.5L1.4-1.4 5.5 0 1.4 1.4 0 5.5-1.4 1.4-5.5 0-1.4-1.4Z" fill="#b8559f"/></symbol>
+<symbol id="g-sa" viewBox="-12 -12 24 24"><circle r="6" fill="#3a4f9a" stroke="#1d2a66"/><ellipse rx="11" ry="3.3" fill="none" stroke="#8a95d6" stroke-width="1.6" transform="rotate(-20)"/></symbol>
+<symbol id="g-ra" viewBox="-12 -12 24 24"><path d="M-8 9C-10-2-4-10 1-10C7-10 10-3 7 3C6 6 3 9 0 9Z" fill="#3b3b4c" stroke="#111"/><circle cx="2.5" cy="-3.5" r="1.4" fill="#ffd54a"/><path d="M6 3L11 5M6 3L10 1" stroke="#c0281c" stroke-width="1.1"/></symbol>
+<symbol id="g-ke" viewBox="-12 -12 24 24"><circle cx="4" cy="-4" r="4.6" fill="#8a5a3a" stroke="#4a2c14"/><path d="M1-1L-10 10M2 1L-7 11M-1-2L-11 6" stroke="#8a5a3a" stroke-width="1.5" fill="none"/></symbol><symbol id="g-ur" viewBox="-12 -12 24 24"><ellipse rx="2.8" ry="11" fill="none" stroke="#7fe0e0" stroke-width="1.3" transform="rotate(15)"/><circle r="5.8" fill="#37c2c2" stroke="#1d7f7f"/><circle cx="0" cy="0" r="1.6" fill="#e6ffff"/></symbol><symbol id="g-ne" viewBox="-12 -12 24 24"><circle r="7" fill="#3f6fd6" stroke="#1f3f94"/><path d="M-4-8V-3Q-4 0 0 0Q4 0 4-3V-8M0 0V8.5M-3 6.5H3M0-8V0" stroke="#d6e2ff" stroke-width="1.3" fill="none"/></symbol></defs></svg>
 
-<section id="features"><div class="in"><h2>काय काय पाहता येते</h2><p class="sub">पंचांग उघडून हिशेब करण्याऐवजी, काळ पुढे-मागे सरकवून ग्रहांची चाल अनुभवा.</p>
-<div class="grid">
-<div class="c"><div class="i">🎚️</div><h3>दोन स्लायडर</h3><p>दिनांक स्लायडर १९५० ते २०५० आणि वेळ स्लायडर ५ मिनिटांच्या पायरीने.</p></div>
-<div class="c"><div class="i">⏯️</div><h3>टाईम-लॅप्स</h3><p>प्ले दाबा. गती १ तास ते १ आठवडा प्रति टिक निवडा.</p></div>
-<div class="c"><div class="i">🧭</div><h3>उत्तर भारतीय कुंडली</h3><p>नऊ ग्रह आणि लग्न चिन्ह. दोन दृश्य पद्धती: लग्न फिरते किंवा राशी फिरतात.</p></div>
-<div class="c"><div class="i">↺</div><h3>मार्गी / वक्री</h3><p>प्रत्येक ग्रहाची स्थिती, राशी, अंश, नक्षत्र आणि चरण तक्त्यात.</p></div>
-<div class="c"><div class="i">🌅</div><h3>सूर्योदय / सूर्यास्त</h3><p>निवडलेल्या दिवसाचे पुण्यातील वेळ आणि अयनांशाची माहिती.</p></div>
-<div class="c"><div class="i">📅</div><h3>ग्रह तक्ता व राशी प्रवेश</h3><p>कोणत्याही तारखेपासून दिवसागणिक ग्रहस्थिती, राशी प्रवेश आणि वक्री-मार्गी तारखा. CSV डाउनलोड.</p></div>
-<div class="c"><div class="i">📱</div><h3>मोबाइल अ‍ॅप</h3><p>फोनवर होम स्क्रीनवर जोडा किंवा Android APK बनवा. ऑफलाइन चालते.</p></div>
-</div></div></section>
+<div class="topbar"><button id="bBack" style="display:none" data-t="back">← मागे</button><span style="flex:1"></span><label class="lg">🌐 <select id="lang"><option value="mr">मराठी</option><option value="hi">हिन्दी</option><option value="en">English</option></select></label></div>
+<div id="paneHome" style="display:flex"><div class="hero"><div class="hom">ॐ</div><h1 class="hh" data-t="title">ज्योतिष संकेत</h1><p class="hs" data-t="homeSub"></p><div class="hpl"><svg viewBox="-12 -12 24 24"><use href="#g-su"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-mo"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-ma"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-me"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-ju"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-ve"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-sa"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-ra"/></svg><svg viewBox="-12 -12 24 24"><use href="#g-ke"/></svg></div></div>
+<div class="hcards"><button class="hc" id="cardA"><svg viewBox="-20 -20 40 40" width="46" height="46"><circle r="17" fill="none" stroke="#c79a3a" stroke-width="2"/><circle r="11" fill="none" stroke="#c79a3a" stroke-width="1"/><path d="M0-17V17M-17 0H17M-12-12L12 12M12-12L-12 12" stroke="#c79a3a" stroke-width=".8"/><circle cx="0" cy="-17" r="2.5" fill="#f7dfa0"/><circle cx="12" cy="12" r="2" fill="#e08a1a"/></svg><b data-t="tabA">कालचक्र कुंडली</b><span data-t="cardAd"></span></button>
+<button class="hc" id="cardB"><svg viewBox="-20 -20 40 40" width="46" height="46"><rect x="-17" y="-17" width="34" height="34" fill="none" stroke="#c79a3a" stroke-width="2"/><path d="M-17-17L17 17M17-17L-17 17M0-17L17 0L0 17L-17 0Z" fill="none" stroke="#c79a3a" stroke-width="1"/><circle r="3" fill="#b3121f" stroke="#f7dfa0"/></svg><b data-t="tabB">जन्म कुंडली</b><span data-t="cardBd"></span></button></div>
+<button id="cardH" data-t="helpB"></button></div>
+<header id="hdr" style="display:none"><span class="om">ॐ</span><span class="om rt">❖</span><h1 data-t="title">ज्योतिष संकेत</h1></header>
+<div class="wrap">
+<div id="paneA" style="display:none">
+<p data-t="tag" style="text-align:center;margin:2px 0 0;color:var(--mut);font-size:13px">मुहूर्ताचा नाही, तर कालचक्राचा अनुभव… · १९२६–२१२६</p>
+<section class="card"><div class="ctl">
+<label><span data-t="lblY">वर्ष</span><input type="number" id="fy" min="1926" max="2125"></label>
+<label><span data-t="lblM">महिना</span><select id="fm"></select></label>
+<label><span data-t="lblD">दिवस</span><select id="fd"></select></label>
+<label><span data-t="lblH">तास</span><select id="fh"></select></label>
+<label><span data-t="lblI">मिनिटे</span><select id="fi"></select></label>
+<label><span data-t="city">शहर</span><select id="city"></select></label>
+<button class="go" id="apply" data-t="apply">✔ लागू करा</button><button class="now" id="now" data-t="now">⟳ आत्ताची वेळ</button>
+<span style="flex:1"></span>
+<div><div style="font-size:12px;color:var(--mut);margin-bottom:2px" data-t="view">दृश्य पद्धती</div><button id="m1" class="on" data-t="m1">लग्न प्रत्यक्ष फिरते</button> <button id="m2" data-t="m2">पारंपरिक चक्र (राशी फिरतात)</button></div>
+</div></section>
+<section class="card sl">
+<div><b data-t="scC">शतक स्केल:</b> <span id="dl"></span><input type="range" id="dr" min="0" max="73050" value="0"><div class="r"><span>01-01-1926</span><span>01-01-2126</span></div><div class="ap"><button id="ac">▶ ऑटो</button><select id="stc"><option value="1440">१ दिवस</option><option value="10080" selected>७ दिवस</option><option value="43200">३० दिवस</option><option value="525600">१ वर्ष</option></select></div></div>
+<div><b data-t="scY">वर्ष स्केल:</b> <span id="yl"></span><input type="range" id="ys" min="0" max="364" value="0"><div class="r"><span data-t="jan1">१ जानेवारी</span><span data-t="dec31">३१ डिसेंबर</span></div><div class="ap"><button id="ay">▶ ऑटो</button><select id="sty"><option value="1440" selected>१ दिवस</option><option value="4320">३ दिवस</option><option value="10080">७ दिवस</option></select></div></div>
+<div><b data-t="scD">दिवस स्केल (वेळ):</b> <span id="tl"></span><input type="range" id="tr" min="0" max="1435" step="5" value="0"><div class="r"><span>00:00</span><span>23:55</span></div><div class="ap"><button id="ad">▶ ऑटो</button><select id="std"><option value="5">५ मिनिटे</option><option value="15" selected>१५ मिनिटे</option><option value="60">१ तास</option></select></div></div>
+</section>
+<section class="card"><b data-t="stopT">राशी बदलल्यावर आपोआप थांबा:</b> <span id="stopRow"></span><div id="ing" style="display:none;margin-top:8px;font-weight:700;background:rgba(199,154,58,.25);padding:6px 10px;border-radius:6px"></div></section>
+<main>
+<section class="card"><h3 data-t="plT">ग्रहांची यादी (सध्याची स्थिती)</h3><div id="pl"></div><p id="modN" style="font-size:12px;color:var(--mut);margin:8px 0 0"></p></section>
+<section class="card" id="c"><h3 style="text-align:center" data-t="chartT">उत्तर भारतीय कुंडली (राशी चक्र)</h3><svg class="k" id="svg" viewBox="0 0 400 400"></svg></section>
+<div style="display:grid;gap:10px"><section class="card"><h3 data-t="tableT">ग्रहस्थिती तक्ता</h3><table id="tb"></table></section>
+<section class="card info"><h3 data-t="extraT">अतिरिक्त माहिती</h3><div id="ex"></div></section></div>
+</main>
+<section class="card"><h3 style="text-align:center" data-t="ngT">नवग्रह</h3><div class="ng" id="ng"></div></section>
+<section class="card"><h3 id="indT"></h3><div id="indB"></div><p id="indD" style="font-size:12px;color:var(--mut);margin:8px 0 0"></p></section>
+<section class="card" id="eclCard"><h3 id="eclT"></h3><div id="eclNow"></div><div class="ap" style="margin:6px 0"><button id="eclPrev"></button><button id="eclNext"></button></div><div id="eclList"></div><p id="eclD" style="font-size:12px;color:var(--mut);margin:8px 0 0"></p></section>
+<section class="card"><h3 id="patT"></h3><div><b id="patL"></b> <span id="patK"></span></div><div id="patB"></div><p id="patD" style="font-size:12px;color:var(--mut);margin:8px 0 0"></p></section>
 
-<section class="alt-bg" id="how"><div class="in"><h2>कसे वापरावे</h2><p class="sub">चार पावले.</p>
-<div class="st"><div><span><b>तारीख निवडा.</b> वर्ष, महिना, दिवस, तास, मिनिटे भरून "लागू करा" दाबा, किंवा "आत्ताची वेळ".</span></div>
-<div><span><b>स्लायडर हलवा.</b> ग्रह आणि लग्न लगेच नवीन जागी जातात.</span></div>
-<div><span><b>प्ले करा.</b> गती निवडून काळ आपोआप पुढे जाताना पाहा.</span></div>
-<div><span><b>तक्ता वाचा.</b> उजवीकडे राशी, अंश, नक्षत्र-चरण आणि वक्री स्थिती.</span></div></div></div></section>
+<section class="card bar">
+<span style="font-size:12px;color:var(--mut)" data-t="stepL">एक पायरी मागे/पुढे:</span> <button id="prev">◀</button><button id="next">▶</button><span class="big" id="big"></span><button id="fs" data-t="fs">⛶ पूर्ण स्क्रीन</button>
+</section>
+<p style="font-size:12px;color:var(--mut);margin:0" data-t="note">टीप: ग्रहस्थिती, लग्न आणि नक्षत्र गणना निरयण लाहिरी अयनांशानुसार, निवडलेल्या शहरासाठी, अंदाजे गणिताने (सुमारे १–२ कला अचूक; २१०० नंतर अचूकता हळूहळू कमी होते) केली आहे. महत्त्वाच्या निर्णयांसाठी पंचांग पडताळावे.</p>
+</div>
+<div id="paneH" style="display:none"></div>
+<div id="paneB" style="display:none">
+<section class="card" id="birth"><h3 id="bT"></h3><div class="ctl"><label><span id="bLd"></span><input type="date" id="bD" min="1926-01-01" max="2126-12-31" value="1990-01-01"></label><label><span id="bLt"></span><input type="time" id="bTm" value="06:00"></label><label><span id="bLc"></span><select id="bCity"></select></label><button class="go" id="bGo"></button></div><div class="sl" style="margin-top:12px">
+<div><b data-t="scC">शतक स्केल:</b> <span id="bdl"></span><input type="range" id="bdr" min="0" max="73050" value="0"><div class="r"><span>01-01-1926</span><span>01-01-2126</span></div><div class="ap"><button id="bac">▶ ऑटो</button><select id="bstc"><option value="1440">१ दिवस</option><option value="10080" selected>७ दिवस</option><option value="43200">३० दिवस</option><option value="525600">१ वर्ष</option></select></div></div>
+<div><b data-t="scY">वर्ष स्केल:</b> <span id="byl"></span><input type="range" id="bys" min="0" max="364" value="0"><div class="r"><span data-t="jan1">१ जानेवारी</span><span data-t="dec31">३१ डिसेंबर</span></div><div class="ap"><button id="bay">▶ ऑटो</button><select id="bsty"><option value="1440" selected>१ दिवस</option><option value="4320">३ दिवस</option><option value="10080">७ दिवस</option></select></div></div>
+<div><b data-t="scD">दिवस स्केल (वेळ):</b> <span id="btl"></span><input type="range" id="btr" min="0" max="1435" step="5" value="0"><div class="r"><span>00:00</span><span>23:55</span></div><div class="ap"><button id="bad">▶ ऑटो</button><select id="bstd"><option value="5">५ मिनिटे</option><option value="15" selected>१५ मिनिटे</option><option value="60">१ तास</option></select></div></div>
+</div>
+<div style="margin-top:8px"><b data-t="stopT">राशी बदलल्यावर आपोआप थांबा:</b> <span id="bStopRow"></span></div><div id="bIng" style="display:none;margin-top:8px;font-weight:700;background:rgba(199,154,58,.25);padding:6px 10px;border-radius:6px"></div><div id="bOut" style="margin-top:10px"></div><p id="bDis" style="font-size:12px;color:var(--mut);margin:10px 0 0"></p></section>
+</div>
+</div>
+<script>
+const R=Math.PI/180,Dg=x=>x*R,mod=(x,m=360)=>((x%m)+m)%m,sn=x=>Math.sin(Dg(x));
+const EL={su:[0,0,0,0,282.9404,4.70935e-5,1,.016709,-1.151e-9,356.0470,.9856002585],
+mo:[125.1228,-.0529538083,5.1454,0,318.0634,.1643573223,60.2666,.0549,0,115.3654,13.0649929509],
+me:[48.3313,3.24587e-5,7.0047,5e-8,29.1241,1.01444e-5,.387098,.205635,5.59e-10,168.6562,4.0923344368],
+ve:[76.6799,2.4659e-5,3.3946,2.75e-8,54.891,1.38374e-5,.72333,.006773,-1.302e-9,48.0052,1.6021302244],
+ma:[49.5574,2.11081e-5,1.8497,-1.78e-8,286.5016,2.92961e-5,1.523688,.093405,2.516e-9,18.6021,.5240207766],
+ju:[100.4542,2.76854e-5,1.303,-1.557e-7,273.8777,1.64505e-5,5.20256,.048498,4.469e-9,19.895,.0830853001],
+ur:[74.0005,1.3978e-5,.7733,1.9e-8,96.6612,3.0565e-5,19.18171,.047318,7.45e-9,142.5905,.011725806],ne:[131.7806,3.0173e-5,1.77,-2.55e-7,272.8461,-6.027e-6,30.05826,.008606,2.15e-9,260.2471,.005995147],sa:[113.6634,2.3898e-5,2.4886,-1.081e-7,339.3939,2.97661e-5,9.55475,.055546,-9.499e-9,316.967,.0334442282]};
+function kep(el,d){const[N0,N1,i0,i1,w0,w1,a,e0,e1,M0,M1]=el,N=Dg(N0+N1*d),i=Dg(i0+i1*d),w=Dg(w0+w1*d),e=e0+e1*d,M=mod(M0+M1*d),Mr=Dg(M);
+let E=Mr+e*Math.sin(Mr)*(1+e*Math.cos(Mr));for(let k=0;k<6;k++)E-=(E-e*Math.sin(E)-Mr)/(1-e*Math.cos(E));
+const xv=a*(Math.cos(E)-e),yv=a*Math.sqrt(1-e*e)*Math.sin(E),u=Math.atan2(yv,xv)+w,r=Math.hypot(xv,yv);
+return{x:r*(Math.cos(N)*Math.cos(u)-Math.sin(N)*Math.sin(u)*Math.cos(i)),y:r*(Math.sin(N)*Math.cos(u)+Math.cos(N)*Math.sin(u)*Math.cos(i)),z:r*Math.sin(u)*Math.sin(i),M}}
+function lons(jd){const d=jd-2451543.5,S=kep(EL.su,d),o={su:mod(Math.atan2(S.y,S.x)/R)};
+const Ms=mod(EL.su[9]+EL.su[10]*d),Ls=Ms+EL.su[4]+EL.su[5]*d,m=kep(EL.mo,d),Mm=m.M,Nm=EL.mo[0]+EL.mo[1]*d,Lm=Mm+EL.mo[4]+EL.mo[5]*d+Nm,Dm=Lm-Ls,F=Lm-Nm;
+let ml=Math.atan2(m.y,m.x)/R;
+ml+=-1.274*sn(Mm-2*Dm)+.658*sn(2*Dm)-.186*sn(Ms)-.059*sn(2*Mm-2*Dm)-.057*sn(Mm-2*Dm+Ms)+.053*sn(Mm+2*Dm)+.046*sn(2*Dm-Ms)+.041*sn(Mm-Ms)-.035*sn(Dm)-.031*sn(Mm+Ms)-.015*sn(2*F-2*Dm)+.011*sn(Mm-4*Dm);
+o.mo=mod(ml);const Mj=EL.ju[9]+EL.ju[10]*d,Mt=EL.sa[9]+EL.sa[10]*d;
+for(const k of['me','ve','ma','ju','sa','ur','ne']){const p=kep(EL[k],d);let L=Math.atan2(p.y,p.x)/R;const rr=Math.hypot(p.x,p.y);
+if(k=='ju')L+=-.332*sn(2*Mj-5*Mt-67.6)-.056*sn(2*Mj-2*Mt+21)+.042*sn(3*Mj-5*Mt+21)-.036*sn(Mj-2*Mt)+.022*Math.cos(Dg(Mj-Mt))+.023*sn(2*Mj-3*Mt+52)-.016*sn(Mj-5*Mt-69);
+if(k=='sa')L+=.812*sn(2*Mj-5*Mt-67.6)-.229*Math.cos(Dg(2*Mj-4*Mt-2))+.119*sn(Mj-2*Mt-3)+.046*sn(2*Mj-6*Mt-69)+.014*sn(Mj-3*Mt+32);
+if(k=='ur'){const Mu=EL.ur[9]+EL.ur[10]*d;L+=.040*sn(Mt-2*Mu+6)+.035*sn(Mt-3*Mu+33)-.015*sn(Mj-Mu+20)}o[k]=mod(Math.atan2(rr*Math.sin(Dg(L))+S.y,rr*Math.cos(Dg(L))+S.x)/R)}
+o.ra=mod(Nm);o.ke=mod(Nm+180);return o}
+function asc(jd,lat,lon){const T=(jd-2451545)/36525,th=Dg(mod(280.46061837+360.98564736629*(jd-2451545)+lon)),ep=Dg(23.4393-.0130042*T);
+return mod(Math.atan2(Math.cos(th),-(Math.sin(th)*Math.cos(ep)+Math.tan(Dg(lat))*Math.sin(ep)))/R)}
+let LAT=18.52,LON=73.85;const START=Date.UTC(1926,0,1),MAXT=73050*1440+1435;
+let RS=["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"];
+let NK=["अश्विनी","भरणी","कृत्तिका","रोहिणी","मृगशीर्ष","आर्द्रा","पुनर्वसू","पुष्य","आश्लेषा","मघा","पूर्वा फाल्गुनी","उत्तरा फाल्गुनी","हस्त","चित्रा","स्वाती","विशाखा","अनुराधा","ज्येष्ठा","मूळ","पूर्वाषाढा","उत्तराषाढा","श्रवण","धनिष्ठा","शततारका","पूर्वाभाद्रपदा","उत्तराभाद्रपदा","रेवती"];
+let MO=["जानेवारी","फेब्रुवारी","मार्च","एप्रिल","मे","जून","जुलै","ऑगस्ट","सप्टेंबर","ऑक्टोबर","नोव्हेंबर","डिसेंबर"];
+const PL=[["su","सूर्य","सू","#e08a1a"],["mo","चंद्र","चं","#6f8aa8"],["ma","मंगळ","मं","#c0281c"],["me","बुध","बु","#2e8b57"],["ju","गुरू","गु","#c9961a"],["ve","शुक्र","शु","#b8559f"],["sa","शनी","श","#3a4f9a"],["ra","राहू","रा","#4a4a58"],["ke","केतू","के","#8a5a3a"]];
+const HC=[0,[200,100],[100,33],[33,100],[100,200],[33,300],[100,367],[200,300],[300,367],[367,300],[300,200],[367,100],[300,33]];
+const $=id=>document.getElementById(id),p2=n=>String(n).padStart(2,"0");
+let T=0,mode=1,timer=null;
+const dm=x=>{const t=Math.round(x*60);return p2(Math.floor(t/60))+"°"+p2(t%60)+"′"};
+const info=x=>{const s=Math.floor(x/30),n=Math.floor(x/(40/3)),pd=Math.floor((x%(40/3))/(10/3))+1;return{s,n,pd,d:x%30}};
+function fill(id,a,b,f){const e=$(id);for(let i=a;i<=b;i++)e.add(new Option(f?f(i):i,i))}
+const CITIES=[["पुणे",18.52,73.85,"Asia/Kolkata","भारत"],["मुंबई",19.076,72.878,"Asia/Kolkata","भारत"],["दिल्ली",28.614,77.209,"Asia/Kolkata","भारत"],["कोलकाता",22.573,88.364,"Asia/Kolkata","भारत"],["चेन्नई",13.083,80.27,"Asia/Kolkata","भारत"],["बेंगळुरू",12.972,77.594,"Asia/Kolkata","भारत"],["हैदराबाद",17.385,78.487,"Asia/Kolkata","भारत"],["अहमदाबाद",23.023,72.572,"Asia/Kolkata","भारत"],["नागपूर",21.146,79.088,"Asia/Kolkata","भारत"],["नाशिक",19.998,73.79,"Asia/Kolkata","भारत"],["कोल्हापूर",16.705,74.243,"Asia/Kolkata","भारत"],["छत्रपती संभाजीनगर",19.877,75.343,"Asia/Kolkata","भारत"],["सोलापूर",17.659,75.906,"Asia/Kolkata","भारत"],["सातारा",17.68,74.018,"Asia/Kolkata","भारत"],["जयपूर",26.912,75.787,"Asia/Kolkata","भारत"],["लखनौ",26.847,80.947,"Asia/Kolkata","भारत"],["भोपाळ",23.26,77.41,"Asia/Kolkata","भारत"],["इंदूर",22.72,75.857,"Asia/Kolkata","भारत"],["पाटणा",25.594,85.137,"Asia/Kolkata","भारत"],["वाराणसी",25.317,82.973,"Asia/Kolkata","भारत"],["चंदीगड",30.733,76.779,"Asia/Kolkata","भारत"],["डेहराडून",30.316,78.032,"Asia/Kolkata","भारत"],["सुरत",21.17,72.831,"Asia/Kolkata","भारत"],["वडोदरा",22.307,73.181,"Asia/Kolkata","भारत"],["गोवा (पणजी)",15.499,73.828,"Asia/Kolkata","भारत"],["कोची",9.931,76.267,"Asia/Kolkata","भारत"],["तिरुवनंतपुरम",8.524,76.936,"Asia/Kolkata","भारत"],["भुवनेश्वर",20.296,85.825,"Asia/Kolkata","भारत"],["रांची",23.344,85.31,"Asia/Kolkata","भारत"],["गुवाहाटी",26.144,91.736,"Asia/Kolkata","भारत"],["काठमांडू",27.717,85.324,"Asia/Kathmandu","आशिया"],["कोलंबो",6.927,79.861,"Asia/Colombo","आशिया"],["ढाका",23.811,90.413,"Asia/Dhaka","आशिया"],["थिंफू",27.472,89.639,"Asia/Thimphu","आशिया"],["कराची",24.861,67.01,"Asia/Karachi","आशिया"],["लाहोर",31.52,74.358,"Asia/Karachi","आशिया"],["इस्लामाबाद",33.684,73.048,"Asia/Karachi","आशिया"],["काबूल",34.528,69.172,"Asia/Kabul","आशिया"],["दुबई",25.205,55.27,"Asia/Dubai","आशिया"],["अबू धाबी",24.453,54.377,"Asia/Dubai","आशिया"],["दोहा",25.285,51.531,"Asia/Qatar","आशिया"],["रियाध",24.714,46.675,"Asia/Riyadh","आशिया"],["जेद्दा",21.543,39.173,"Asia/Riyadh","आशिया"],["मस्कत",23.588,58.383,"Asia/Muscat","आशिया"],["कुवेत सिटी",29.376,47.977,"Asia/Kuwait","आशिया"],["तेहरान",35.689,51.389,"Asia/Tehran","आशिया"],["बगदाद",33.315,44.366,"Asia/Baghdad","आशिया"],["इस्तंबूल",41.008,28.978,"Europe/Istanbul","आशिया"],["जेरुसलेम",31.768,35.214,"Asia/Jerusalem","आशिया"],["सिंगापूर",1.352,103.82,"Asia/Singapore","आशिया"],["क्वालालंपूर",3.139,101.687,"Asia/Kuala_Lumpur","आशिया"],["बँकॉक",13.756,100.502,"Asia/Bangkok","आशिया"],["जकार्ता",-6.208,106.846,"Asia/Jakarta","आशिया"],["मनिला",14.599,120.984,"Asia/Manila","आशिया"],["हो चि मिन्ह सिटी",10.823,106.63,"Asia/Ho_Chi_Minh","आशिया"],["हनोई",21.028,105.834,"Asia/Bangkok","आशिया"],["यांगून",16.84,96.173,"Asia/Yangon","आशिया"],["हाँगकाँग",22.319,114.169,"Asia/Hong_Kong","आशिया"],["शांघाय",31.23,121.474,"Asia/Shanghai","आशिया"],["बीजिंग",39.904,116.407,"Asia/Shanghai","आशिया"],["तैपेई",25.033,121.565,"Asia/Taipei","आशिया"],["सोल",37.567,126.978,"Asia/Seoul","आशिया"],["टोकियो",35.676,139.65,"Asia/Tokyo","आशिया"],["ओसाका",34.694,135.502,"Asia/Tokyo","आशिया"],["आल्माटी",43.238,76.945,"Asia/Almaty","आशिया"],["ताश्कंद",41.3,69.24,"Asia/Tashkent","आशिया"],["लंडन",51.507,-0.128,"Europe/London","युरोप"],["डब्लिन",53.349,-6.26,"Europe/Dublin","युरोप"],["पॅरिस",48.857,2.352,"Europe/Paris","युरोप"],["ॲम्स्टरडॅम",52.37,4.895,"Europe/Amsterdam","युरोप"],["ब्रसेल्स",50.85,4.352,"Europe/Brussels","युरोप"],["बर्लिन",52.52,13.405,"Europe/Berlin","युरोप"],["फ्रँकफर्ट",50.11,8.682,"Europe/Berlin","युरोप"],["म्युनिक",48.135,11.582,"Europe/Berlin","युरोप"],["झ्युरिख",47.377,8.541,"Europe/Zurich","युरोप"],["जिनिव्हा",46.204,6.143,"Europe/Zurich","युरोप"],["व्हिएन्ना",48.208,16.374,"Europe/Vienna","युरोप"],["रोम",41.903,12.496,"Europe/Rome","युरोप"],["मिलान",45.464,9.19,"Europe/Rome","युरोप"],["माद्रिद",40.417,-3.704,"Europe/Madrid","युरोप"],["बार्सिलोना",41.385,2.173,"Europe/Madrid","युरोप"],["लिस्बन",38.722,-9.139,"Europe/Lisbon","युरोप"],["अथेन्स",37.984,23.728,"Europe/Athens","युरोप"],["प्राग",50.075,14.438,"Europe/Prague","युरोप"],["वॉर्सा",52.23,21.012,"Europe/Warsaw","युरोप"],["बुडापेस्ट",47.498,19.04,"Europe/Budapest","युरोप"],["स्टॉकहोम",59.33,18.069,"Europe/Stockholm","युरोप"],["ओस्लो",59.914,10.752,"Europe/Oslo","युरोप"],["कोपनहेगन",55.676,12.568,"Europe/Copenhagen","युरोप"],["हेलसिंकी",60.17,24.938,"Europe/Helsinki","युरोप"],["मॉस्को",55.756,37.617,"Europe/Moscow","युरोप"],["कीव",50.45,30.523,"Europe/Kiev","युरोप"],["कैरो",30.044,31.236,"Africa/Cairo","आफ्रिका"],["जोहान्सबर्ग",-26.204,28.047,"Africa/Johannesburg","आफ्रिका"],["केप टाउन",-33.925,18.424,"Africa/Johannesburg","आफ्रिका"],["नैरोबी",-1.292,36.822,"Africa/Nairobi","आफ्रिका"],["लागोस",6.524,3.379,"Africa/Lagos","आफ्रिका"],["अदिस अबाबा",9.03,38.74,"Africa/Addis_Ababa","आफ्रिका"],["कासाब्लांका",33.573,-7.59,"Africa/Casablanca","आफ्रिका"],["अक्रा",5.604,-0.187,"Africa/Accra","आफ्रिका"],["दार एस सलाम",-6.792,39.208,"Africa/Dar_es_Salaam","आफ्रिका"],["पोर्ट लुई (मॉरिशस)",-20.162,57.499,"Indian/Mauritius","आफ्रिका"],["न्यूयॉर्क",40.713,-74.006,"America/New_York","उत्तर अमेरिका"],["वॉशिंग्टन डी.सी.",38.907,-77.037,"America/New_York","उत्तर अमेरिका"],["बोस्टन",42.36,-71.059,"America/New_York","उत्तर अमेरिका"],["अटलांटा",33.749,-84.388,"America/New_York","उत्तर अमेरिका"],["मायामी",25.762,-80.192,"America/New_York","उत्तर अमेरिका"],["शिकागो",41.878,-87.63,"America/Chicago","उत्तर अमेरिका"],["ह्यूस्टन",29.76,-95.37,"America/Chicago","उत्तर अमेरिका"],["डॅलस",32.777,-96.797,"America/Chicago","उत्तर अमेरिका"],["डेन्व्हर",39.739,-104.99,"America/Denver","उत्तर अमेरिका"],["फिनिक्स",33.449,-112.074,"America/Phoenix","उत्तर अमेरिका"],["लॉस एंजेलिस",34.052,-118.244,"America/Los_Angeles","उत्तर अमेरिका"],["सॅन फ्रान्सिस्को",37.775,-122.419,"America/Los_Angeles","उत्तर अमेरिका"],["सिॲटल",47.606,-122.332,"America/Los_Angeles","उत्तर अमेरिका"],["लास वेगास",36.17,-115.14,"America/Los_Angeles","उत्तर अमेरिका"],["होनोलुलू",21.307,-157.858,"Pacific/Honolulu","उत्तर अमेरिका"],["टोरँटो",43.653,-79.383,"America/Toronto","उत्तर अमेरिका"],["मॉन्ट्रियल",45.502,-73.567,"America/Toronto","उत्तर अमेरिका"],["व्हँकुव्हर",49.283,-123.121,"America/Vancouver","उत्तर अमेरिका"],["मेक्सिको सिटी",19.433,-99.133,"America/Mexico_City","उत्तर अमेरिका"],["हवाना",23.113,-82.366,"America/Havana","उत्तर अमेरिका"],["साओ पावलो",-23.55,-46.633,"America/Sao_Paulo","दक्षिण अमेरिका"],["रिओ दी जनेरो",-22.907,-43.173,"America/Sao_Paulo","दक्षिण अमेरिका"],["ब्युनोस आयर्स",-34.604,-58.382,"America/Argentina/Buenos_Aires","दक्षिण अमेरिका"],["सँटियागो",-33.449,-70.669,"America/Santiago","दक्षिण अमेरिका"],["लिमा",-12.046,-77.043,"America/Lima","दक्षिण अमेरिका"],["बोगोटा",4.711,-74.072,"America/Bogota","दक्षिण अमेरिका"],["कराकास",10.48,-66.904,"America/Caracas","दक्षिण अमेरिका"],["सिडनी",-33.869,151.209,"Australia/Sydney","ओशनिया"],["मेलबर्न",-37.814,144.963,"Australia/Melbourne","ओशनिया"],["ब्रिस्बेन",-27.47,153.026,"Australia/Brisbane","ओशनिया"],["पर्थ",-31.95,115.86,"Australia/Perth","ओशनिया"],["ॲडलेड",-34.929,138.601,"Australia/Adelaide","ओशनिया"],["ऑकलंड",-36.848,174.763,"Pacific/Auckland","ओशनिया"],["वेलिंग्टन",-41.287,174.776,"Pacific/Auckland","ओशनिया"],["सुवा (फिजी)",-18.142,178.442,"Pacific/Fiji","ओशनिया"]];
+function fillCities(sel){const gs={};CITIES.forEach((c,i)=>{(gs[c[4]]=gs[c[4]]||Object.assign(document.createElement("optgroup"),{label:c[4]})).appendChild(new Option(c[0],i))});Object.values(gs).forEach(g=>sel.appendChild(g))}
+const _fm={};
+function offAt(tz,utc){let f=_fm[tz];if(!f){const o={hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric"};try{f=new Intl.DateTimeFormat("en-US",{...o,timeZone:tz})}catch(e){f=new Intl.DateTimeFormat("en-US",{...o,timeZone:"UTC"})}_fm[tz]=f}
+const p=f.formatToParts(new Date(utc)),g=t=>+p.find(x=>x.type==t).value;return(Date.UTC(g("year"),g("month")-1,g("day"),g("hour"),g("minute"),g("second"))-Math.floor(utc/1000)*1000)/6e4}
+function tzOff(tz,wall){let o=0;for(let i=0;i<3;i++)o=offAt(tz,wall-o*6e4);return o}
+let CITY=CITIES[0];
+fillCities($("city"));$("city").onchange=()=>{CITY=CITIES[$("city").value];LAT=CITY[1];LON=CITY[2];render()};
+fill("fm",1,12,i=>MO[i-1]);fill("fd",1,31);fill("fh",0,23,p2);fill("fi",0,59,p2);
+function sunT(ms0,off){const jd=ms0/864e5+2440587.5+(720-off)/1440,s=lons(jd).su,ep=Dg(23.4393-.0130042*(jd-2451545)/36525),dc=Math.asin(Math.sin(ep)*sn(s)),ra=Math.atan2(Math.cos(ep)*sn(s),Math.cos(Dg(s)))/R,eot=mod(280.46+.9856474*(jd-2451545)-ra+180)-180,c=(sn(-.833)-sn(LAT)*Math.sin(dc))/(Math.cos(Dg(LAT))*Math.cos(dc));
+if(Math.abs(c)>1)return["—","—"];const H=Math.acos(c)/R,nn=720-4*LON-4*eot+off;
+return[nn-4*H,nn+4*H].map(m=>{m=((Math.round(m)%1440)+1440)%1440;return p2(Math.floor(m/60))+":"+p2(m%60)})}
+const I18N={"mr":{"lblY":"वर्ष","lblM":"महिना","lblD":"दिवस","lblH":"तास","lblI":"मिनिटे","city":"शहर","apply":"✔ लागू करा","now":"⟳ आत्ताची वेळ","view":"दृश्य पद्धती","m1":"लग्न प्रत्यक्ष फिरते","m2":"पारंपरिक चक्र (राशी फिरतात)","scC":"शतक स्केल:","scY":"वर्ष स्केल:","scD":"दिवस स्केल (वेळ):","jan1":"१ जानेवारी","dec31":"३१ डिसेंबर","stopT":"राशी बदलल्यावर आपोआप थांबा:","plT":"ग्रहांची यादी (सध्याची स्थिती)","chartT":"उत्तर भारतीय कुंडली (राशी चक्र)","tableT":"ग्रहस्थिती तक्ता","extraT":"अतिरिक्त माहिती","ngT":"नवग्रह","stepL":"एक पायरी मागे/पुढे:","fs":"⛶ पूर्ण स्क्रीन","note":"टीप: ग्रहस्थिती, लग्न आणि नक्षत्र गणना निरयण लाहिरी अयनांशानुसार, निवडलेल्या शहरासाठी, अंदाजे गणिताने (सुमारे १–२ कला अचूक; २१०० नंतर अचूकता हळूहळू कमी होते) केली आहे. महत्त्वाच्या निर्णयांसाठी पंचांग पडताळावे.","siteL":"← संकेतस्थळ","ephL":"ग्रह तक्ता व राशी प्रवेश","guideL":"मार्गदर्शक","auto":"▶ ऑटो","pause":"⏸ थांबवा","lagna":"लग्न","lgc":"ल","lgcb":"ल (लग्न)","graha":"ग्रह","rashiH":"राशी","ansh":"अंश","nakH":"नक्षत्र (चरण)","statH":"स्थिती","retro":"वक्री","direct":"मार्गी","pada":"चरण","ayan":"अयनांश (लाहिरी)","place":"स्थान","moonNak":"चंद्र नक्षत्र","dtl":"दिनांक व वेळ","sunrise":"सूर्योदय (आज)","sunset":"सूर्यास्त (आज)","loc":"(स्थानिक)","dayw":"दिवस","sg":" राशी","d1":"१ दिवस","d3":"३ दिवस","d7":"७ दिवस","d30":"३० दिवस","y1":"१ वर्ष","m5":"५ मिनिटे","m15":"१५ मिनिटे","h1":"१ तास","title":"ज्योतिष संकेत","tag":"मुहूर्ताचा नाही, तर कालचक्राचा अनुभव… · १९२६–२१२६","rs":["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"],"nk":["अश्विनी","भरणी","कृत्तिका","रोहिणी","मृगशीर्ष","आर्द्रा","पुनर्वसू","पुष्य","आश्लेषा","मघा","पूर्वा फाल्गुनी","उत्तरा फाल्गुनी","हस्त","चित्रा","स्वाती","विशाखा","अनुराधा","ज्येष्ठा","मूळ","पूर्वाषाढा","उत्तराषाढा","श्रवण","धनिष्ठा","शततारका","पूर्वाभाद्रपदा","उत्तराभाद्रपदा","रेवती"],"mo":["जानेवारी","फेब्रुवारी","मार्च","एप्रिल","मे","जून","जुलै","ऑगस्ट","सप्टेंबर","ऑक्टोबर","नोव्हेंबर","डिसेंबर"],"pn":["सूर्य","चंद्र","मंगळ","बुध","गुरू","शुक्र","शनी","राहू","केतू"],"pa":["सू","चं","मं","बु","गु","शु","श","रा","के"]},"hi":{"lblY":"वर्ष","lblM":"महीना","lblD":"दिन","lblH":"घंटा","lblI":"मिनट","city":"शहर","apply":"✔ लागू करें","now":"⟳ अभी का समय","view":"दृश्य पद्धति","m1":"लग्न प्रत्यक्ष घूमता है","m2":"पारंपरिक चक्र (राशियाँ घूमती हैं)","scC":"शताब्दी स्केल:","scY":"वर्ष स्केल:","scD":"दिन स्केल (समय):","jan1":"1 जनवरी","dec31":"31 दिसंबर","stopT":"राशि बदलने पर अपने आप रुकें:","plT":"ग्रहों की सूची (वर्तमान स्थिति)","chartT":"उत्तर भारतीय कुंडली (राशि चक्र)","tableT":"ग्रह स्थिति तालिका","extraT":"अतिरिक्त जानकारी","ngT":"नवग्रह","stepL":"एक कदम पीछे/आगे:","fs":"⛶ पूर्ण स्क्रीन","note":"टिप: ग्रह स्थिति, लग्न और नक्षत्र की गणना निरयन लाहिरी अयनांश के अनुसार, चुने गए शहर के लिए, अनुमानित गणित से (लगभग 1–2 कला सटीक; 2100 के बाद सटीकता धीरे-धीरे घटती है) की गई है। महत्वपूर्ण निर्णयों के लिए पंचांग से मिलान करें।","siteL":"← वेबसाइट","ephL":"ग्रह तालिका व राशि प्रवेश","guideL":"मार्गदर्शिका","auto":"▶ ऑटो","pause":"⏸ रोकें","lagna":"लग्न","lgc":"ल","lgcb":"ल (लग्न)","graha":"ग्रह","rashiH":"राशि","ansh":"अंश","nakH":"नक्षत्र (चरण)","statH":"स्थिति","retro":"वक्री","direct":"मार्गी","pada":"चरण","ayan":"अयनांश (लाहिरी)","place":"स्थान","moonNak":"चंद्र नक्षत्र","dtl":"दिनांक और समय","sunrise":"सूर्योदय (आज)","sunset":"सूर्यास्त (आज)","loc":"(स्थानीय)","dayw":"दिन","sg":" राशि","d1":"1 दिन","d3":"3 दिन","d7":"7 दिन","d30":"30 दिन","y1":"1 वर्ष","m5":"5 मिनट","m15":"15 मिनट","h1":"1 घंटा","title":"ज्योतिष संकेत","tag":"मुहूर्त का नहीं, कालचक्र का अनुभव… · 1926–2126","rs":["मेष","वृषभ","मिथुन","कर्क","सिंह","कन्या","तुला","वृश्चिक","धनु","मकर","कुंभ","मीन"],"nk":["अश्विनी","भरणी","कृत्तिका","रोहिणी","मृगशिरा","आर्द्रा","पुनर्वसु","पुष्य","आश्लेषा","मघा","पूर्वाफाल्गुनी","उत्तराफाल्गुनी","हस्त","चित्रा","स्वाति","विशाखा","अनुराधा","ज्येष्ठा","मूल","पूर्वाषाढ़ा","उत्तराषाढ़ा","श्रवण","धनिष्ठा","शतभिषा","पूर्वाभाद्रपद","उत्तराभाद्रपद","रेवती"],"mo":["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"],"pn":["सूर्य","चंद्र","मंगल","बुध","गुरु","शुक्र","शनि","राहु","केतु"],"pa":["सू","चं","मं","बु","गु","शु","श","रा","के"]},"en":{"lblY":"Year","lblM":"Month","lblD":"Day","lblH":"Hour","lblI":"Minutes","city":"City","apply":"✔ Apply","now":"⟳ Now","view":"View mode","m1":"Lagna moves","m2":"Traditional (signs rotate)","scC":"Century scale:","scY":"Year scale:","scD":"Day scale (time):","jan1":"Jan 1","dec31":"Dec 31","stopT":"Auto-pause when sign changes:","plT":"Planet list (current position)","chartT":"North Indian chart (Rashi)","tableT":"Planetary positions","extraT":"Additional info","ngT":"Navagraha","stepL":"One step back/forward:","fs":"⛶ Full screen","note":"Note: planet positions, lagna and nakshatra are computed sidereally (Lahiri ayanamsha) for the selected city using approximate formulas (about 1–2 arcminutes accuracy; accuracy decreases gradually after 2100). Please verify with an official panchang for important decisions.","siteL":"← Website","ephL":"Ephemeris & ingress","guideL":"Guide","auto":"▶ Auto","pause":"⏸ Pause","lagna":"Lagna","lgc":"As","lgcb":"As (Lagna)","graha":"Planet","rashiH":"Sign","ansh":"Degree","nakH":"Nakshatra (pada)","statH":"Status","retro":"Retro","direct":"Direct","pada":"pada","ayan":"Ayanamsha (Lahiri)","place":"Place","moonNak":"Moon nakshatra","dtl":"Date & time","sunrise":"Sunrise (today)","sunset":"Sunset (today)","loc":"(local)","dayw":"Day","sg":"","d1":"1 day","d3":"3 days","d7":"7 days","d30":"30 days","y1":"1 year","m5":"5 min","m15":"15 min","h1":"1 hour","title":"Jyotish Sanket","tag":"Experience the wheel of time, not just a muhurta… · 1926–2126","rs":["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"],"nk":["Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishta","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati"],"mo":["January","February","March","April","May","June","July","August","September","October","November","December"],"pn":["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu","Ketu"],"pa":["Su","Mo","Ma","Me","Ju","Ve","Sa","Ra","Ke"]}};const GL={"hi":{"भारत":"भारत","आशिया":"एशिया","युरोप":"यूरोप","आफ्रिका":"अफ्रीका","उत्तर अमेरिका":"उत्तरी अमेरिका","दक्षिण अमेरिका":"दक्षिण अमेरिका","ओशनिया":"ओशिनिया"},"en":{"भारत":"India","आशिया":"Asia","युरोप":"Europe","आफ्रिका":"Africa","उत्तर अमेरिका":"North America","दक्षिण अमेरिका":"South America","ओशनिया":"Oceania"}};const EN=["Pune","Mumbai","Delhi","Kolkata","Chennai","Bengaluru","Hyderabad","Ahmedabad","Nagpur","Nashik","Kolhapur","Chhatrapati Sambhajinagar","Solapur","Satara","Jaipur","Lucknow","Bhopal","Indore","Patna","Varanasi","Chandigarh","Dehradun","Surat","Vadodara","Goa (Panaji)","Kochi","Thiruvananthapuram","Bhubaneswar","Ranchi","Guwahati","Kathmandu","Colombo","Dhaka","Thimphu","Karachi","Lahore","Islamabad","Kabul","Dubai","Abu Dhabi","Doha","Riyadh","Jeddah","Muscat","Kuwait City","Tehran","Baghdad","Istanbul","Jerusalem","Singapore","Kuala Lumpur","Bangkok","Jakarta","Manila","Ho Chi Minh City","Hanoi","Yangon","Hong Kong","Shanghai","Beijing","Taipei","Seoul","Tokyo","Osaka","Almaty","Tashkent","London","Dublin","Paris","Amsterdam","Brussels","Berlin","Frankfurt","Munich","Zurich","Geneva","Vienna","Rome","Milan","Madrid","Barcelona","Lisbon","Athens","Prague","Warsaw","Budapest","Stockholm","Oslo","Copenhagen","Helsinki","Moscow","Kyiv","Cairo","Johannesburg","Cape Town","Nairobi","Lagos","Addis Ababa","Casablanca","Accra","Dar es Salaam","Port Louis (Mauritius)","New York","Washington D.C.","Boston","Atlanta","Miami","Chicago","Houston","Dallas","Denver","Phoenix","Los Angeles","San Francisco","Seattle","Las Vegas","Honolulu","Toronto","Montreal","Vancouver","Mexico City","Havana","São Paulo","Rio de Janeiro","Buenos Aires","Santiago","Lima","Bogotá","Caracas","Sydney","Melbourne","Brisbane","Perth","Adelaide","Auckland","Wellington","Suva (Fiji)"];
+const EXTRA={"gu":"ગુજરાતી|મેષ,વૃષભ,મિથુન,કર્ક,સિંહ,કન્યા,તુલા,વૃશ્ચિક,ધન,મકર,કુંભ,મીન|સૂર્ય,ચંદ્ર,મંગળ,બુધ,ગુરુ,શુક્ર,શનિ,રાહુ,કેતુ|શહેર,લાગુ કરો,અત્યારનો સમય,ઓટો,થોભો,લગ્ન,વક્રી,માર્ગી","ta":"தமிழ்|மேஷம்,ரிஷபம்,மிதுனம்,கடகம்,சிம்மம்,கன்னி,துலாம்,விருச்சிகம்,தனுசு,மகரம்,கும்பம்,மீனம்|சூரியன்,சந்திரன்,செவ்வாய்,புதன்,குரு,சுக்கிரன்,சனி,ராகு,கேது|நகரம்,செயல்படுத்து,இப்போது,தானியங்கி,நிறுத்து,லக்னம்,வக்ரம்,நேர்கதி","te":"తెలుగు|మేషం,వృషభం,మిథునం,కర్కాటకం,సింహం,కన్య,తుల,వృశ్చికం,ధనుస్సు,మకరం,కుంభం,మీనం|సూర్యుడు,చంద్రుడు,కుజుడు,బుధుడు,గురుడు,శుక్రుడు,శని,రాహువు,కేతువు|నగరం,వర్తింపజేయి,ఇప్పుడు,ఆటో,ఆపు,లగ్నం,వక్రి,మార్గి","kn":"ಕನ್ನಡ|ಮೇಷ,ವೃಷಭ,ಮಿಥುನ,ಕರ್ಕಾಟಕ,ಸಿಂಹ,ಕನ್ಯಾ,ತುಲಾ,ವೃಶ್ಚಿಕ,ಧನು,ಮಕರ,ಕುಂಭ,ಮೀನ|ಸೂರ್ಯ,ಚಂದ್ರ,ಮಂಗಳ,ಬುಧ,ಗುರು,ಶುಕ್ರ,ಶನಿ,ರಾಹು,ಕೇತು|ನಗರ,ಅನ್ವಯಿಸಿ,ಈಗ,ಆಟೋ,ನಿಲ್ಲಿಸಿ,ಲಗ್ನ,ವಕ್ರಿ,ಮಾರ್ಗಿ","ml":"മലയാളം|മേടം,ഇടവം,മിഥുനം,കർക്കടകം,ചിങ്ങം,കന്നി,തുലാം,വൃശ്ചികം,ധനു,മകരം,കുംഭം,മീനം|സൂര്യൻ,ചന്ദ്രൻ,ചൊവ്വ,ബുധൻ,വ്യാഴം,ശുക്രൻ,ശനി,രാഹു,കേതു|നഗരം,പ്രയോഗിക്കുക,ഇപ്പോൾ,ഓട്ടോ,നിർത്തുക,ലഗ്നം,വക്രഗതി,മാർഗി","bn":"বাংলা|মেষ,বৃষ,মিথুন,কর্কট,সিংহ,কন্যা,তুলা,বৃশ্চিক,ধনু,মকর,কুম্ভ,মীন|সূর্য,চন্দ্র,মঙ্গল,বুধ,বৃহস্পতি,শুক্র,শনি,রাহু,কেতু|শহর,প্রয়োগ করুন,এখন,অটো,থামুন,লগ্ন,বক্রী,মার্গী","pa":"ਪੰਜਾਬੀ|ਮੇਖ,ਵ੍ਰਿਸ਼ਭ,ਮਿਥੁਨ,ਕਰਕ,ਸਿੰਘ,ਕੰਨਿਆ,ਤੁਲਾ,ਵ੍ਰਿਸ਼ਚਿਕ,ਧਨੁ,ਮਕਰ,ਕੁੰਭ,ਮੀਨ|ਸੂਰਜ,ਚੰਦਰਮਾ,ਮੰਗਲ,ਬੁੱਧ,ਗੁਰੂ,ਸ਼ੁੱਕਰ,ਸ਼ਨੀ,ਰਾਹੂ,ਕੇਤੂ|ਸ਼ਹਿਰ,ਲਾਗੂ ਕਰੋ,ਹੁਣ,ਆਟੋ,ਰੋਕੋ,ਲਗਨ,ਵਕਰੀ,ਮਾਰਗੀ","or":"ଓଡ଼ିଆ|ମେଷ,ବୃଷ,ମିଥୁନ,କର୍କଟ,ସିଂହ,କନ୍ୟା,ତୁଳା,ବିଛା,ଧନୁ,ମକର,କୁମ୍ଭ,ମୀନ|ସୂର୍ଯ୍ୟ,ଚନ୍ଦ୍ର,ମଙ୍ଗଳ,ବୁଧ,ବୃହସ୍ପତି,ଶୁକ୍ର,ଶନି,ରାହୁ,କେତୁ|ସହର,ଲାଗୁ କରନ୍ତୁ,ବର୍ତ୍ତମାନ,ଅଟୋ,ବନ୍ଦ କରନ୍ତୁ,ଲଗ୍ନ,ବକ୍ରୀ,ମାର୍ଗୀ","as":"অসমীয়া|মেষ,বৃষ,মিথুন,কর্কট,সিংহ,কন্যা,তুলা,বৃশ্চিক,ধনু,মকৰ,কুম্ভ,মীন|সূৰ্য,চন্দ্ৰ,মঙ্গল,বুধ,বৃহস্পতি,শুক্ৰ,শনি,ৰাহু,কেতু|নগৰ,প্ৰয়োগ কৰক,এতিয়া,অটো,বন্ধ কৰক,লগ্ন,বক্ৰী,মাৰ্গী","ur":"اردو|حمل,ثور,جوزا,سرطان,اسد,سنبلہ,میزان,عقرب,قوس,جدی,دلو,حوت|سورج,چاند,مریخ,عطارد,مشتری,زہرہ,زحل,راہو,کیتو|شہر,لاگو کریں,ابھی,آٹو,روکیں,طالع,رجعی,مستقیم","sa":"संस्कृतम्|मेष,वृषभ,मिथुन,कर्क,सिंह,कन्या,तुला,वृश्चिक,धनु,मकर,कुम्भ,मीन|सूर्यः,चन्द्रः,मङ्गलः,बुधः,गुरुः,शुक्रः,शनिः,राहुः,केतुः|नगरम्,प्रयोजय,अधुना,स्वयम्,विरम,लग्नम्,वक्री,मार्गी","ne":"नेपाली|मेष,वृष,मिथुन,कर्कट,सिंह,कन्या,तुला,वृश्चिक,धनु,मकर,कुम्भ,मीन|सूर्य,चन्द्र,मङ्गल,बुध,बृहस्पति,शुक्र,शनि,राहु,केतु|सहर,लागू गर्नुहोस्,अहिले,अटो,रोक्नुहोस्,लग्न,वक्री,मार्गी","es":"Español|Aries,Tauro,Géminis,Cáncer,Leo,Virgo,Libra,Escorpio,Sagitario,Capricornio,Acuario,Piscis|Sol,Luna,Marte,Mercurio,Júpiter,Venus,Saturno,Rahu,Ketu|Ciudad,Aplicar,Ahora,Auto,Pausa,Ascendente,Retrógrado,Directo","fr":"Français|Bélier,Taureau,Gémeaux,Cancer,Lion,Vierge,Balance,Scorpion,Sagittaire,Capricorne,Verseau,Poissons|Soleil,Lune,Mars,Mercure,Jupiter,Vénus,Saturne,Rahu,Ketu|Ville,Appliquer,Maintenant,Auto,Pause,Ascendant,Rétrograde,Direct","de":"Deutsch|Widder,Stier,Zwillinge,Krebs,Löwe,Jungfrau,Waage,Skorpion,Schütze,Steinbock,Wassermann,Fische|Sonne,Mond,Mars,Merkur,Jupiter,Venus,Saturn,Rahu,Ketu|Stadt,Anwenden,Jetzt,Auto,Pause,Aszendent,Rückläufig,Rechtläufig","pt":"Português|Áries,Touro,Gêmeos,Câncer,Leão,Virgem,Libra,Escorpião,Sagitário,Capricórnio,Aquário,Peixes|Sol,Lua,Marte,Mercúrio,Júpiter,Vênus,Saturno,Rahu,Ketu|Cidade,Aplicar,Agora,Auto,Pausar,Ascendente,Retrógrado,Direto","ru":"Русский|Овен,Телец,Близнецы,Рак,Лев,Дева,Весы,Скорпион,Стрелец,Козерог,Водолей,Рыбы|Солнце,Луна,Марс,Меркурий,Юпитер,Венера,Сатурн,Раху,Кету|Город,Применить,Сейчас,Авто,Пауза,Асцендент,Ретроградный,Прямой","ar":"العربية|الحمل,الثور,الجوزاء,السرطان,الأسد,العذراء,الميزان,العقرب,القوس,الجدي,الدلو,الحوت|الشمس,القمر,المريخ,عطارد,المشتري,الزهرة,زحل,راهو,كيتو|المدينة,تطبيق,الآن,تلقائي,إيقاف مؤقت,الطالع,تراجعي,مباشر","zh":"中文|白羊座,金牛座,双子座,巨蟹座,狮子座,处女座,天秤座,天蝎座,射手座,摩羯座,水瓶座,双鱼座|太阳,月亮,火星,水星,木星,金星,土星,罗睺,计都|城市,应用,现在,自动,暂停,上升点,逆行,顺行","ja":"日本語|牡羊座,牡牛座,双子座,蟹座,獅子座,乙女座,天秤座,蠍座,射手座,山羊座,水瓶座,魚座|太陽,月,火星,水星,木星,金星,土星,ラーフ,ケートゥ|都市,適用,現在,オート,一時停止,アセンダント,逆行,順行","ko":"한국어|양자리,황소자리,쌍둥이자리,게자리,사자자리,처녀자리,천칭자리,전갈자리,사수자리,염소자리,물병자리,물고기자리|태양,달,화성,수성,목성,금성,토성,라후,케투|도시,적용,지금,자동,일시정지,상승점,역행,순행","id":"Indonesia|Aries,Taurus,Gemini,Kanker,Leo,Virgo,Libra,Skorpio,Sagitarius,Capricorn,Aquarius,Pisces|Matahari,Bulan,Mars,Merkurius,Jupiter,Venus,Saturnus,Rahu,Ketu|Kota,Terapkan,Sekarang,Otomatis,Jeda,Lagna,Retrograd,Langsung","tr":"Türkçe|Koç,Boğa,İkizler,Yengeç,Aslan,Başak,Terazi,Akrep,Yay,Oğlak,Kova,Balık|Güneş,Ay,Mars,Merkür,Jüpiter,Venüs,Satürn,Rahu,Ketu|Şehir,Uygula,Şimdi,Otomatik,Duraklat,Yükselen,Retro,Doğrudan","it":"Italiano|Ariete,Toro,Gemelli,Cancro,Leone,Vergine,Bilancia,Scorpione,Sagittario,Capricorno,Acquario,Pesci|Sole,Luna,Marte,Mercurio,Giove,Venere,Saturno,Rahu,Ketu|Città,Applica,Adesso,Auto,Pausa,Ascendente,Retrogrado,Diretto","vi":"Tiếng Việt|Bạch Dương,Kim Ngưu,Song Tử,Cự Giải,Sư Tử,Xử Nữ,Thiên Bình,Bọ Cạp,Nhân Mã,Ma Kết,Bảo Bình,Song Ngư|Mặt Trời,Mặt Trăng,Sao Hỏa,Sao Thủy,Sao Mộc,Sao Kim,Sao Thổ,Rahu,Ketu|Thành phố,Áp dụng,Bây giờ,Tự động,Tạm dừng,Cung mọc,Nghịch hành,Thuận hành","th":"ไทย|ราศีเมษ,ราศีพฤษภ,ราศีเมถุน,ราศีกรกฎ,ราศีสิงห์,ราศีกันย์,ราศีตุลย์,ราศีพิจิก,ราศีธนู,ราศีมกร,ราศีกุมภ์,ราศีมีน|อาทิตย์,จันทร์,อังคาร,พุธ,พฤหัสบดี,ศุกร์,เสาร์,ราหู,เกตุ|เมือง,ใช้,ตอนนี้,อัตโนมัติ,หยุดชั่วคราว,ลัคนา,พักร,ตรง","sw":"Kiswahili|Kondoo,Fahali,Mapacha,Kaa,Simba,Mwanamwali,Mizani,Nge,Mshale,Mbuzi,Ndoo,Samaki|Jua,Mwezi,Mirihi,Zebaki,Mshtarii,Zuhura,Zohali,Rahu,Ketu|Mji,Tumia,Sasa,Kiotomatiki,Simamisha,Lagna,Kurudi nyuma,Mbele"};const LN={},DEV=["mr","hi","ne","sa"];
+for(const[c,v]of Object.entries(EXTRA)){const[nm,sg,pl,ui]=v.split("|"),u=ui.split(","),o=Object.assign({},I18N.en),lc=c=="sa"?"hi":c;
+ const sgm=s=>typeof Intl!="undefined"&&Intl.Segmenter?[...new Intl.Segmenter(lc,{granularity:"grapheme"}).segment(s)].map(x=>x.segment):Array.from(s);
+ o.rs=sg.split(",");o.pn=pl.split(",");o.pa=o.pn.map(s=>sgm(s).slice(0,2).join(""));
+ o.city=u[0];o.apply="✔ "+u[1];o.now="⟳ "+u[2];o.auto="▶ "+u[3];o.pause="⏸ "+u[4];o.lagna=u[5];o.lgc=sgm(u[5])[0];o.lgcb=o.lgc+" ("+u[5]+")";o.retro=u[6];o.direct=u[7];
+ o.mo=[...Array(12)].map((_,i)=>new Date(2026,i,1).toLocaleString(lc,{month:"long"}));
+ if(DEV.includes(c)){o.nk=I18N.hi.nk}
+ I18N[c]=o;LN[c]=nm}
+const FULL={"gu":"અશ્વિની,ભરણી,કૃત્તિકા,રોહિણી,મૃગશીર્ષ,આર્દ્રા,પુનર્વસુ,પુષ્ય,આશ્લેષા,મઘા,પૂર્વા ફાલ્ગુની,ઉત્તરા ફાલ્ગુની,હસ્ત,ચિત્રા,સ્વાતિ,વિશાખા,અનુરાધા,જ્યેષ્ઠા,મૂળ,પૂર્વાષાઢા,ઉત્તરાષાઢા,શ્રવણ,ધનિષ્ઠા,શતભિષા,પૂર્વા ભાદ્રપદા,ઉત્તરા ભાદ્રપદા,રેવતી|વર્ષ,મહિનો,દિવસ,કલાક,મિનિટ,સદી સ્કેલ:,વર્ષ સ્કેલ:,દિવસ સ્કેલ (સમય):,ગ્રહોની યાદી,ગ્રહસ્થિતિ કોષ્ટક,ગ્રહ,રાશિ,અંશ,સ્થિતિ","ta":"அஸ்வினி,பரணி,கார்த்திகை,ரோகிணி,மிருகசீரிடம்,திருவாதிரை,புனர்பூசம்,பூசம்,ஆயில்யம்,மகம்,பூரம்,உத்திரம்,அஸ்தம்,சித்திரை,சுவாதி,விசாகம்,அனுஷம்,கேட்டை,மூலம்,பூராடம்,உத்திராடம்,திருவோணம்,அவிட்டம்,சதயம்,பூரட்டாதி,உத்திரட்டாதி,ரேவதி|ஆண்டு,மாதம்,நாள்,மணி,நிமிடம்,நூற்றாண்டு அளவு:,ஆண்டு அளவு:,நாள் அளவு (நேரம்):,கிரகங்கள் பட்டியல்,கிரக நிலை அட்டவணை,கிரகம்,ராசி,பாகை,நிலை","te":"అశ్విని,భరణి,కృత్తిక,రోహిణి,మృగశిర,ఆర్ద్ర,పునర్వసు,పుష్యమి,ఆశ్లేష,మఘ,పూర్వ ఫల్గుణి,ఉత్తర ఫల్గుణి,హస్త,చిత్త,స్వాతి,విశాఖ,అనూరాధ,జ్యేష్ఠ,మూల,పూర్వాషాఢ,ఉత్తరాషాఢ,శ్రవణం,ధనిష్ఠ,శతభిషం,పూర్వాభాద్ర,ఉత్తరాభాద్ర,రేవతి|సంవత్సరం,నెల,రోజు,గంట,నిమిషం,శతాబ్ద స్కేల్:,సంవత్సర స్కేల్:,రోజు స్కేల్ (సమయం):,గ్రహాల జాబితా,గ్రహస్థితి పట్టిక,గ్రహం,రాశి,అంశ,స్థితి","kn":"ಅಶ್ವಿನಿ,ಭರಣಿ,ಕೃತ್ತಿಕಾ,ರೋಹಿಣಿ,ಮೃಗಶಿರ,ಆರ್ದ್ರಾ,ಪುನರ್ವಸು,ಪುಷ್ಯ,ಆಶ್ಲೇಷ,ಮಘ,ಪೂರ್ವ ಫಲ್ಗುಣಿ,ಉತ್ತರ ಫಲ್ಗುಣಿ,ಹಸ್ತ,ಚಿತ್ರಾ,ಸ್ವಾತಿ,ವಿಶಾಖ,ಅನುರಾಧ,ಜ್ಯೇಷ್ಠ,ಮೂಲ,ಪೂರ್ವಾಷಾಢ,ಉತ್ತರಾಷಾಢ,ಶ್ರವಣ,ಧನಿಷ್ಠ,ಶತಭಿಷ,ಪೂರ್ವಾಭಾದ್ರಪದ,ಉತ್ತರಾಭಾದ್ರಪದ,ರೇವತಿ|ವರ್ಷ,ತಿಂಗಳು,ದಿನ,ಗಂಟೆ,ನಿಮಿಷ,ಶತಮಾನ ಮಾಪಕ:,ವರ್ಷ ಮಾಪಕ:,ದಿನ ಮಾಪಕ (ಸಮಯ):,ಗ್ರಹಗಳ ಪಟ್ಟಿ,ಗ್ರಹಸ್ಥಿತಿ ಕೋಷ್ಟಕ,ಗ್ರಹ,ರಾಶಿ,ಅಂಶ,ಸ್ಥಿತಿ","ml":"അശ്വതി,ഭരണി,കാർത്തിക,രോഹിണി,മകയിരം,തിരുവാതിര,പുണർതം,പൂയം,ആയില്യം,മകം,പൂരം,ഉത്രം,അത്തം,ചിത്തിര,ചോതി,വിശാഖം,അനിഴം,തൃക്കേട്ട,മൂലം,പൂരാടം,ഉത്രാടം,തിരുവോണം,അവിട്ടം,ചതയം,പൂരുരുട്ടാതി,ഉത്രട്ടാതി,രേവതി|വർഷം,മാസം,ദിവസം,മണിക്കൂർ,മിനിറ്റ്,ശതകം സ്കെയിൽ:,വർഷ സ്കെയിൽ:,ദിന സ്കെയിൽ (സമയം):,ഗ്രഹങ്ങളുടെ പട്ടിക,ഗ്രഹനില പട്ടിക,ഗ്രഹം,രാശി,അംശം,സ്ഥിതി","bn":"অশ্বিনী,ভরণী,কৃত্তিকা,রোহিণী,মৃগশিরা,আর্দ্রা,পুনর্বসু,পুষ্যা,অশ্লেষা,মঘা,পূর্বফল্গুনী,উত্তরফল্গুনী,হস্তা,চিত্রা,স্বাতী,বিশাখা,অনুরাধা,জ্যেষ্ঠা,মূলা,পূর্বাষাঢ়া,উত্তরাষাঢ়া,শ্রবণা,ধনিষ্ঠা,শতভিষা,পূর্বভাদ্রপদ,উত্তরভাদ্রপদ,রেবতী|বছর,মাস,দিন,ঘণ্টা,মিনিট,শতাব্দী স্কেল:,বছর স্কেল:,দিন স্কেল (সময়):,গ্রহের তালিকা,গ্রহস্থিতি সারণি,গ্রহ,রাশি,অংশ,অবস্থা"};
+for(const[c,v]of Object.entries(FULL)){const[nk,ui]=v.split("|"),o=I18N[c];o.nk=nk.split(",");ui.split(",").forEach((x,i)=>o[["lblY","lblM","lblD","lblH","lblI","scC","scY","scD","plT","tableT","graha","rashiH","ansh","statH"][i]]=x)}
+I18N.mr.tabA="कालचक्र कुंडली";I18N.mr.tabB="जन्म कुंडली";I18N.hi.tabA="कालचक्र कुंडली";I18N.hi.tabB="जन्म कुंडली";I18N.en.tabA="Kaalchakra Kundali";I18N.en.tabB="Birth Chart";for(const c in I18N)if(!I18N[c].tabA){I18N[c].tabA=I18N.en.tabA;I18N[c].tabB=I18N.en.tabB}
+I18N.mr.mn=["हर्षल ✦","नेपच्यून ✦"];I18N.mr.ma=["ह","ने"];I18N.mr.modN="✦ आधुनिक ग्रह: पारंपरिक नऊ ग्रहांत नाहीत; फक्त दाखवण्यासाठी, बलात किंवा दशेत मोजलेले नाहीत.";I18N.hi.mn=["हर्षल ✦","नेपच्यून ✦"];I18N.hi.ma=["ह","ने"];I18N.hi.modN="✦ आधुनिक ग्रह: पारंपरिक नौ ग्रहों में नहीं; केवल प्रदर्शन के लिए, बल या दशा में गिने नहीं गए।";I18N.en.mn=["Uranus ✦","Neptune ✦"];I18N.en.ma=["Ur","Ne"];I18N.en.modN="✦ Modern planets: not among the traditional nine; shown for display only, not counted in strength or dashas.";for(const c in I18N)if(!I18N[c].mn){I18N[c].mn=I18N.en.mn;I18N[c].ma=I18N.en.ma;I18N[c].modN=I18N.en.modN}
+const HELP={"mr":[["१. अ‍ॅपची ओळख",["ज्योतिष संकेत दोन विभागांत आहे: कालचक्र कुंडली (काळ पुढे-मागे सरकवून ग्रहांची चाल पाहणे) आणि जन्म कुंडली (तुमच्या जन्मावरून कुंडली आणि अंदाज).","वरच्या कोपऱ्यातून भाषा बदला (मराठी, हिन्दी, English). कोणत्याही विभागातून '← मागे' दाबून मुख्य पानावर या."]],["२. कालचक्र कुंडली",["शहर, तारीख आणि वेळ भरून 'लागू करा' दाबा, किंवा 'आत्ताची वेळ'.","तीन स्केल: शतक (१९२६–२१२६), वर्ष (१ जानेवारी–३१ डिसेंबर) आणि दिवस (वेळ). स्लायडर हलवा; ग्रह आणि लग्न लगेच बदलतात.","'▶ ऑटो' दाबून काळ आपोआप पुढे चालवा; पायरी निवडता येते. निवडलेला ग्रह राशी बदलला किंवा ग्रहण आले की ऑटो तिथे थांबतो. थांबण्याचे ग्रह 'राशी बदलल्यावर आपोआप थांबा' ओळीत निवडा.","दृश्य पद्धती: 'लग्न प्रत्यक्ष फिरते' (राशी स्थिर) किंवा 'पारंपरिक चक्र' (लग्न नेहमी पहिल्या घरात).","खाली ग्रहांची यादी, तक्ते, नवग्रह, भारतासाठीचे पारंपरिक संकेत, ग्रहणे (⏩ दाबून त्या ग्रहणावर जा) आणि 'पूर्वी असा योग' (गेल्या १०० वर्षांत तशीच स्थिती आणि त्या काळातील घटना) दिसतात."]],["३. जन्म कुंडली",["जन्मतारीख, जन्मवेळ (स्थानिक) आणि जन्मस्थान निवडून 'कुंडली तयार करा' दाबा. जन्मवेळ शक्य तितकी अचूक द्या; वेळ चुकली तर लग्न आणि दशा बदलतात.","दोन कुंडल्या दिसतात: मूळ जन्मकुंडली आणि निवडलेल्या वेळेची कुंडली. तीन स्केल आणि ▶ ऑटोने निवडलेली वेळ बदला; राशी, दशा-अंतर्दशा किंवा ग्रहण बदलले की ऑटो थांबतो.","खाली: ग्रहांची ताकद, क्षेत्रानुसार वाचन (कारणांसह), ग्रह-घर वाचन, महादशा आणि अंतर्दशा, गोचर, युती, प्रतियुती, दृष्टी, योग आणि ग्रहणांचा प्रभाव. 'कारणे' उघडून गुण कसे आले ते पाहा."]],["४. लक्षात ठेवा",["✦ खूण असलेले हर्षल आणि नेपच्यून आधुनिक ग्रह आहेत; ते फक्त दाखवण्यासाठी, बलात किंवा दशेत मोजलेले नाहीत.","गणना अंदाजे (सुमारे १–२ कला) आहे; ग्रहणाचा प्रकार आणि वेळ अंदाजे आहे. अचूकतेसाठी पंचांग किंवा NASA पाहा.","सर्व वाचन पारंपरिक नियमांवर आधारित आहे, ही वैज्ञानिक भविष्यवाणी नाही. आरोग्य, विवाह, पैसा किंवा करिअरचे निर्णय त्यावर घेऊ नका.","तुमची माहिती कुठेही साठवली किंवा पाठवली जात नाही; सर्व गणना तुमच्या डिव्हाइसवरच होते."]]],"hi":[["1. ऐप का परिचय",["ज्योतिष संकेत में दो विभाग हैं: कालचक्र कुंडली (समय आगे-पीछे करके ग्रहों की चाल देखना) और जन्म कुंडली (आपके जन्म से कुंडली और फल)।","ऊपर कोने से भाषा बदलें (मराठी, हिन्दी, English)। किसी भी विभाग से '← वापस' दबाकर मुख्य पृष्ठ पर आएँ।"]],["2. कालचक्र कुंडली",["शहर, तिथि और समय भरकर 'लागू करें' दबाएँ, या 'अभी का समय'।","तीन स्केल: शताब्दी (1926–2126), वर्ष (1 जनवरी–31 दिसंबर) और दिन (समय)। स्लाइडर हिलाएँ; ग्रह और लग्न तुरंत बदलते हैं।","'▶ ऑटो' दबाकर समय अपने आप आगे चलाएँ; कदम चुन सकते हैं। चुना हुआ ग्रह राशि बदले या ग्रहण आए तो ऑटो वहीं रुकता है। रुकने वाले ग्रह 'राशि बदलने पर अपने आप रुकें' पंक्ति में चुनें।","दृश्य पद्धति: 'लग्न प्रत्यक्ष घूमता है' (राशियाँ स्थिर) या 'पारंपरिक चक्र' (लग्न हमेशा पहले भाव में)।","नीचे ग्रहों की सूची, तालिकाएँ, नवग्रह, भारत के लिए पारंपरिक संकेत, ग्रहण (⏩ दबाकर उस ग्रहण पर जाएँ) और 'पहले ऐसा योग' (पिछले 100 वर्षों में वैसी ही स्थिति और उस समय की घटनाएँ) दिखते हैं।"]],["3. जन्म कुंडली",["जन्म तिथि, जन्म समय (स्थानीय) और जन्म स्थान चुनकर 'कुंडली बनाएँ' दबाएँ। जन्म समय यथासंभव सटीक दें; समय गलत हो तो लग्न और दशा बदल जाते हैं।","दो कुंडलियाँ दिखती हैं: मूल जन्म कुंडली और चुने हुए समय की कुंडली। तीन स्केल और ▶ ऑटो से चुना हुआ समय बदलें; राशि, दशा-अंतर्दशा या ग्रहण बदलने पर ऑटो रुकता है।","नीचे: ग्रहों की शक्ति, क्षेत्र के अनुसार पाठ (कारणों सहित), ग्रह-भाव फल, महादशा और अंतर्दशा, गोचर, युति, प्रतियुति, दृष्टि, योग और ग्रहणों का प्रभाव। 'कारण' खोलकर देखें कि अंक कैसे आए।"]],["4. ध्यान रखें",["✦ चिह्न वाले हर्षल और नेपच्यून आधुनिक ग्रह हैं; वे केवल दिखाने के लिए हैं, बल या दशा में गिने नहीं गए।","गणना अनुमानित (लगभग 1–2 कला) है; ग्रहण का प्रकार और समय अनुमानित है। सटीकता के लिए पंचांग या NASA देखें।","सारा पाठ पारंपरिक नियमों पर आधारित है, यह वैज्ञानिक भविष्यवाणी नहीं है। स्वास्थ्य, विवाह, धन या करियर के निर्णय इस पर न लें।","आपकी जानकारी कहीं संग्रहीत या भेजी नहीं जाती; सारी गणना आपके डिवाइस पर ही होती है।"]]],"en":[["1. About the app",["Jyotish Sanket has two sections: Kaalchakra Kundali (move time forward and back to watch the planets) and Birth Chart (a chart and readings from your birth).","Change the language from the top corner (Marathi, Hindi, English). From any section, press '← Back' to return to the main page."]],["2. Kaalchakra Kundali",["Enter the city, date and time and press 'Apply', or press 'Now'.","Three scales: century (1926–2126), year (1 January–31 December) and day (time). Move a slider and the planets and ascendant change at once.","Press '▶ Auto' to run time forward automatically; you can choose the step. Auto stops when a chosen planet changes sign or an eclipse occurs. Choose the planets to stop on in the 'Auto-pause when sign changes' row.","View modes: 'Lagna moves' (signs stay fixed) or 'Traditional' (the ascendant is always the first house).","Below you will find the planet list, tables, Navagraha, traditional indications for India, eclipses (press ⏩ to jump to one) and 'Same configuration earlier' (the same positions in the last 100 years and the events of those times)."]],["3. Birth Chart",["Choose the date of birth, time of birth (local) and place of birth, then press 'Create chart'. Give the birth time as exactly as you can; if it is off, the ascendant and dashas change.","Two charts appear: the original birth chart and the chart for the selected time. Change the selected time with the three scales and ▶ Auto; Auto stops when a sign, dasha/antardasha or eclipse changes.","Below: planet strength, area-wise reading (with reasons), planet-in-house readings, Mahadasha and Antardasha, transits, conjunctions, oppositions, aspects, yogas and the effect of eclipses. Open 'Reasons' to see how the scores arose."]],["4. Please remember",["Uranus and Neptune, marked ✦, are modern planets; they are shown for display only and are not counted in strength or dashas.","Calculations are approximate (about 1–2 arcminutes); eclipse type and time are approximate. Check a panchang or NASA for precision.","All readings follow traditional rules and are not scientific predictions. Do not base health, marriage, money or career decisions on them.","Your information is not stored or sent anywhere; all calculations run on your device."]]]};
+Object.assign(I18N.mr,{"back": "← मागे", "homeSub": "ग्रह, राशी, दशा आणि ग्रहणांचा अनुभव", "cardAd": "काळाच्या प्रवासात ग्रहांची चाल, राशी बदल आणि ग्रहणे: शतक, वर्ष आणि दिवस स्केलसह", "cardBd": "तुमची जन्मकुंडली, महादशा, गोचर, युती-दृष्टी, योग आणि अंदाज", "helpB": "कसे वापरावे"});Object.assign(I18N.hi,{"back": "← वापस", "homeSub": "ग्रह, राशि, दशा और ग्रहणों का अनुभव", "cardAd": "समय की यात्रा में ग्रहों की चाल, राशि परिवर्तन और ग्रहण: शताब्दी, वर्ष और दिन स्केल के साथ", "cardBd": "आपकी जन्म कुंडली, महादशा, गोचर, युति-दृष्टि, योग और फल", "helpB": "कैसे उपयोग करें"});Object.assign(I18N.en,{"back": "← Back", "homeSub": "Explore planets, signs, dashas and eclipses", "cardAd": "Planetary motion, sign changes and eclipses across time, with century, year and day scales", "cardBd": "Your birth chart, dashas, transits, conjunctions, aspects, yogas and readings", "helpB": "How to use"});for(const c in I18N)if(!I18N[c].back)Object.assign(I18N[c],I18N.en,{title:I18N[c].title,mn:I18N[c].mn,ma:I18N[c].ma});
+let LG="mr";try{const sv=localStorage.getItem("kk-lang");if(["mr","hi","en"].includes(sv))LG=sv}catch(_){}
+const tt=k=>I18N[LG][k],cname=c=>DEV.includes(LG)?c[0]:EN[CITIES.indexOf(c)];
+function fillCitiesL(sel){const gs={};CITIES.forEach((c,i)=>{const g=(GL[LG]||(DEV.includes(LG)?{}:GL.en))[c[4]]||c[4];(gs[g]=gs[g]||Object.assign(document.createElement("optgroup"),{label:g})).appendChild(new Option(cname(c),i))});Object.values(gs).forEach(g=>sel.appendChild(g))}
+function buildStop(){const ck={};document.querySelectorAll("input.stp").forEach(x=>ck[x.value]=x.checked);$("stopRow").innerHTML=PLA.map(p=>`<label style="margin-right:10px;white-space:nowrap"><input type="checkbox" class="stp" value="${p[0]}" ${(p[0]=="ur"||p[0]=="ne"?ck[p[0]]===true:ck[p[0]]!==false)?"checked":""}> ${p[2]}</label>`).join("")+`<label style="white-space:nowrap"><input type="checkbox" class="stp" value="lg" ${ck.lg?"checked":""}> ${tt("lgcb")}</label><label style="white-space:nowrap;margin-left:10px"><input type="checkbox" class="stp" value="ecl" ${ck.ecl===false?"":"checked"}> ${ECX[ECX[LG]?LG:"en"].chk}</label>`}
+function applyLang(l){LG=l;const D=I18N[l];RS=D.rs;NK=D.nk;MO=D.mo;PL.forEach((p,i)=>{p[1]=D.pn[i];p[2]=D.pa[i]});PL2.forEach((p,i)=>{p[1]=D.mn[i];p[2]=D.ma[i]});$("modN").textContent=D.modN;
+ document.documentElement.lang=l;document.documentElement.dir=["ar","ur"].includes(l)?"rtl":"ltr";document.title=D.title;
+ document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=D[e.dataset.t]});
+ const ov={1440:"d1",4320:"d3",10080:"d7",43200:"d30",525600:"y1",5:"m5",15:"m15",60:"h1"};
+ ["stc","sty","std","bstc","bsty","bstd"].forEach(id=>[...$(id).options].forEach(o=>o.text=D[ov[o.value]]));
+ const cv=$("city").value;$("city").innerHTML="";fillCitiesL($("city"));$("city").value=cv;
+ [...$("fm").options].forEach((o,i)=>o.text=MO[i]);
+ for(const k of["c","y","d"])$(AB[k]).textContent=act==k?D.pause:D.auto;
+ buildStop();buildPat();buildBirth();buildBStop();render();renderBirthTab();renderHelp()}
+const IND={
+mr:{t:"भारतासाठी ज्योतिषीय संकेत (पारंपरिक)",d:"हे संकेत भारताच्या कुंडलीवरून (१५ ऑगस्ट १९४७, वृषभ लग्न, कर्क रास) गोचर ग्रहस्थितीच्या पारंपरिक नियमांनी काढले आहेत. ही वैज्ञानिक भविष्यवाणी नाही; फक्त माहिती व मनोरंजनासाठी. आर्थिक, आरोग्य किंवा सुरक्षा निर्णयांसाठी वापरू नका.",
+all:["एकूण कल: अनुकूल","एकूण कल: मिश्र","एकूण कल: संयमाचा काळ"],
+sea:["उन्हाळा","उन्हाळा, मान्सूनपूर्व तयारी","मान्सूनचे आगमन","पावसाळा, शेतीचा हंगाम","पावसाळा, सणांची तयारी","पाऊस परतीकडे","दिवाळी-सणांचा काळ","हिवाळ्याची सुरुवात","हिवाळा","संक्रांत, कापणीचा काळ","वसंताची चाहूल","वसंत, नववर्षाचा काळ"],
+mood:["उत्साही, कृतिशील सार्वजनिक मनोवृत्ती","स्थिर, व्यवहारी मनोवृत्ती","संवाद आणि चर्चेला चालना","भावनिक, संवेदनशील मनोवृत्ती"],
+sun:s=>`ऋतू/हंगाम (सूर्य ${RS[s]}): ${IND.mr.sea[s]}`,moon:(s,n)=>`चंद्र ${RS[s]}, ${NK[n]} नक्षत्र: ${IND.mr.mood[s%4]}`,
+jup:(s,h,g)=>`गुरू ${RS[s]} राशीत (भारताच्या चंद्रापासून ${h} वे स्थान): `+(g?"अनुकूल — शिक्षण, अर्थव्यवस्था आणि सामाजिक सलोख्याला आधार.":"मिश्र फल — संयम आणि नियोजन उपयुक्त."),
+sat:(s,h,m)=>`शनी ${RS[s]} राशीत (चंद्रापासून ${h} वे स्थान): `+{sade:"साडेसातीचा टप्पा — जबाबदारी, शिस्त आणि दीर्घकालीन सुधारणांवर भर.",s8:"अष्टम शनी — कसोटीचा काळ; सावधगिरी आणि पायाभूत सुधारणा.",good:"अनुकूल — कष्टांचे फळ मिळण्याची शक्यता.",mid:"सामान्य, स्थिर प्रभाव."}[m],
+mars:s=>`मंगळ ${RS[s]} राशीत: `+([0,7,9].includes(s)?"बलवान — संरक्षण, सुरक्षा आणि पायाभूत प्रकल्पांत गती.":s==3?"नीच — घाई टाळा, ऊर्जा संयमाने वापरा.":"सामान्य ऊर्जा."),
+rahu:(a,b)=>`राहू ${RS[a]}, केतू ${RS[b]}: तंत्रज्ञान, परदेशी संबंध आणि अनपेक्षित घडामोडींकडे लक्ष ठेवण्याचा काळ.`,
+retro:n=>`वक्री ग्रह: ${n} — जुन्या विषयांचा पुनर्विचार; कामे लांबण्याची शक्यता.`},
+en:{t:"Traditional astrological indications for India",d:"Derived from India's chart (15 Aug 1947, Taurus ascendant, Cancer Moon) using traditional transit rules. This is NOT a scientific prediction; for information and entertainment only. Do not use it for financial, health or safety decisions.",
+all:["Overall trend: favourable","Overall trend: mixed","Overall trend: a time for restraint"],
+sea:["Summer","Summer, pre-monsoon preparation","Monsoon arrives","Monsoon, farming season","Monsoon, festival preparations","Monsoon retreating","Diwali festival season","Early winter","Winter","Sankranti, harvest season","Hint of spring","Spring, new-year season"],
+mood:["Energetic, action-oriented public mood","Steady, practical public mood","Conversation and debate are stimulated","Emotional, sensitive public mood"],
+sun:s=>`Season (Sun in ${RS[s]}): ${IND.en.sea[s]}`,moon:(s,n)=>`Moon in ${RS[s]}, ${NK[n]}: ${IND.en.mood[s%4]}`,
+jup:(s,h,g)=>`Jupiter in ${RS[s]} (house ${h} from India's Moon): `+(g?"favourable, supporting education, the economy and social harmony.":"mixed results; patience and planning help."),
+sat:(s,h,m)=>`Saturn in ${RS[s]} (house ${h} from the Moon): `+{sade:"Sade Sati phase, emphasising responsibility, discipline and long-term reform.",s8:"eighth-house Saturn, a testing period; caution and foundational reforms.",good:"favourable, hard work likely to bear fruit.",mid:"neutral, steady influence."}[m],
+mars:s=>`Mars in ${RS[s]}: `+([0,7,9].includes(s)?"strong, momentum in defence, security and infrastructure.":s==3?"debilitated, avoid haste and use energy with restraint.":"ordinary energy."),
+rahu:(a,b)=>`Rahu in ${RS[a]}, Ketu in ${RS[b]}: watch technology, foreign relations and unexpected developments.`,
+retro:n=>`Retrograde: ${n}, a time to revisit old matters; delays are possible.`}};
+function renderIndia(sd,rt){const T=IND[IND[LG]?LG:"en"],sg=k=>Math.floor(sd[k]/30),h=x=>((Math.floor(x/30)-3+12)%12)+1,jh=h(sd.ju),sh=h(sd.sa),jg=[2,5,7,9,11].includes(jh),sgd=[3,6,11].includes(sh),sade=[12,1,2].includes(sh),s8=sh==8;
+ const L=[T.sun(sg("su")),T.moon(sg("mo"),info(sd.mo).n),T.jup(sg("ju"),jh,jg),T.sat(sg("sa"),sh,sade?"sade":s8?"s8":sgd?"good":"mid"),T.mars(sg("ma")),T.rahu(sg("ra"),sg("ke"))];
+ const rr=["ju","sa","ma","me","ve"].filter(k=>rt[k]).map(k=>PL.find(p=>p[0]==k)[1]);if(rr.length)L.push(T.retro(rr.join(", ")));
+ const sc=(jg?1:0)+(sade||s8?-1:sgd?1:0);
+ $("indB").innerHTML="<p style='margin:0'><b>"+T.all[sc>0?0:sc<0?2:1]+"</b></p><ul>"+L.map(x=>"<li>"+x+"</li>").join("")+"</ul>";$("indT").textContent=T.t;$("indD").textContent=T.d}
+const EV=`1927-05-21|W|Lindbergh completes first solo transatlantic flight|लिंडबर्गचे पहिले एकट्याचे अटलांटिक विमानउड्डाण
+1927-10-06|W|The Jazz Singer, first feature "talkie", released|पहिला बोलपट 'द जॅझ सिंगर' प्रदर्शित
+1928-09-28|W|Fleming notices penicillin|फ्लेमिंगला पेनिसिलिनचा शोध
+1929-10-29|W|Wall Street Crash|वॉल स्ट्रीट शेअर बाजार कोसळला
+1930-03-12|I|Gandhi begins the Dandi Salt March|गांधींची दांडी यात्रा सुरू
+1930-07-13|W|First FIFA World Cup begins|पहिला फुटबॉल विश्वचषक सुरू
+1931-03-05|I|Gandhi–Irwin Pact signed|गांधी-आयर्विन करार
+1931-03-23|I|Bhagat Singh, Rajguru and Sukhdev hanged|भगतसिंग, राजगुरू, सुखदेव यांना फाशी
+1931-05-01|W|Empire State Building opens|एम्पायर स्टेट बिल्डिंग खुली
+1931-09-18|W|Japan invades Manchuria (Mukden Incident)|जपानचे मांचुरियावर आक्रमण
+1932-06-25|I|India plays its first Test cricket match|भारताचा पहिला कसोटी सामना
+1933-01-30|W|Hitler becomes Chancellor of Germany|हिटलर जर्मनीचा चॅन्सलर झाला
+1934-01-15|I|Bihar–Nepal earthquake|बिहार-नेपाळ भूकंप
+1935-08-02|I|Government of India Act 1935 enacted|भारत सरकार कायदा १९३५
+1935-10-03|W|Italy invades Ethiopia|इटलीचे इथिओपियावर आक्रमण
+1936-07-17|W|Spanish Civil War begins|स्पॅनिश यादवी युद्ध सुरू
+1936-08-01|W|Berlin Olympic Games open|बर्लिन ऑलिम्पिक सुरू
+1937-07-07|W|Second Sino-Japanese War begins|चीन-जपान दुसरे युद्ध सुरू
+1938-03-12|W|Germany annexes Austria (Anschluss)|जर्मनीकडून ऑस्ट्रियाचे विलीनीकरण
+1938-09-30|W|Munich Agreement signed|म्युनिक करार
+1938-11-09|W|Kristallnacht pogrom in Germany|जर्मनीत क्रिस्टलनाख्त हिंसाचार
+1939-08-23|W|Molotov–Ribbentrop Pact signed|जर्मनी-सोव्हिएत अनाक्रमण करार
+1939-09-01|W|World War II begins|दुसरे महायुद्ध सुरू
+1940-05-10|W|Churchill becomes British Prime Minister|चर्चिल ब्रिटनचे पंतप्रधान झाले
+1940-06-22|W|France signs armistice with Germany|फ्रान्सचा जर्मनीशी युद्धविराम
+1940-09-07|W|The Blitz of London begins|लंडनवर बॉम्बहल्ले (ब्लिट्झ) सुरू
+1941-06-22|W|Germany invades the Soviet Union|जर्मनीचे सोव्हिएत संघावर आक्रमण
+1941-12-07|W|Attack on Pearl Harbor|पर्ल हार्बरवर हल्ला
+1942-06-04|W|Battle of Midway|मिडवेची लढाई
+1942-08-08|I|Quit India resolution passed|भारत छोडो ठराव मंजूर
+1942-12-02|W|First controlled nuclear chain reaction|पहिली नियंत्रित अणुसाखळी अभिक्रिया
+1943-02-02|W|German surrender at Stalingrad|स्टालिनग्राडमध्ये जर्मन शरणागती
+1944-06-06|W|D-Day landings in Normandy|नॉर्मंडी उतरण (डी-डे)
+1944-07-01|W|Bretton Woods conference begins|ब्रेटन वूड्स परिषद सुरू
+1945-04-12|W|President Franklin Roosevelt dies|राष्ट्राध्यक्ष रूझवेल्ट यांचे निधन
+1945-04-30|W|Hitler dies|हिटलरचा मृत्यू
+1945-05-08|W|Germany surrenders (VE Day)|जर्मनीची शरणागती
+1945-08-06|W|Atomic bomb dropped on Hiroshima|हिरोशिमावर अणुबॉम्ब
+1945-08-09|W|Atomic bomb dropped on Nagasaki|नागासाकीवर अणुबॉम्ब
+1945-08-15|W|Japan announces surrender|जपानची शरणागतीची घोषणा
+1945-10-24|W|United Nations founded|संयुक्त राष्ट्रांची स्थापना
+1946-03-24|I|British Cabinet Mission arrives in India|ब्रिटिश कॅबिनेट मिशन भारतात
+1946-10-01|W|Nuremberg trials verdicts|न्यूरेमबर्ग खटल्यांचे निकाल
+1947-06-03|I|Mountbatten Plan announces Partition of India|फाळणीची माउंटबॅटन योजना जाहीर
+1947-06-05|W|Marshall Plan announced|मार्शल योजना जाहीर
+1947-08-15|I|India gains independence|भारताला स्वातंत्र्य
+1947-10-26|I|Jammu and Kashmir accedes to India|जम्मू-काश्मीरचे भारतात विलीनीकरण
+1947-12-23|W|Transistor invented at Bell Labs|बेल लॅब्समध्ये ट्रान्झिस्टरचा शोध
+1948-01-30|I|Mahatma Gandhi assassinated|महात्मा गांधींची हत्या
+1948-05-14|W|State of Israel declared|इस्रायलची स्थापना जाहीर
+1948-06-24|W|Berlin Blockade begins|बर्लिन नाकेबंदी सुरू
+1948-09-17|I|Hyderabad state integrated into India|हैदराबाद संस्थान भारतात विलीन
+1948-12-10|W|Universal Declaration of Human Rights adopted|मानवी हक्कांचा जागतिक जाहीरनामा
+1949-04-04|W|NATO founded|नाटोची स्थापना
+1949-08-29|W|Soviet Union tests its first atomic bomb|सोव्हिएत संघाची पहिली अणुचाचणी
+1949-10-01|W|People's Republic of China proclaimed|चीनचे प्रजासत्ताक जाहीर
+1950-01-26|I|Constitution of India comes into force|भारताचे संविधान लागू
+1950-06-25|W|Korean War begins|कोरियन युद्ध सुरू
+1951-10-25|I|First general elections begin|पहिल्या सार्वत्रिक निवडणुका सुरू
+1952-02-06|W|Elizabeth II becomes Queen|एलिझाबेथ दुसऱ्या ब्रिटनच्या राणी झाल्या
+1952-05-13|I|First Parliament of India meets|भारताची पहिली संसद भरली
+1952-11-01|W|First hydrogen bomb test|पहिली हायड्रोजन बॉम्ब चाचणी
+1953-03-05|W|Stalin dies|स्टालिनचे निधन
+1953-04-25|W|DNA double-helix structure published|डीएनएच्या संरचनेचा शोधनिबंध प्रकाशित
+1953-05-29|W|Hillary and Tenzing reach Everest summit|हिलरी आणि तेनसिंग एव्हरेस्टवर
+1953-07-27|W|Korean War armistice signed|कोरियन युद्धविराम करार
+1953-10-01|I|Andhra State formed|आंध्र राज्याची स्थापना
+1954-05-07|W|French defeat at Dien Bien Phu|दिएन बिएन फूची लढाई, फ्रान्सचा पराभव
+1954-05-17|W|US Supreme Court rules in Brown v. Board of Education|अमेरिकी सर्वोच्च न्यायालयाचा शाळा-वर्णभेद विरोधी निकाल
+1955-04-18|W|Bandung Conference of Asian-African nations|आफ्रो-आशियाई बांडुंग परिषद
+1955-05-14|W|Warsaw Pact formed|वॉर्सा करार
+1955-12-01|W|Rosa Parks arrested, Montgomery bus boycott begins|रोझा पार्क्सला अटक, बस बहिष्कार सुरू
+1956-07-26|W|Egypt nationalises the Suez Canal|इजिप्तकडून सुएझ कालव्याचे राष्ट्रीयीकरण
+1956-10-23|W|Hungarian Revolution begins|हंगेरीतील उठाव सुरू
+1956-11-01|I|States reorganised on linguistic lines|भाषावार प्रांतरचना
+1957-03-06|W|Ghana gains independence|घानाला स्वातंत्र्य
+1957-03-25|W|Treaty of Rome signed|रोमचा करार (युरोपीय समुदाय)
+1957-10-04|W|Sputnik 1 launched|स्पुटनिक-१ प्रक्षेपित
+1959-01-01|W|Cuban Revolution triumphs|क्युबन क्रांती विजयी
+1959-03-17|I|Dalai Lama flees Tibet to India|दलाई लामा तिबेटमधून भारतात
+1960-05-01|I|Maharashtra and Gujarat states formed|महाराष्ट्र आणि गुजरात राज्यांची स्थापना
+1961-04-12|W|Yuri Gagarin, first human in space|गागारिन, अवकाशातील पहिला माणूस
+1961-08-13|W|Berlin Wall construction begins|बर्लिन भिंतीचे बांधकाम सुरू
+1961-12-19|I|Goa liberated from Portuguese rule|गोवा पोर्तुगीज राजवटीतून मुक्त
+1962-10-16|W|Cuban Missile Crisis begins|क्युबा क्षेपणास्त्र संकट सुरू
+1962-10-20|I|Sino-Indian War begins|भारत-चीन युद्ध सुरू
+1963-11-22|W|President Kennedy assassinated|राष्ट्राध्यक्ष केनेडींची हत्या
+1964-05-27|I|Jawaharlal Nehru dies|पंडित नेहरूंचे निधन
+1964-07-02|W|US Civil Rights Act signed|अमेरिकेचा नागरी हक्क कायदा
+1964-10-16|W|China's first nuclear test|चीनची पहिली अणुचाचणी
+1965-08-05|I|Indo-Pakistani War of 1965 begins|१९६५ चे भारत-पाक युद्ध सुरू
+1966-01-11|I|Prime Minister Lal Bahadur Shastri dies in Tashkent|पंतप्रधान लालबहादूर शास्त्री यांचे ताश्कंदमध्ये निधन
+1966-01-24|I|Indira Gandhi sworn in as Prime Minister|इंदिरा गांधींनी पंतप्रधानपदाची शपथ घेतली
+1966-07-30|W|England wins the FIFA World Cup|इंग्लंडने फुटबॉल विश्वचषक जिंकला
+1967-06-05|W|Six-Day War begins|सहा दिवसांचे युद्ध सुरू
+1968-04-04|W|Martin Luther King Jr. assassinated|मार्टिन ल्यूथर किंगची हत्या
+1969-07-19|I|Fourteen major banks nationalised in India|१४ प्रमुख बँकांचे राष्ट्रीयीकरण
+1969-07-20|W|Apollo 11 Moon landing|अपोलो-११ चंद्रावर उतरले
+1969-08-15|W|Woodstock festival begins|वुडस्टॉक महोत्सव सुरू
+1969-10-29|W|First ARPANET message sent (internet precursor)|पहिला ARPANET संदेश (इंटरनेटची सुरुवात)
+1971-08-15|W|US ends dollar convertibility to gold|अमेरिकेने डॉलरची सोन्याशी परिवर्तनीयता संपवली
+1971-11-15|W|Intel releases the first microprocessor|इंटेलचा पहिला मायक्रोप्रोसेसर
+1971-12-03|I|Indo-Pakistani War of 1971 begins|१९७१ चे भारत-पाक युद्ध सुरू
+1971-12-16|I|Bangladesh liberated, Pakistan surrenders in Dhaka|बांगलादेश मुक्त, पाकिस्तानची शरणागती
+1972-02-21|W|Nixon visits China|निक्सन यांची चीन भेट
+1972-07-02|I|Shimla Agreement signed|शिमला करार
+1972-09-05|W|Munich Olympics attack|म्युनिक ऑलिम्पिकमधील हल्ला
+1973-10-06|W|Yom Kippur War begins|योम किप्पूर युद्ध सुरू
+1973-10-17|W|OPEC oil embargo begins|OPEC चा तेल बहिष्कार सुरू
+1974-05-18|I|India's first nuclear test at Pokhran|पोखरण येथे पहिली अणुचाचणी
+1974-08-09|W|Nixon resigns|निक्सन यांचा राजीनामा
+1975-04-19|I|India launches its first satellite Aryabhata|भारताचा पहिला उपग्रह आर्यभट्ट प्रक्षेपित
+1975-04-30|W|Fall of Saigon, Vietnam War ends|सायगावचे पतन, व्हिएतनाम युद्ध संपले
+1975-06-25|I|Emergency declared in India|भारतात आणीबाणी लागू
+1976-07-28|W|Tangshan earthquake in China|चीनमधील तांगशान भूकंप
+1977-03-21|I|Emergency ends in India|भारतातील आणीबाणी संपली
+1977-08-20|W|Voyager 2 launched|व्हॉयेजर-२ प्रक्षेपित
+1978-07-25|W|First IVF baby born|पहिल्या टेस्ट-ट्यूब बाळाचा जन्म
+1979-02-01|W|Khomeini returns to Iran|खोमेनींचे इराणमध्ये आगमन
+1979-12-24|W|Soviet Union invades Afghanistan|सोव्हिएत संघाचे अफगाणिस्तानवर आक्रमण
+1980-09-22|W|Iran–Iraq War begins|इराण-इराक युद्ध सुरू
+1980-12-08|W|John Lennon killed|जॉन लेनन यांची हत्या
+1981-04-12|W|First Space Shuttle flight|पहिले स्पेस शटल उड्डाण
+1981-08-12|W|IBM launches the Personal Computer|IBM चा पर्सनल कॉम्प्युटर बाजारात
+1982-04-02|W|Falklands War begins|फॉकलंड युद्ध सुरू
+1982-11-19|I|Asian Games open in New Delhi|नवी दिल्लीत आशियाई क्रीडा स्पर्धा सुरू
+1983-06-25|I|India wins the Cricket World Cup|भारताने क्रिकेट विश्वचषक जिंकला
+1984-04-03|I|Rakesh Sharma launched to space|राकेश शर्मा अवकाशात झेपावले
+1984-10-31|I|Prime Minister Indira Gandhi assassinated|पंतप्रधान इंदिरा गांधींची हत्या
+1984-12-03|I|Bhopal gas tragedy|भोपाळ वायुगळती दुर्घटना
+1985-03-11|W|Gorbachev becomes Soviet leader|गोर्बाचेव्ह सोव्हिएत नेते झाले
+1985-09-19|W|Mexico City earthquake|मेक्सिको सिटी भूकंप
+1986-01-28|W|Space Shuttle Challenger disaster|स्पेस शटल चॅलेंजर दुर्घटना
+1986-04-26|W|Chernobyl nuclear disaster|चेर्नोबिल अणुदुर्घटना
+1986-06-22|W|Maradona's "Hand of God" World Cup match|मॅराडोनाचा 'हँड ऑफ गॉड' विश्वचषक सामना
+1987-10-19|W|Black Monday stock market crash|'ब्लॅक मंडे' शेअर बाजार कोसळला
+1988-12-21|W|Lockerbie bombing|लॉकरबी विमान बॉम्बस्फोट
+1989-03-12|W|Tim Berners-Lee proposes the World Wide Web|टिम बर्नर्स-ली यांचा वर्ल्ड वाइड वेबचा प्रस्ताव
+1989-06-04|W|Tiananmen Square crackdown|तियानानमेन चौकातील कारवाई
+1989-11-09|W|Berlin Wall falls|बर्लिनची भिंत पडली
+1990-02-11|W|Nelson Mandela released from prison|नेल्सन मंडेला तुरुंगातून मुक्त
+1990-04-24|W|Hubble Space Telescope launched|हबल अवकाश दुर्बीण प्रक्षेपित
+1990-08-02|W|Iraq invades Kuwait|इराकचे कुवेतवर आक्रमण
+1990-08-07|I|Mandal Commission recommendations announced for implementation|मंडल आयोगाच्या शिफारशी लागू करण्याची घोषणा
+1990-10-03|W|German reunification|जर्मनीचे एकीकरण
+1991-01-17|W|Gulf War air campaign begins|आखाती युद्ध सुरू
+1991-05-21|I|Rajiv Gandhi assassinated|राजीव गांधींची हत्या
+1991-07-24|I|India's economic liberalisation budget|आर्थिक उदारीकरणाचा अर्थसंकल्प
+1991-08-06|W|First public website goes online|पहिले सार्वजनिक संकेतस्थळ सुरू
+1991-08-19|W|Failed coup in the Soviet Union|सोव्हिएत संघातील अयशस्वी बंड
+1991-12-26|W|Soviet Union dissolved|सोव्हिएत संघाचे विघटन
+1992-12-06|I|Babri Masjid demolished at Ayodhya|अयोध्येत बाबरी मशीद पाडली
+1993-03-12|I|Mumbai serial bomb blasts|मुंबईतील साखळी बॉम्बस्फोट
+1993-09-30|I|Latur earthquake in Maharashtra|महाराष्ट्रातील लातूर भूकंप
+1993-11-01|W|European Union comes into being (Maastricht Treaty)|युरोपीय संघ अस्तित्वात (मास्ट्रिख्त करार)
+1994-04-06|W|Rwandan genocide begins|रवांडातील नरसंहार सुरू
+1994-04-27|W|South Africa's first democratic election|दक्षिण आफ्रिकेची पहिली लोकशाही निवडणूक
+1995-04-19|W|Oklahoma City bombing|ओक्लाहोमा सिटी बॉम्बस्फोट
+1996-07-05|W|Dolly the sheep, first cloned mammal, is born|डॉली मेंढी, पहिला क्लोन केलेला सस्तन प्राणी
+1997-07-01|W|Hong Kong handed over to China|हाँगकाँग चीनकडे हस्तांतरित
+1997-07-02|W|Asian financial crisis begins|आशियाई आर्थिक संकट सुरू
+1997-08-31|W|Princess Diana dies|राजकुमारी डायना यांचे निधन
+1998-05-11|I|Pokhran-II nuclear tests|पोखरण-२ अणुचाचण्या
+1998-09-04|W|Google founded|गुगलची स्थापना
+1999-01-01|W|Euro introduced|युरो चलन सुरू
+1999-05-03|I|Kargil War begins|कारगिल युद्ध सुरू
+1999-10-29|I|Odisha super cyclone|ओडिशातील महाचक्रीवादळ
+1999-12-24|I|Indian Airlines flight IC-814 hijacked|इंडियन एअरलाइन्सचे IC-814 विमान अपहृत
+2000-11-01|I|Chhattisgarh state formed (Uttarakhand and Jharkhand followed)|छत्तीसगड राज्याची स्थापना (उत्तराखंड, झारखंडही पाठोपाठ)
+2001-01-26|I|Gujarat (Bhuj) earthquake|गुजरात (भूज) भूकंप
+2001-09-11|W|September 11 attacks|११ सप्टेंबरचे हल्ले
+2001-10-07|W|US-led invasion of Afghanistan begins|अमेरिकेचे अफगाणिस्तानवर आक्रमण
+2001-12-13|I|Attack on the Indian Parliament|भारतीय संसदेवर हल्ला
+2003-02-01|W|Space Shuttle Columbia disaster|स्पेस शटल कोलंबिया दुर्घटना
+2003-03-20|W|Iraq War begins|इराक युद्ध सुरू
+2003-04-14|W|Human Genome Project completed|मानवी जनुकशास्त्र प्रकल्प पूर्ण
+2004-02-04|W|Facebook launched|फेसबुक सुरू
+2004-05-01|W|EU expands by ten countries|युरोपीय संघात दहा नवीन देश
+2004-05-22|I|Manmohan Singh sworn in as Prime Minister|मनमोहन सिंग यांनी पंतप्रधानपदाची शपथ घेतली
+2004-12-26|W|Indian Ocean earthquake and tsunami|हिंद महासागरातील भूकंप व त्सुनामी
+2005-07-26|I|Mumbai floods|मुंबईतील महापूर
+2005-08-29|W|Hurricane Katrina hits New Orleans|कतरिना चक्रीवादळाचा न्यू ऑर्लिन्सला तडाखा
+2005-10-08|W|Kashmir earthquake|काश्मीर भूकंप
+2005-10-12|I|Right to Information Act comes into force|माहितीचा अधिकार कायदा लागू
+2006-07-11|I|Mumbai train bombings|मुंबई लोकल बॉम्बस्फोट
+2007-06-29|W|First iPhone released|पहिला आयफोन बाजारात
+2007-09-24|I|India wins the first T20 World Cup|भारताने पहिला टी-२० विश्वचषक जिंकला
+2008-05-12|W|Sichuan earthquake in China|चीनमधील सिचुआन भूकंप
+2008-08-08|W|Beijing Olympics open|बीजिंग ऑलिम्पिक सुरू
+2008-09-15|W|Lehman Brothers collapses|लेहमन ब्रदर्स कोसळली (जागतिक वित्तीय संकट)
+2008-10-22|I|Chandrayaan-1 launched|चांद्रयान-१ प्रक्षेपित
+2008-11-26|I|Mumbai terror attacks|मुंबईवर दहशतवादी हल्ले
+2009-01-20|W|Barack Obama inaugurated as US President|बराक ओबामा अमेरिकेचे राष्ट्राध्यक्ष झाले
+2010-01-12|W|Haiti earthquake|हैतीमधील भूकंप
+2010-10-03|I|Commonwealth Games open in Delhi|दिल्लीत राष्ट्रकुल स्पर्धा सुरू
+2010-12-17|W|Arab Spring begins in Tunisia|ट्युनिशियात 'अरब स्प्रिंग' सुरू
+2011-03-11|W|Tohoku earthquake, tsunami and Fukushima disaster|जपानमधील भूकंप, त्सुनामी व फुकुशिमा
+2011-04-02|I|India wins the Cricket World Cup|भारताने क्रिकेट विश्वचषक जिंकला
+2011-05-02|W|Osama bin Laden killed|ओसामा बिन लादेन मारला गेला
+2012-07-04|W|Higgs boson discovery announced|हिग्ज बोसॉनच्या शोधाची घोषणा
+2013-03-13|W|Pope Francis elected|पोप फ्रान्सिस यांची निवड
+2013-06-16|I|Kedarnath floods in Uttarakhand|उत्तराखंडमधील केदारनाथ महापूर
+2013-11-05|I|Mangalyaan launched|मंगळयान प्रक्षेपित
+2014-05-26|I|Narendra Modi sworn in as Prime Minister|नरेंद्र मोदींनी पंतप्रधानपदाची शपथ घेतली
+2014-09-24|I|Mangalyaan enters Mars orbit|मंगळयान मंगळाच्या कक्षेत
+2015-04-25|W|Nepal earthquake|नेपाळ भूकंप
+2015-09-14|W|Gravitational waves first detected|गुरुत्वीय लहरींचा पहिला शोध
+2015-12-12|W|Paris climate agreement adopted|पॅरिस हवामान करार
+2016-06-23|W|Brexit referendum|ब्रेक्झिट सार्वमत
+2016-11-08|I|Demonetisation announced in India|भारतात नोटाबंदी जाहीर
+2017-01-20|W|Donald Trump inaugurated as US President|डोनाल्ड ट्रम्प अमेरिकेचे राष्ट्राध्यक्ष झाले
+2017-07-01|I|GST introduced in India|भारतात जीएसटी लागू
+2018-09-06|I|Supreme Court decriminalises Section 377|कलम ३७७ संदर्भात सर्वोच्च न्यायालयाचा निकाल
+2019-02-14|I|Pulwama attack|पुलवामा हल्ला
+2019-04-10|W|First image of a black hole released|कृष्णविवराचे पहिले छायाचित्र प्रसिद्ध
+2019-08-05|I|Article 370 revoked|कलम ३७० रद्द
+2019-11-09|I|Supreme Court delivers Ayodhya verdict|अयोध्या प्रकरणी सर्वोच्च न्यायालयाचा निकाल
+2020-01-30|W|WHO declares a global health emergency over COVID-19|WHO कडून कोविड-१९ ची जागतिक आरोग्य आणीबाणी
+2020-03-11|W|WHO declares COVID-19 a pandemic|WHO कडून कोविड-१९ ला महामारी घोषित
+2020-03-25|I|India begins COVID-19 national lockdown|भारतात कोविड राष्ट्रव्यापी लॉकडाऊन
+2020-05-25|W|George Floyd killed, global protests follow|जॉर्ज फ्लॉइडची हत्या, जगभर निदर्शने
+2020-12-08|W|First COVID-19 vaccination outside trials|कोविड-१९ ची पहिली लसीकरण (चाचण्यांबाहेर)
+2021-01-16|I|India begins COVID-19 vaccination drive|भारतात कोविड लसीकरण मोहीम सुरू
+2021-08-15|W|Taliban take Kabul|तालिबानचा काबूलवर ताबा
+2022-02-24|W|Russia invades Ukraine|रशियाचे युक्रेनवर आक्रमण
+2022-11-30|W|ChatGPT released|ChatGPT सार्वजनिक
+2022-12-18|W|Argentina wins the FIFA World Cup|अर्जेंटिनाने फुटबॉल विश्वचषक जिंकला
+2023-02-06|W|Turkey–Syria earthquake|तुर्कस्तान-सीरिया भूकंप
+2023-08-23|I|Chandrayaan-3 lands near the Moon's south pole|चांद्रयान-३ चंद्राच्या दक्षिण ध्रुवाजवळ उतरले
+2023-09-09|I|G20 summit held in New Delhi|नवी दिल्लीत G20 शिखर परिषद
+2023-10-07|W|Hamas attack on Israel, Gaza war begins|हमासचा इस्रायलवर हल्ला, गाझा युद्ध सुरू`.split("\n").map(l=>{const[d,k,en,mr]=l.split("|"),p=d.split("-");return{d:Date.UTC(+p[0],p[1]-1,+p[2])/864e5,k,en,mr}});
+const PD0=Date.UTC(1826,0,1)/864e5,PD1=Date.UTC(2126,11,31)/864e5,E0=Date.UTC(1927,0,1)/864e5,E1=Date.UTC(2024,0,1)/864e5;let PAT=null;
+function patInit(){const n=Math.ceil((PD1-PD0+1)/3);PAT={ju:new Int8Array(n),sa:new Int8Array(n),ra:new Int8Array(n),ma:new Int8Array(n)};
+ for(let i=0;i<n;i++){const jd=PD0+3*i+2440587.5+.25,L=lons(jd),ay=23.8533+.01397*(jd-2451545)/365.25;for(const k of["ju","sa","ra","ma"])PAT[k][i]=Math.floor(mod(L[k]-ay)/30)}}
+const PATT={
+mr:{t:"पूर्वी असा योग (गेल्या १०० वर्षांत)",pick:"जुळवायचे ग्रह:",sum:(n,s)=>`निवडलेल्या ग्रहांची राशी-स्थिती (${s}) गेल्या १०० वर्षांत एकूण ${n} कालखंडांत होती.`,none:"या कालावधीत असा योग मिळाला नाही.",days:"दिवस",noev:"यादीतील प्रमुख घटना नाहीत",noev2:"या कालावधीसाठी घटनांची यादी उपलब्ध नाही",
+ cmp:(a,b)=>`जुळलेल्या कालखंडांत सरासरी ${a} प्रमुख घटना; तितक्याच लांबीच्या यादृच्छिक कालखंडांत सरासरी ${b}. दोन्ही संख्या जवळपास असतील तर तो पॅटर्न योगायोग असू शकतो.`,
+ nodata:"या तारखेच्या १०० वर्षे आधीच्या कालावधीसाठी घटनांची यादी उपलब्ध नाही (यादी १९२७–२०२३).",
+ d:"घटनांची यादी मर्यादित (सुमारे २३१ प्रमुख, जग व भारत) आहे आणि माझ्या ज्ञानावरून आहे; तारखा तपासून घ्या. ग्रहस्थिती आणि घटना यांच्यात कारण-परिणामाचा वैज्ञानिक पुरावा नाही; मोठ्या घटना आणि लांब कालखंड यांमुळे पॅटर्न आपोआप दिसतो."},
+en:{t:"Same configuration earlier (last 100 years)",pick:"Planets to match:",sum:(n,s)=>`The selected planets were in these signs (${s}) during ${n} period(s) in the last 100 years.`,none:"No such configuration was found in this period.",days:"days",noev:"no major listed events",noev2:"no event data for this period",
+ cmp:(a,b)=>`Matched periods averaged ${a} major events; random periods of the same length averaged ${b}. If the two numbers are close, the pattern may be coincidence.`,
+ nodata:"No event list is available for the 100 years before this date (list covers 1927–2023).",
+ d:"The event list is limited (about 231 major world and India events) and written from general knowledge; please verify dates. There is no scientific evidence that planetary positions cause events; with big events and long periods a pattern appears automatically."}};
+function buildPat(){const ck={};document.querySelectorAll("input.pk").forEach(x=>ck[x.value]=x.checked);
+ $("patK").innerHTML=[["ju",4],["sa",6],["ra",7],["ma",2]].map(([k,i])=>`<label style="margin-right:12px;white-space:nowrap"><input type="checkbox" class="pk" value="${k}" ${(ck[k]===undefined?k!="ma":ck[k])?"checked":""}> ${PL[i][1]}${k=="ra"?" / "+PL[8][1]:""}</label>`).join("");$("patK").onchange=()=>render()}
+let patBusy=0;function renderPat(sd,dn){if(!PAT){$("patB").textContent="…";if(!patBusy){patBusy=1;setTimeout(()=>{patInit();render()},30)}return}const T=PATT[PATT[LG]?LG:"en"],lg=LG=="mr"?"mr":"en",IDX={ju:4,sa:6,ra:7,ma:2},
+ sel=[...document.querySelectorAll("input.pk")].filter(x=>x.checked).map(x=>x.value),cur={};for(const k of["ju","sa","ra","ma"])cur[k]=Math.floor(sd[k]/30);
+ const fd=d=>{const x=new Date(d*864e5);return p2(x.getUTCDate())+"-"+p2(x.getUTCMonth()+1)+"-"+x.getUTCFullYear()};
+ $("patT").textContent=T.t;$("patL").textContent=T.pick;$("patD").textContent=T.d;
+ const end=dn-1,start=Math.max(dn-36525,PD0);let eps=[],run=null;
+ if(sel.length)for(let d=start;d<=end;d++){const i=Math.floor((d-PD0)/3);let ok=true;for(const k of sel)if(PAT[k][i]!=cur[k]){ok=false;break}
+  if(ok){if(run)run.b=d;else run={a:d,b:d}}else if(run){eps.push(run);run=null}}
+ if(run&&run.b==end)run=null;if(run)eps.push(run);
+ const sg=sel.map(k=>PL[IDX[k]][1]+" "+RS[cur[k]]).join(", "),evIn=(a,b)=>EV.filter(e=>e.d>=a&&e.d<=b);
+ if(!eps.length){$("patB").innerHTML="<p>"+(sel.length?T.none:"")+"</p>";return}
+ let html="<p><b>"+T.sum(eps.length,sg)+"</b></p><ul style='margin:6px 0 0;padding-left:18px'>";
+ eps.slice(0,15).forEach(e=>{const ev=evIn(e.a,e.b);html+=`<li style="margin:5px 0"><b>${fd(e.a)} → ${fd(e.b)}</b> (${e.b-e.a+1} ${T.days})`+(ev.length?ev.map(x=>`<br>&nbsp;&nbsp;${x.k=="I"?"🇮🇳":"🌍"} ${fd(x.d)}: ${x[lg]}`).join(""):`<br>&nbsp;&nbsp;<i>${(e.b<E0||e.a>E1)?T.noev2:T.noev}</i>`)+"</li>"});
+ html+="</ul>";
+ const lo=Math.max(start,E0),hi=Math.min(end,E1);
+ if(hi-lo<365){html+="<p class='mut'>"+T.nodata+"</p>"}else{
+  let seed=dn>>>0;const rnd=()=>{seed=(seed+0x6D2B79F5)|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  let act=0,n=0,rs=0,rn=0;for(const e of eps){if(e.b<lo||e.a>hi)continue;act+=evIn(e.a,e.b).length;n++;const L=e.b-e.a;for(let r=0;r<150;r++){const a=lo+Math.floor(rnd()*Math.max(1,hi-lo-L));rs+=evIn(a,a+L).length;rn++}}
+  if(n)html+="<p><b>"+T.cmp((act/n).toFixed(1),(rs/rn).toFixed(1))+"</b></p>"}
+ $("patB").innerHTML=html}
+const BT={"mr":{"t":"जन्मकुंडली आणि अंदाज","ld":"जन्मतारीख","lt":"जन्मवेळ (स्थानिक)","lc":"जन्मस्थान","go":"कुंडली तयार करा","hint":"जन्मतारीख, वेळ आणि शहर निवडा आणि 'कुंडली तयार करा' दाबा. खालील तारीख स्लायडर हलवून त्या तारखेचे दशा आणि गोचर अंदाज पाहा.","lag":"लग्न","moon":"चंद्र रास","nak":"नक्षत्र","inH":"जन्मकुंडलीत","hs":"व्या घरात","ph":"ग्रह|राशी|घर|अंश","dashaT":"विंशोत्तरी महादशा आणि अंदाज","cols":"दशा|कालावधी|वय|पारंपरिक वाचन","antar":"सध्याच्या महादशेतील अंतर्दशा","cur":"सध्या (निवडलेल्या तारखेला)","age":"वय","transT":"गोचर (निवडलेल्या तारखेला)","sade":"शनी चंद्रापासून {h} व्या स्थानी: साडेसातीचा टप्पा. जबाबदारी, शिस्त आणि संयमाचा काळ मानला जातो.","sat8":"शनी चंद्रापासून अष्टम स्थानी: कसोटीचा काळ मानला जातो; सावधगिरी आणि संयम उपयुक्त.","satOk":"शनी चंद्रापासून {h} व्या स्थानी: सामान्य, स्थिर प्रभाव.","jupG":"गुरू चंद्रापासून {h} व्या स्थानी: पारंपरिकदृष्ट्या अनुकूल; शिक्षण, वृद्धी आणि सहकार्याला आधार.","jupM":"गुरू चंद्रापासून {h} व्या स्थानी: मिश्र फल; संयम आणि नियोजन उपयुक्त.","areasT":"क्षेत्रानुसार एकत्रित वाचन (सर्व ग्रहांचा विचार)","areas":"शिक्षण|करिअर|आर्थिक स्थिती|कुटुंब|नाती|आरोग्याची काळजी","trend":"अनुकूल कल|मिश्र|सावधगिरीचे क्षेत्र","yogaT":"काही पारंपरिक योग","gaja":"गजकेसरी योग (गुरू चंद्रापासून केंद्रात): सन्मान आणि बुद्धिमत्तेशी जोडलेला","budha":"बुधादित्य योग (सूर्य-बुध एकत्र): बुद्धी आणि संवादकौशल्य","cm":"चंद्र-मंगळ योग: उद्यमशीलता आणि ऊर्जा","none":"ठळक योग आढळले नाहीत.","dis":"पारंपरिक ज्योतिषावर आधारित सर्वसाधारण वाचन; ही वैज्ञानिक भविष्यवाणी नाही. आरोग्य, विवाह, पैसा किंवा करिअरचे निर्णय यावर घेऊ नका; त्यासाठी योग्य तज्ज्ञाचा सल्ला घ्या. जन्मवेळ अचूक नसल्यास लग्न आणि दशा बदलतात. तुमची माहिती कुठेही साठवली किंवा पाठवली जात नाही.","lagT":["धाडसी, पुढाकार घेणारा, ऊर्जावान","स्थिर, व्यवहारी, सौंदर्यप्रेमी","जिज्ञासू, संवादकुशल, बहुमुखी","संवेदनशील, काळजीवाहू, कुटुंबप्रिय","आत्मविश्वासू, नेतृत्वगुण, उदार","विश्लेषक, कष्टाळू, नीटनेटका","समतोल साधणारा, सौजन्यशील, कलाप्रेमी","तीव्र, जिद्दी, गूढतेकडे ओढा","आशावादी, तत्त्वनिष्ठ, प्रवासप्रिय","शिस्तप्रिय, महत्त्वाकांक्षी, चिकाटीचा","स्वतंत्र विचारांचा, मानवतावादी, नावीन्यप्रिय","कल्पक, दयाळू, अध्यात्माकडे कल"],"moonT":["उत्साही व चटकन प्रतिक्रिया देणारे मन","शांत, स्थिर आणि सुखाची आवड असलेले मन","चंचल, जिज्ञासू आणि बोलके मन","भावनिक, हळवे आणि सुरक्षिततेची ओढ असलेले मन","अभिमानी, उबदार आणि मान्यतेची अपेक्षा असलेले मन","विचारी, चिकित्सक आणि चिंता करणारे मन","सौम्य, सलोखा पसंत करणारे मन","खोलवर भावना बाळगणारे, गुप्त मन","आशावादी, स्वातंत्र्यप्रिय मन","गंभीर, जबाबदार आणि संयमी मन","अलिप्त, मैत्रीपूर्ण आणि विचारप्रधान मन","स्वप्नाळू, सहानुभूतीपूर्ण मन"],"pth":["अधिकार, आत्मविश्वास आणि प्रतिष्ठेच्या संधी","भावनिक चढउतार, घर-कुटुंब आणि लोकसंपर्क","ऊर्जा, कृती, मालमत्ता आणि स्पर्धा","शिक्षण, व्यापार, संवाद आणि कौशल्य","ज्ञान, वृद्धी, संतती आणि मार्गदर्शन","सुख, कला, नाती आणि भौतिक सोयी","कष्ट, शिस्त, जबाबदारी आणि दीर्घकालीन फळ","महत्त्वाकांक्षा, परदेश, तंत्रज्ञान आणि अनपेक्षित बदल","आत्मपरीक्षण, अध्यात्म, अलिप्तता आणि सोडून देणे"],"hth":["स्वतःचे व्यक्तिमत्त्व व आरोग्य","संपत्ती, कुटुंब व वाणी","धैर्य, भावंडे व प्रयत्न","घर, आई, सुख व शिक्षण","बुद्धी, संतती व सर्जनशीलता","आरोग्य, सेवा व स्पर्धा","जोडीदार व भागीदारी","परिवर्तन, गूढविद्या व वारसा","भाग्य, उच्च शिक्षण व धर्म","करिअर, प्रतिष्ठा व कर्म","लाभ, मित्र व इच्छापूर्ती","खर्च, परदेश व एकांत"],"chartT":"जन्मकुंडली (उत्तर भारतीय पद्धत)","plT":"ग्रह-घर वाचन","pl":"{h} व्या घरात ({ht}){d}: {pt} या विषयांचा प्रभाव या क्षेत्रात जाणवतो.","dig":"उच्च|स्वराशी|नीच","hlT":"घरांचे स्वामी आणि जीवनक्षेत्रे","hl":"{n} वे घर ({ht}), {sg}: स्वामी {lord} हा {q} व्या घरात ({qt}). म्हणजे या क्षेत्राचे फळ {qt} या क्षेत्रातून मिळण्याचा कल.","rl":"स्वामी घरे: {l}.","tlT":"पुढची ५ वर्षे (दशा-अंतर्दशा)","tl":"{m}/{s}: {t}","trT":"गोचर ग्रह जन्म चंद्रापासून","tr":"गोचर: {p} चंद्रापासून {h} व्या घरी ({ht}): {pt}","ad":"प्रमुख घर {n} ({sg}); स्वामी {lord} {q} व्या घरात; या घरात: {pl}","nopl":"कोणताही ग्रह नाही","cjT":"ग्रह युती (एकाच राशीतील ग्रह)","cj":"{a} + {b}, {h} व्या घरात ({ht}), अंतर {g}°{c}: {pa} आणि {pb} या दोन्ही ऊर्जा एकत्र काम करतात; {ht} क्षेत्रात त्यांचा संयुक्त प्रभाव जाणवतो.","close":"जवळची युती, प्रभाव तीव्र","cjNone":"एकाच राशीत एकत्र असलेले ग्रह नाहीत.","opT":"प्रतियुती (समोरासमोरचे ग्रह)","op":"{a} ({h1} वे घर, {t1}) ↔ {b} ({h2} वे घर, {t2}){c}: {pa} आणि {pb} यांच्यात ओढाताण किंवा परस्परपूरकता; {t1} आणि {t2} यांचा समतोल साधणे हे शिकण्याचे सूत्र.","opClose":"जवळची प्रतियुती","opNone":"समोरासमोरचे ग्रह नाहीत.","asT":"ग्रहांच्या दृष्टी (महत्त्वाच्या)","asN":"मंगळ ४, ७, ८; गुरू ५, ७, ९; शनी ३, ७, १०; इतर ग्रह ७ वी दृष्टी (राहू-केतू फक्त ७ वी).","asLg":"{p} ({nat}) {d} व्या दृष्टीने लग्नावर: {pt} यांचा प्रभाव व्यक्तिमत्त्वावर.","nat":"सहाय्यक|तणाव किंवा शिस्त देणारा","raja":"राजयोग ({a} + {b}, केंद्र-त्रिकोण स्वामी एकत्र): प्रतिष्ठा आणि संधींना आधार","dhana":"धनयोग ({a} + {b}): आर्थिक वृद्धीला आधार","mp":{"ma":"रुचक योग (मंगळ बलवान, केंद्रात): धैर्य, नेतृत्व आणि कृतिशीलता","me":"भद्र योग (बुध बलवान, केंद्रात): बुद्धिमत्ता आणि व्यापार-संवादकौशल्य","ju":"हंस योग (गुरू बलवान, केंद्रात): ज्ञान, सद्गुण आणि प्रतिष्ठा","ve":"मालव्य योग (शुक्र बलवान, केंद्रात): सौंदर्य, सुख आणि कलात्मकता","sa":"शश योग (शनी बलवान, केंद्रात): चिकाटी, अधिकार आणि शिस्त"},"spc":{"su-me":"बुधादित्य: तीक्ष्ण बुद्धी, बोलण्यात कौशल्य; अहंकार आणि विचार यांचा समतोल हवा.","mo-ma":"चंद्र-मंगळ: उद्यमशीलता आणि जिद्द; भावना आणि राग यांवर संयम उपयुक्त.","mo-ju":"गुरू-चंद्र: सद्भावना, ज्ञानाकडे ओढ आणि लोकांचा पाठिंबा.","ju-ve":"गुरू-शुक्र: कला, सुख आणि सुसंवाद; अतिभोगाकडे लक्ष ठेवा.","ma-sa":"मंगळ-शनी: कष्ट आणि चिकाटी; ताण, घाई आणि अडथळ्यांतून संयम शिकावा लागतो.","mo-sa":"चंद्र-शनी: गंभीर मन; जबाबदारी लवकर येते आणि भावनिक संयम वाढतो.","su-sa":"सूर्य-शनी: अधिकार आणि शिस्त यांचा संघर्ष; विलंबाने पण टिकणारे यश.","ju-ra":"गुरू-राहू: पारंपरिक विचार आणि अपारंपरिक आकांक्षा यांचा संगम; मार्गदर्शकांचा विवेकाने स्वीकार करा.","mo-ra":"चंद्र-राहू: मनात अस्थिरता किंवा तीव्र कल्पनाशक्ती; नियमित दिनक्रम उपयुक्त.","mo-ke":"चंद्र-केतू: अलिप्त, चिंतनशील मन; भावनिक आधार शोधणे उपयुक्त.","su-ra":"सूर्य-राहू: ग्रहण-प्रभाव; स्वतःची ओळख आणि मार्ग शोधण्याकडे कल.","su-ke":"सूर्य-केतू: ग्रहण-प्रभाव; अहंकार सोडून अंतर्मुख होण्याची प्रेरणा.","ve-sa":"शुक्र-शनी: नाती उशिरा पण टिकाऊ; कला/कामात शिस्त.","ma-ve":"मंगळ-शुक्र: तीव्र आकर्षण आणि सर्जनशील ऊर्जा; नात्यांत संयम.","ju-sa":"गुरू-शनी: आशावाद आणि वास्तववाद यांचा संगम; संयमित प्रगती."},"as":"{p} ({nat}) {d} व्या दृष्टीने {q} वर ({h} वे घर, {ht}): {pt} यांचा प्रभाव {qt} यांवर.","refL":"दशा आणि गोचर पाहण्यासाठी तारीख","today":"आज","selT":"निवडलेल्या वेळेची कुंडली","dsL":"दशा/अंतर्दशा बदल","dch":"दशा/अंतर्दशा बदलली","balaT":"ग्रहांची ताकद (सर्व घटक एकत्र)","bS":"बलवान","bM":"मध्यम","bW":"दुर्बल","rEx":"उच्च राशी","rDe":"नीच राशी","rOwn":"स्वराशी","rFr":"मित्र राशी","rEn":"शत्रू राशी","rKT":"केंद्र/त्रिकोण घर","rDu":"६/८/१२ वे घर","rRe":"वक्री (चेष्टाबल)","rCo":"सूर्याजवळ (अस्त)","rCj":"{p} सोबत युती","rAs":"{p} ची दृष्टी","why":"कारणे","aOcc":"{n} व्या घरातील {p} ({l})","aLord":"{n} व्या घराचा स्वामी {lord} ({l}) {q} व्या घरात","aAs":"{n} व्या घरावर {p} ची दृष्टी","aKa":"कारक {k} ({l})","aNone":"{n} व्या घरात कोणताही ग्रह नाही","wt":"वजने: उच्च +२, स्वराशी +१.५, मित्र +१, शत्रू −१, नीच −२; केंद्र/त्रिकोण +१, ६/८/१२ −१; वक्री +०.५; अस्त −१; गुरूची दृष्टी/युती +१, इतर शुभ +०.५, अशुभ −०.५. बलवान ≥ २, मध्यम ० ते २, दुर्बल &lt; ०. ही साधी प्रचलित वजने आहेत; परंपरांनुसार ती वेगळी असू शकतात. निकाल अंदाज आहेत, भविष्यवाणी नाही.","pthM":["अनपेक्षित बदल, नावीन्य, तंत्रज्ञान आणि स्वातंत्र्य","कल्पनाशक्ती, अध्यात्म, संवेदनशीलता आणि संभ्रम"]},"hi":{"t":"जन्म कुंडली और भविष्यफल","ld":"जन्म तिथि","lt":"जन्म समय (स्थानीय)","lc":"जन्म स्थान","go":"कुंडली बनाएँ","hint":"जन्म तिथि, समय और शहर चुनें और 'कुंडली बनाएँ' दबाएँ। फिर नीचे की तिथि स्लाइडर हिलाकर उस तिथि की दशा और गोचर फल देखें।","lag":"लग्न","moon":"चंद्र राशि","nak":"नक्षत्र","inH":"जन्म कुंडली में","hs":"वें भाव में","ph":"ग्रह|राशि|भाव|अंश","dashaT":"विंशोत्तरी महादशा और फल","cols":"दशा|अवधि|आयु|पारंपरिक फल","antar":"वर्तमान महादशा की अंतर्दशा","cur":"अभी (चुनी हुई तिथि पर)","age":"आयु","transT":"गोचर (चुनी हुई तिथि पर)","sade":"शनि चंद्र से {h} वें भाव में: साढ़ेसाती का चरण। जिम्मेदारी, अनुशासन और धैर्य का समय माना जाता है।","sat8":"शनि चंद्र से अष्टम भाव में: परीक्षा का समय माना जाता है; सावधानी और संयम उपयोगी।","satOk":"शनि चंद्र से {h} वें भाव में: सामान्य, स्थिर प्रभाव।","jupG":"गुरु चंद्र से {h} वें भाव में: पारंपरिक रूप से अनुकूल; शिक्षा, वृद्धि और सहयोग को सहारा।","jupM":"गुरु चंद्र से {h} वें भाव में: मिश्र फल; धैर्य और योजना उपयोगी।","areasT":"क्षेत्र के अनुसार संयुक्त पाठ (सभी ग्रहों पर विचार)","areas":"शिक्षा|करियर|आर्थिक स्थिति|परिवार|संबंध|स्वास्थ्य की देखभाल","trend":"अनुकूल रुझान|मिश्र|सावधानी का क्षेत्र","yogaT":"कुछ पारंपरिक योग","gaja":"गजकेसरी योग (गुरु चंद्र से केंद्र में): सम्मान और बुद्धि से जुड़ा","budha":"बुधादित्य योग (सूर्य-बुध साथ): बुद्धि और संवाद कौशल","cm":"चंद्र-मंगल योग: उद्यमशीलता और ऊर्जा","none":"कोई प्रमुख योग नहीं मिला।","dis":"यह पारंपरिक ज्योतिष पर आधारित सामान्य वाचन है; वैज्ञानिक भविष्यवाणी नहीं। स्वास्थ्य, विवाह, धन या करियर के निर्णय इस पर न लें; इसके लिए उचित विशेषज्ञ से सलाह लें। जन्म समय सटीक न हो तो लग्न और दशा बदल जाते हैं। आपकी जानकारी कहीं संग्रहीत या भेजी नहीं जाती।","lagT":["साहसी, पहल करने वाला, ऊर्जावान","स्थिर, व्यावहारिक, सौंदर्यप्रेमी","जिज्ञासु, संवादकुशल, बहुमुखी","संवेदनशील, देखभाल करने वाला, परिवारप्रिय","आत्मविश्वासी, नेतृत्वक्षम, उदार","विश्लेषणात्मक, परिश्रमी, व्यवस्थित","संतुलन साधने वाला, विनम्र, कलाप्रेमी","तीव्र, दृढ़, रहस्य की ओर झुकाव","आशावादी, सिद्धांतवादी, यात्राप्रिय","अनुशासित, महत्वाकांक्षी, दृढ़ निश्चयी","स्वतंत्र विचारक, मानवतावादी, नवाचारप्रिय","कल्पनाशील, दयालु, आध्यात्मिक झुकाव"],"moonT":["उत्साही और तुरंत प्रतिक्रिया देने वाला मन","शांत, स्थिर और सुखप्रिय मन","चंचल, जिज्ञासु और बोलने वाला मन","भावुक, कोमल और सुरक्षा चाहने वाला मन","स्वाभिमानी, गर्मजोशी वाला और मान्यता चाहने वाला मन","विचारशील, आलोचनात्मक और चिंता करने वाला मन","सौम्य, सामंजस्य पसंद करने वाला मन","गहरी भावनाओं वाला, गुप्त मन","आशावादी, स्वतंत्रताप्रिय मन","गंभीर, जिम्मेदार और संयमी मन","अलिप्त, मित्रवत और विचारप्रधान मन","स्वप्निल, सहानुभूतिपूर्ण मन"],"pth":["अधिकार, आत्मविश्वास और प्रतिष्ठा के अवसर","भावनात्मक उतार-चढ़ाव, घर-परिवार और लोक-संपर्क","ऊर्जा, कर्म, संपत्ति और प्रतिस्पर्धा","शिक्षा, व्यापार, संवाद और कौशल","ज्ञान, वृद्धि, संतान और मार्गदर्शन","सुख, कला, संबंध और भौतिक सुविधाएँ","परिश्रम, अनुशासन, जिम्मेदारी और दीर्घकालीन फल","महत्वाकांक्षा, विदेश, तकनीक और अप्रत्याशित बदलाव","आत्मचिंतन, अध्यात्म, अलगाव और त्याग"],"hth":["स्वयं का व्यक्तित्व और स्वास्थ्य","धन, परिवार और वाणी","साहस, भाई-बहन और प्रयास","घर, माता, सुख और शिक्षा","बुद्धि, संतान और रचनात्मकता","स्वास्थ्य, सेवा और प्रतिस्पर्धा","जीवनसाथी और साझेदारी","परिवर्तन, गूढ़ विद्या और विरासत","भाग्य, उच्च शिक्षा और धर्म","करियर, प्रतिष्ठा और कर्म","लाभ, मित्र और इच्छापूर्ति","खर्च, विदेश और एकांत"],"chartT":"जन्म कुंडली (उत्तर भारतीय पद्धति)","plT":"ग्रह-भाव फल","pl":"{h} वें भाव ({ht}){d}: {pt} विषयों का प्रभाव इसी क्षेत्र में दिखता है।","dig":"उच्च|स्वराशि|नीच","hlT":"भावों के स्वामी और जीवन क्षेत्र","hl":"{n} वाँ भाव ({ht}), {sg}: स्वामी {lord} {q} वें भाव ({qt}) में है। अर्थात इस क्षेत्र का फल {qt} के क्षेत्र से मिलने की प्रवृत्ति।","rl":"स्वामी भाव: {l}।","tlT":"अगले ५ वर्ष (दशा-अंतर्दशा)","tl":"{m}/{s}: {t}","trT":"गोचर ग्रह जन्म चंद्र से","tr":"गोचर: {p} चंद्र से {h} वें भाव ({ht}) में: {pt}","ad":"मुख्य भाव {n} ({sg}); स्वामी {lord} {q} वें भाव में; इस भाव में: {pl}","nopl":"कोई ग्रह नहीं","cjT":"ग्रह युति (एक ही राशि के ग्रह)","cj":"{a} + {b}, {h} वें भाव ({ht}) में, अंतर {g}°{c}: {pa} और {pb} दोनों ऊर्जाएँ साथ काम करती हैं; {ht} क्षेत्र में उनका संयुक्त प्रभाव दिखता है।","close":"निकट युति, प्रभाव तीव्र","cjNone":"एक राशि में साथ बैठे ग्रह नहीं हैं।","opT":"प्रतियुति (आमने-सामने के ग्रह)","op":"{a} ({h1} वाँ भाव, {t1}) ↔ {b} ({h2} वाँ भाव, {t2}){c}: {pa} और {pb} के बीच खिंचाव या परस्पर पूरकता; {t1} और {t2} का संतुलन साधना सीखने का सूत्र है।","opClose":"निकट प्रतियुति","opNone":"आमने-सामने के ग्रह नहीं हैं।","asT":"ग्रहों की दृष्टि (प्रमुख)","asN":"मंगल 4, 7, 8; गुरु 5, 7, 9; शनि 3, 7, 10; अन्य ग्रह 7वीं दृष्टि (राहु-केतु केवल 7वीं)।","asLg":"{p} ({nat}) {d} वीं दृष्टि से लग्न पर: {pt} का प्रभाव व्यक्तित्व पर।","nat":"सहायक|तनाव या अनुशासन देने वाला","raja":"राजयोग ({a} + {b}, केंद्र-त्रिकोण स्वामी साथ): प्रतिष्ठा और अवसरों को सहारा","dhana":"धनयोग ({a} + {b}): आर्थिक वृद्धि को सहारा","mp":{"ma":"रुचक योग (मंगल बलवान, केंद्र में): साहस, नेतृत्व और कर्मठता","me":"भद्र योग (बुध बलवान, केंद्र में): बुद्धिमत्ता और व्यापार-संवाद कौशल","ju":"हंस योग (गुरु बलवान, केंद्र में): ज्ञान, सद्गुण और प्रतिष्ठा","ve":"मालव्य योग (शुक्र बलवान, केंद्र में): सौंदर्य, सुख और कलात्मकता","sa":"शश योग (शनि बलवान, केंद्र में): दृढ़ता, अधिकार और अनुशासन"},"spc":{"su-me":"बुधादित्य: तीक्ष्ण बुद्धि, वाक्-कौशल; अहंकार और विचार में संतुलन चाहिए।","mo-ma":"चंद्र-मंगल: उद्यमशीलता और जिद; भावना और क्रोध पर संयम उपयोगी।","mo-ju":"गुरु-चंद्र: सद्भाव, ज्ञान की ओर झुकाव और लोगों का समर्थन।","ju-ve":"गुरु-शुक्र: कला, सुख और सामंजस्य; अतिभोग से सावधान रहें।","ma-sa":"मंगल-शनि: परिश्रम और दृढ़ता; तनाव, जल्दबाजी और बाधाओं से संयम सीखना पड़ता है।","mo-sa":"चंद्र-शनि: गंभीर मन; जिम्मेदारी जल्दी आती है और भावनात्मक संयम बढ़ता है।","su-sa":"सूर्य-शनि: अधिकार और अनुशासन का टकराव; देर से पर टिकाऊ सफलता।","ju-ra":"गुरु-राहु: पारंपरिक सोच और अपारंपरिक आकांक्षा का मेल; मार्गदर्शकों को विवेक से अपनाएँ।","mo-ra":"चंद्र-राहु: मन में अस्थिरता या तीव्र कल्पना; नियमित दिनचर्या उपयोगी।","mo-ke":"चंद्र-केतु: अलिप्त, चिंतनशील मन; भावनात्मक सहारा खोजना उपयोगी।","su-ra":"सूर्य-राहु: ग्रहण-प्रभाव; अपनी पहचान और मार्ग खोजने की ओर झुकाव।","su-ke":"सूर्य-केतु: ग्रहण-प्रभाव; अहंकार छोड़कर अंतर्मुख होने की प्रेरणा।","ve-sa":"शुक्र-शनि: संबंध देर से पर टिकाऊ; कला/काम में अनुशासन।","ma-ve":"मंगल-शुक्र: तीव्र आकर्षण और रचनात्मक ऊर्जा; संबंधों में संयम।","ju-sa":"गुरु-शनि: आशावाद और यथार्थवाद का मेल; संयमित प्रगति।"},"as":"{p} ({nat}) {d} वीं दृष्टि से {q} पर ({h} वाँ भाव, {ht}): {pt} का प्रभाव {qt} पर।","refL":"दशा और गोचर देखने की तिथि","today":"आज","selT":"चुने हुए समय की कुंडली","dsL":"दशा/अंतर्दशा परिवर्तन","dch":"दशा/अंतर्दशा बदली","balaT":"ग्रहों की शक्ति (सभी कारक एक साथ)","bS":"बलवान","bM":"मध्यम","bW":"दुर्बल","rEx":"उच्च राशि","rDe":"नीच राशि","rOwn":"स्वराशि","rFr":"मित्र राशि","rEn":"शत्रु राशि","rKT":"केंद्र/त्रिकोण भाव","rDu":"6/8/12 वाँ भाव","rRe":"वक्री (चेष्टाबल)","rCo":"सूर्य के निकट (अस्त)","rCj":"{p} के साथ युति","rAs":"{p} की दृष्टि","why":"कारण","aOcc":"{n} वें भाव में {p} ({l})","aLord":"{n} वें भाव का स्वामी {lord} ({l}) {q} वें भाव में","aAs":"{n} वें भाव पर {p} की दृष्टि","aKa":"कारक {k} ({l})","aNone":"{n} वें भाव में कोई ग्रह नहीं","wt":"भार: उच्च +2, स्वराशि +1.5, मित्र +1, शत्रु −1, नीच −2; केंद्र/त्रिकोण +1, 6/8/12 −1; वक्री +0.5; अस्त −1; गुरु की दृष्टि/युति +1, अन्य शुभ +0.5, अशुभ −0.5। बलवान ≥ 2, मध्यम 0 से 2, दुर्बल &lt; 0। ये सरल प्रचलित भार हैं; परंपराओं में भिन्न हो सकते हैं। निष्कर्ष अनुमान हैं, भविष्यवाणी नहीं।","pthM":["अप्रत्याशित बदलाव, नवीनता, तकनीक और स्वतंत्रता","कल्पना, अध्यात्म, संवेदनशीलता और भ्रम"]},"en":{"t":"Birth chart & predictions","ld":"Date of birth","lt":"Time of birth (local)","lc":"Place of birth","go":"Create chart","hint":"Choose birth date, time and city, then press 'Create chart'. Then move the date slider below to see the dasha and transit readings for any date.","lag":"Ascendant","moon":"Moon sign","nak":"Nakshatra","inH":"In the birth chart","hs":"house","ph":"Planet|Sign|House|Degree","dashaT":"Vimshottari Mahadasha and readings","cols":"Dasha|Period|Age|Traditional reading","antar":"Antardasha in the current Mahadasha","cur":"Current (on the selected date)","age":"Age","transT":"Transits (on the selected date)","sade":"Saturn is in house {h} from the Moon: the Sade Sati phase, traditionally a period of responsibility, discipline and patience.","sat8":"Saturn is in the 8th from the Moon: traditionally a testing period; caution and restraint help.","satOk":"Saturn is in house {h} from the Moon: ordinary, steady influence.","jupG":"Jupiter is in house {h} from the Moon: traditionally favourable, supporting learning, growth and cooperation.","jupM":"Jupiter is in house {h} from the Moon: mixed results; patience and planning help.","areasT":"Area-wise combined reading (all planets considered)","areas":"Education|Career|Finances|Family|Relationships|Health care","trend":"Favourable trend|Mixed|Area for caution","yogaT":"Some traditional yogas","gaja":"Gajakesari Yoga (Jupiter in a kendra from the Moon): linked with respect and intellect","budha":"Budhaditya Yoga (Sun with Mercury): intellect and communication skill","cm":"Moon–Mars combination: enterprise and energy","none":"No prominent yogas found.","dis":"A general reading based on traditional astrology; it is not a scientific prediction. Do not base health, marriage, money or career decisions on it; consult a suitable professional. If the birth time is inexact, the ascendant and dashas change. Your data is not stored or sent anywhere.","lagT":["bold, takes initiative, energetic","steady, practical, appreciates beauty","curious, communicative, versatile","sensitive, caring, family-oriented","confident, natural leader, generous","analytical, hardworking, orderly","balanced, courteous, artistic","intense, determined, drawn to mystery","optimistic, principled, loves travel","disciplined, ambitious, persistent","independent thinker, humanitarian, inventive","imaginative, compassionate, spiritually inclined"],"moonT":["an enthusiastic mind that reacts quickly","a calm, steady mind that enjoys comfort","a restless, curious, talkative mind","an emotional, tender mind seeking security","a proud, warm mind that wants recognition","a thoughtful, critical, worrying mind","a gentle mind that prefers harmony","a deeply feeling, private mind","an optimistic, freedom-loving mind","a serious, responsible, restrained mind","a detached, friendly, thinking mind","a dreamy, sympathetic mind"],"pth":["authority, confidence and opportunities for recognition","emotional ups and downs, home, family and public contact","energy, action, property and competition","learning, trade, communication and skills","knowledge, growth, children and guidance","comfort, arts, relationships and material ease","hard work, discipline, responsibility and long-term results","ambition, foreign links, technology and sudden change","introspection, spirituality, detachment and letting go"],"hth":["self, personality and health","wealth, family and speech","courage, siblings and effort","home, mother, comfort and education","intellect, children and creativity","health, service and competition","spouse and partnerships","transformation, research and inheritance","fortune, higher learning and dharma","career, reputation and action","gains, friends and fulfilment of wishes","expenses, foreign lands and solitude"],"chartT":"Birth chart (North Indian style)","plT":"Planet-in-house readings","pl":"in house {h} ({ht}){d}: the themes of {pt} show up in this area.","dig":"exalted|own sign|debilitated","hlT":"House lords and life areas","hl":"House {n} ({ht}), {sg}: its lord {lord} sits in house {q} ({qt}), so results of this area tend to come through {qt}.","rl":"Rules houses: {l}.","tlT":"Next 5 years (dasha–antardasha)","tl":"{m}/{s}: {t}","trT":"Transiting planets from the natal Moon","tr":"Transit: {p} in house {h} from the Moon ({ht}): {pt}","ad":"Key house {n} ({sg}); its lord {lord} is in house {q}; planets in it: {pl}","nopl":"none","cjT":"Conjunctions (planets in the same sign)","cj":"{a} + {b} in house {h} ({ht}), {g}° apart{c}: the energies of {pa} and {pb} work together, with a combined influence on {ht}.","close":"close conjunction, stronger effect","cjNone":"No planets share a sign.","opT":"Oppositions (planets facing each other)","op":"{a} (house {h1}, {t1}) ↔ {b} (house {h2}, {t2}){c}: a pull or complement between {pa} and {pb}; balancing {t1} with {t2} is the lesson.","opClose":"close opposition","opNone":"No planets face each other.","asT":"Planetary aspects (important ones)","asN":"Mars aspects the 4th, 7th, 8th; Jupiter the 5th, 7th, 9th; Saturn the 3rd, 7th, 10th; other planets the 7th (Rahu and Ketu only the 7th).","asLg":"{p} ({nat}) aspects the Ascendant by its {d}th aspect: the themes of {pt} influence personality.","nat":"supportive|stressful or disciplining","raja":"Raja Yoga ({a} + {b}, kendra and trikona lords together): supports status and opportunity","dhana":"Dhana Yoga ({a} + {b}): supports financial growth","mp":{"ma":"Ruchaka Yoga (strong Mars in a kendra): courage, leadership and drive","me":"Bhadra Yoga (strong Mercury in a kendra): intellect and trade or communication skill","ju":"Hamsa Yoga (strong Jupiter in a kendra): wisdom, virtue and standing","ve":"Malavya Yoga (strong Venus in a kendra): beauty, comfort and artistry","sa":"Shasha Yoga (strong Saturn in a kendra): persistence, authority and discipline"},"spc":{"su-me":"Budhaditya: sharp intellect and speech; balance ego with thought.","mo-ma":"Moon–Mars: enterprise and determination; restrain emotion and anger.","mo-ju":"Jupiter–Moon: goodwill, love of learning and public support.","ju-ve":"Jupiter–Venus: art, comfort and harmony; watch for overindulgence.","ma-sa":"Mars–Saturn: hard work and persistence; stress, haste and obstacles teach restraint.","mo-sa":"Moon–Saturn: a serious mind; responsibility comes early and emotional restraint grows.","su-sa":"Sun–Saturn: authority versus discipline; success that is late but lasting.","ju-ra":"Jupiter–Rahu: conventional wisdom meets unconventional ambition; accept guidance with discernment.","mo-ra":"Moon–Rahu: restlessness or vivid imagination; a regular routine helps.","mo-ke":"Moon–Ketu: a detached, reflective mind; seek emotional support.","su-ra":"Sun–Rahu: eclipse effect; a drive to find one's identity and path.","su-ke":"Sun–Ketu: eclipse effect; an urge to let go of ego and turn inward.","ve-sa":"Venus–Saturn: relationships late but lasting; discipline in art and work.","ma-ve":"Mars–Venus: strong attraction and creative energy; restraint in relationships.","ju-sa":"Jupiter–Saturn: optimism meets realism; steady progress."},"as":"{p} ({nat}) aspects {q} by its {d}th aspect (house {h}, {ht}): the themes of {pt} influence {qt}.","refL":"Date for dasha and transits","today":"Today","selT":"Chart for the selected time","dsL":"Dasha/antardasha change","dch":"Dasha/antardasha changed","balaT":"Planet strength (all factors combined)","bS":"strong","bM":"medium","bW":"weak","rEx":"exalted sign","rDe":"debilitated sign","rOwn":"own sign","rFr":"friend's sign","rEn":"enemy's sign","rKT":"kendra/trikona house","rDu":"6th/8th/12th house","rRe":"retrograde (cheshta bala)","rCo":"close to the Sun (combust)","rCj":"conjunct {p}","rAs":"aspect of {p}","why":"Reasons","aOcc":"{p} ({l}) in house {n}","aLord":"Lord of house {n}, {lord} ({l}), sits in house {q}","aAs":"{p} aspects house {n}","aKa":"Significator {k} ({l})","aNone":"No planet in house {n}","wt":"Weights: exalted +2, own sign +1.5, friend +1, enemy −1, debilitated −2; kendra/trikona +1, 6/8/12 −1; retrograde +0.5; combust −1; Jupiter aspect/conjunction +1, other benefics +0.5, malefics −0.5. Strong ≥ 2, medium 0 to 2, weak &lt; 0. These are simple, commonly used weights and differ between traditions. Results are indications, not predictions.","pthM":["sudden change, innovation, technology and independence","imagination, spirituality, sensitivity and illusion"]}};
+let NAT=null;const YR={ke:7,ve:20,su:6,mo:10,ma:7,ra:18,ju:16,sa:19,me:17},SQN=["ke","ve","su","mo","ma","ra","ju","sa","me"],YMS=365.25*864e5,PI={su:0,mo:1,ma:2,me:3,ju:4,ve:5,sa:6,ra:7,ke:8};
+function buildBirth(){const v=$("bCity").value;$("bCity").innerHTML="";fillCitiesL($("bCity"));$("bCity").value=v||0}
+function bBuild(){const d=($("bD").value||"").split("-").map(Number),t=($("bTm").value||"06:00").split(":").map(Number);if(!d[0])return;
+ const c=CITIES[$("bCity").value||0],w=Date.UTC(d[0],d[1]-1,d[2],t[0],t[1]),ms=w-tzOff(c[3],w)*6e4,jd=ms/864e5+2440587.5,L=lons(jd),a=lons(jd-.25),b=lons(jd+.25),ay=23.8533+.01397*(jd-2451545)/365.25,sd={},rt={};
+ for(const[k]of PLA){sd[k]=mod(L[k]-ay);rt[k]=k=="ra"||k=="ke"||(((b[k]-a[k]+540)%360)-180)<0}
+ const lg=mod(asc(jd,c[1],c[2])-ay);NAT={sd,rt,ms,ls:Math.floor(lg/30),lg,c,subs:[]};
+ {const m0=sd.mo/(40/3),n0=Math.floor(m0),li=n0%9;let t0=ms-(m0-n0)*YR[SQN[li]]*YMS;for(let k=0;k<9;k++){const lord=SQN[(li+k)%9],len=YR[lord]*YMS;let u=t0;for(let j=0;j<9;j++){const sl=SQN[(SQN.indexOf(lord)+j)%9],sll=YR[lord]*YR[sl]/120*YMS;NAT.subs.push({m:lord,lord:sl,a:u,b:u+sll});u+=sll}t0+=len}}
+ {const n=new Date(Date.now()+offAt(c[3],Date.now())*6e4);TB=Math.round((Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate())-START)/864e5)*1440+t[0]*60+t[1]}
+ bStop();renderBirthTab()}
+const LORD=["ma","ve","me","mo","su","me","ve","ma","ju","sa","sa","ju"],EXA={su:0,mo:1,ma:9,me:5,ju:3,ve:11,sa:6},DEB={su:6,mo:7,ma:3,me:11,ju:9,ve:5,sa:0};
+function natalSvg(N){const hsn=g=>((g-N.ls+12)%12)+1,Hs={};for(let i=1;i<=12;i++)Hs[i]=[];Hs[1].push({lg:1});
+ for(const[k,,ab]of PLA)Hs[hsn(Math.floor(N.sd[k]/30))].push({k,ab});
+ let v='<rect x="2" y="2" width="396" height="396" fill="none" stroke="var(--line)" stroke-width="2.5"/><path d="M2 2L398 398M398 2L2 398M200 2L398 200L200 398L2 200Z" fill="none" stroke="var(--line)" stroke-width="1.6"/>';
+ for(let h=1;h<=12;h++){const[cx,cy]=HC[h],it=Hs[h],cols=it.length>6?4:3,rowsN=Math.ceil(it.length/cols);
+  v+=`<text x="${cx}" y="${cy-(rowsN*14+4)}" text-anchor="middle" font-size="12" fill="var(--mut)" font-weight="700">${((N.ls+h-1)%12)+1}</text>`;
+  it.forEach((o,j)=>{const r=Math.floor(j/cols),cc=j%cols,cnt=Math.min(cols,it.length-r*cols),x=cx+(cc-(cnt-1)/2)*27,y=cy+(r-(rowsN-1)/2)*28+2;
+   v+=o.lg?`<circle cx="${x}" cy="${y}" r="12" fill="#b3121f" stroke="#f7dfa0" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">${tt("lgc")}</text>`:`<use href="#g-${o.k}" x="${x-12}" y="${y-12}" width="24" height="24"/><text x="${x+8}" y="${y+13}" font-size="8" font-weight="700" fill="var(--ink)" stroke="var(--card)" stroke-width="2" paint-order="stroke" text-anchor="middle">${o.ab}</text>`})}
+ return `<svg viewBox="0 0 400 400" style="width:100%;display:block">${v}</svg>`}
+function renderBirth(sdT,ms0,SEL){const B=BT[BT[LG]?LG:"en"];$("bT").textContent=B.t;$("bLd").textContent=B.ld;$("bLt").textContent=B.lt;$("bLc").textContent=B.lc;$("bGo").textContent=B.go;$("bDis").textContent=B.dis;
+ if(!NAT){$("bOut").innerHTML="<p style='color:var(--mut)'>"+B.hint+"</p>";return}
+ const N=NAT,hOf=k=>((Math.floor(N.sd[k]/30)-N.ls+12)%12)+1,msn=Math.floor(N.sd.mo/30),nk=info(N.sd.mo).n,nm=k=>PLA.find(p=>p[0]==k)[1],fd=x=>{const d=new Date(x);return p2(d.getUTCDate())+"-"+p2(d.getUTCMonth()+1)+"-"+d.getUTCFullYear()},ph=B.ph.split("|"),F=(t,o)=>t.replace(/\{(\w+)\}/g,(_,x)=>o[x]),
+  lordOf=n=>LORD[(N.ls+n-1)%12],rules=k=>[1,2,3,4,5,6,7,8,9,10,11,12].filter(n=>lordOf(n)==k),dl=B.dig.split("|"),
+  dig=k=>{const g=Math.floor(N.sd[k]/30),w=EXA[k]===g?dl[0]:LORD[g]==k?dl[1]:DEB[k]===g?dl[2]:"";return w?" ("+w+")":""},H4=x=>`<h4 style="margin:16px 0 4px">${x}</h4>`,UL='<ul style="margin:0;padding-left:18px">';
+ let h=`<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start"><div style="flex:1 1 260px;max-width:400px"><b>${B.chartT}</b>${natalSvg(N)}</div><div style="flex:1 1 260px;max-width:400px"><b>${B.selT}: ${SEL.cap}</b> (${B.lag}: ${RS[SEL.ls]})${natalSvg(SEL)}</div><div style="flex:1 1 280px">`;
+ h+=`<p style="margin:0 0 8px"><b>${B.lag}:</b> ${RS[N.ls]} (${dm(N.lg%30)}) — ${B.lagT[N.ls]}<br><b>${B.moon}:</b> ${RS[msn]}, ${NK[nk]} — ${B.moonT[msn]}</p>`;
+ h+=`<table><tr>${ph.map(x=>"<th>"+x+"</th>").join("")}</tr>`+PLA.map(([k])=>`<tr><td>${nm(k)}${N.rt[k]?" ↺":""}</td><td>${RS[Math.floor(N.sd[k]/30)]}</td><td>${hOf(k)}</td><td>${dm(N.sd[k]%30)}</td></tr>`).join("")+"</table></div></div>";
+ h+=H4(B.plT)+UL+PL.map(([k])=>`<li><b>${nm(k)}</b> ${F(B.pl,{h:hOf(k),ht:B.hth[hOf(k)-1],pt:B.pth[PI[k]],d:dig(k)})}</li>`).join("")+["ur","ne"].map((k,i)=>`<li><b>${nm(k)}</b> ${F(B.pl,{h:hOf(k),ht:B.hth[hOf(k)-1],pt:B.pthM[i],d:""})}</li>`).join("")+"</ul>";
+ h+=H4(B.hlT)+UL+[1,2,4,5,7,9,10,11].map(n=>{const lo=lordOf(n),q=hOf(lo);return "<li>"+F(B.hl,{n,ht:B.hth[n-1],sg:RS[(N.ls+n-1)%12],lord:nm(lo),q,qt:B.hth[q-1]})+"</li>"}).join("")+"</ul>";
+ const m0=N.sd.mo/(40/3),n0=Math.floor(m0),li=n0%9,start=N.ms-(m0-n0)*YR[SQN[li]]*YMS,cur=SEL.utc;let t=start;const M=[];
+ for(let k=0;k<9;k++){const lord=SQN[(li+k)%9],len=YR[lord]*YMS;M.push({lord,a:t,b:t+len});t+=len}
+ const ag=x=>Math.max(0,(x-N.ms)/YMS).toFixed(0),cm=M.find(x=>cur>=x.a&&cur<x.b),cols=B.cols.split("|"),subsOf=mh=>{let u=mh.a;return SQN.map((_,j)=>{const lord=SQN[(SQN.indexOf(mh.lord)+j)%9],len=YR[mh.lord]*YR[lord]/120*YMS,o={lord,a:u,b:u+len,m:mh.lord};u+=len;return o})};
+ h+=H4(B.dashaT)+`<table><tr>${cols.map(x=>"<th>"+x+"</th>").join("")}</tr>`+M.map(x=>{const r=rules(x.lord);return `<tr${x===cm?' style="background:rgba(199,154,58,.3);font-weight:700"':""}><td>${nm(x.lord)}</td><td>${fd(Math.max(x.a,N.ms))} → ${fd(x.b)}</td><td>${ag(x.a)}–${ag(x.b)}</td><td>${B.pth[PI[x.lord]]} — ${nm(x.lord)} ${hOf(x.lord)}: ${B.hth[hOf(x.lord)-1]}.${r.length?" "+F(B.rl,{l:r.join(", ")}):""}</td></tr>`}).join("")+"</table>";
+ if(cm){const age=((cur-N.ms)/YMS).toFixed(1),subs=subsOf(cm);
+  h+=H4(`${B.cur}: ${nm(cm.lord)} — ${B.age} ${age}`)+`<table><tr><th>${cols[0]}</th><th>${cols[1]}</th></tr>`+subs.map(x=>`<tr${cur>=x.a&&cur<x.b?' style="background:rgba(199,154,58,.3);font-weight:700"':""}><td>${nm(x.lord)}</td><td>${fd(Math.max(x.a,N.ms))} → ${fd(x.b)}</td></tr>`).join("")+"</table>";
+  const all=subsOf(cm).concat(M[M.indexOf(cm)+1]?subsOf(M[M.indexOf(cm)+1]):[]).filter(x=>x.b>cur&&x.a<cur+5*YMS);
+  h+=H4(B.tlT)+UL+all.map(x=>`<li><b>${fd(Math.max(x.a,cur))} → ${fd(x.b)}</b> ${F(B.tl,{m:nm(x.m),s:nm(x.lord),t:B.pth[PI[x.lord]]})}</li>`).join("")+"</ul>"}
+ const th=k=>((Math.floor(sdT[k]/30)-msn+12)%12)+1,sh=th("sa"),jh=th("ju"),f=(x,hh)=>x.replace("{h}",hh);
+ h+=H4(B.transT)+UL+`<li>${[12,1,2].includes(sh)?f(B.sade,sh):sh==8?B.sat8:f(B.satOk,sh)}</li><li>${f([2,5,7,9,11].includes(jh)?B.jupG:B.jupM,jh)}</li>`+["ju","sa","ra","ke","ma"].map(k=>`<li>${F(B.tr,{p:nm(k),h:th(k),ht:B.hth[th(k)-1],pt:B.pth[PI[k]]})}</li>`).join("")+"</ul>";
+ const P9=["su","mo","ma","me","ju","ve","sa","ra","ke"],sg9=k=>Math.floor(N.sd[k]/30),fv=v=>(v>0?"+":"")+v,ASPD={ma:[4,7,8],ju:[5,7,9],sa:[3,7,10]},BENS=["ju","ve","me","mo"],
+  FR={su:{f:["mo","ma","ju"],e:["ve","sa"]},mo:{f:["su","me"],e:[]},ma:{f:["su","mo","ju"],e:["me"]},me:{f:["su","ve"],e:["mo"]},ju:{f:["su","mo","ma"],e:["me","ve"]},ve:{f:["me","sa"],e:["su","mo"]},sa:{f:["me","ve"],e:["su","mo","ma"]}},CB={ma:17,me:14,ju:11,ve:10,sa:15},
+  aspOn=(p,hx)=>(ASPD[p]||[7]).some(d=>(((hOf(p)-1+d-1)%12)+1)==hx),BAL={};
+ for(const k of P9){let sc=0;const R=[],add=(v,t)=>{R.push([v,t]);sc+=v},g=sg9(k),hh=hOf(k);
+  if(FR[k]){if(EXA[k]===g)add(2,B.rEx);else if(DEB[k]===g)add(-2,B.rDe);else if(LORD[g]==k)add(1.5,B.rOwn);else{const L=LORD[g];if(FR[k].f.includes(L))add(1,B.rFr);else if(FR[k].e.includes(L))add(-1,B.rEn)}}
+  if([1,4,5,7,9,10].includes(hh))add(1,B.rKT);else if([6,8,12].includes(hh))add(-1,B.rDu);
+  if(N.rt[k]&&["ma","me","ju","ve","sa"].includes(k))add(.5,B.rRe);
+  if(CB[k]){const d=Math.abs(N.sd[k]-N.sd.su),sep=Math.min(d,360-d);if(sep<CB[k])add(-1,B.rCo)}
+  for(const p of P9){if(p==k)continue;const w=(p=="ju"?1:.5)*(BENS.includes(p)?1:-1);if(sg9(p)==g)add(w,F(B.rCj,{p:nm(p)}));else if(aspOn(p,hh))add(w,F(B.rAs,{p:nm(p)}))}
+  BAL[k]={sc,R}}
+ const lab=v=>v>=2?B.bS:v>=0?B.bM:B.bW;
+ h+=`<details open style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;font-size:15px">${B.balaT}</summary><p style="font-size:12px;color:var(--mut);margin:4px 0">${B.wt}</p>`+P9.map(k=>`<details style="margin:3px 0"><summary><b>${nm(k)}</b>: ${fv(BAL[k].sc)} — ${lab(BAL[k].sc)}</summary><ul style="margin:2px 0 6px;padding-left:18px;font-size:13px">${BAL[k].R.map(([v,t])=>`<li>${t} (${fv(v)})</li>`).join("")||"<li>—</li>"}</ul></details>`).join("")+"</details>";
+ const AREAS=[{h:[5,4],k:["ju","me"]},{h:[10],k:["su","sa"]},{h:[2,11],k:["ju"]},{h:[4,2],k:["mo"]},{h:[7],k:["ve"]},{h:[1,6],k:["su"]}],an=B.areas.split("|"),tr=B.trend.split("|");
+ h+=`<details open style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;font-size:15px">${B.areasT}</summary><ul style="margin:6px 0 0;padding-left:18px">`+AREAS.map((a,i)=>{let tot=0;const R=[];
+  for(const hh of a.h){let hs=0;const occ=P9.filter(k=>hOf(k)==hh);
+   if(!occ.length)R.push(F(B.aNone,{n:hh}));
+   for(const k of occ){const f=BAL[k].sc>=2?1.25:BAL[k].sc<0?.75:1,v=(BENS.includes(k)?1:-1)*f;hs+=v;R.push(F(B.aOcc,{n:hh,p:nm(k),l:lab(BAL[k].sc)})+" ("+fv(v)+")")}
+   const lo=lordOf(hh),lv=BAL[lo].sc>=2?1.5:BAL[lo].sc>=0?.5:-1;hs+=lv;R.push(F(B.aLord,{n:hh,lord:nm(lo),l:lab(BAL[lo].sc),q:hOf(lo)})+" ("+fv(lv)+")");
+   for(const p of P9){if(hOf(p)!=hh&&aspOn(p,hh)){const v=(p=="ju"?1:.5)*(BENS.includes(p)?1:-1);hs+=v;R.push(F(B.aAs,{n:hh,p:nm(p)})+" ("+fv(v)+")")}}
+   tot+=hs}
+  tot/=a.h.length;for(const k of a.k){const v=BAL[k].sc>=2?.75:BAL[k].sc<0?-.75:0;tot+=v;R.push(F(B.aKa,{k:nm(k),l:lab(BAL[k].sc)})+" ("+fv(v)+")")}
+  return `<li><b>${an[i]}:</b> ${tr[tot>=2?0:tot<=-1?2:1]} (${fv(+tot.toFixed(1))})<details><summary style="cursor:pointer;font-size:12.5px;color:var(--mut)">${B.why}</summary><ul style="margin:2px 0 6px;padding-left:18px;font-size:13px">${R.map(x=>"<li>"+x+"</li>").join("")}</ul></details></li>`}).join("")+"</ul></details>";
+ const PO=["su","mo","ma","me","ju","ve","sa","ra","ke"],sgn=k=>Math.floor(N.sd[k]/30),pt=k=>B.pth[PI[k]],nat=k=>B.nat.split("|")[["ju","ve","mo","me"].includes(k)?0:1],cjL=[],opL=[],asL=[];
+ for(let i=0;i<9;i++)for(let j=i+1;j<9;j++){const a=PO[i],b=PO[j];if(a=="ra"&&b=="ke")continue;const g=Math.abs(N.sd[a]-N.sd[b]),dd=Math.abs(((N.sd[a]-N.sd[b]+540)%360)-180);
+  if(sgn(a)==sgn(b))cjL.push("<li>"+F(B.cj,{a:nm(a),b:nm(b),h:hOf(a),ht:B.hth[hOf(a)-1],g:g.toFixed(1),c:g<=8?" — "+B.close:"",pa:pt(a),pb:pt(b)})+(B.spc[a+"-"+b]?" <i>"+B.spc[a+"-"+b]+"</i>":"")+"</li>");
+  if(((sgn(a)-sgn(b)+12)%12)==6)opL.push("<li>"+F(B.op,{a:nm(a),b:nm(b),h1:hOf(a),h2:hOf(b),t1:B.hth[hOf(a)-1],t2:B.hth[hOf(b)-1],pa:pt(a),pb:pt(b),c:dd<=8?" — "+B.opClose:""})+"</li>")}
+ const ASP={ma:[4,7,8],ju:[5,7,9],sa:[3,7,10]};
+ for(const p of PO){for(const d of ASP[p]||[7]){const tg=((hOf(p)-1+d-1)%12)+1;if(tg==1)asL.push("<li>"+F(B.asLg,{p:nm(p),nat:nat(p),d,pt:pt(p)})+"</li>");
+  for(const q of PO)if(q!=p&&hOf(q)==tg)asL.push("<li>"+F(B.as,{p:nm(p),nat:nat(p),d,q:nm(q),h:tg,ht:B.hth[tg-1],pt:pt(p),qt:pt(q)})+"</li>")}}
+ h+=H4(B.cjT)+UL+(cjL.length?cjL.join(""):"<li>"+B.cjNone+"</li>")+"</ul>"+H4(B.opT)+UL+(opL.length?opL.join(""):"<li>"+B.opNone+"</li>")+"</ul>"+H4(B.asT)+`<p style="margin:2px 0 4px;font-size:12px;color:var(--mut)">${B.asN}</p>`+UL+asL.slice(0,30).join("")+"</ul>";
+ const Y=[];if([1,4,7,10].includes(((sgn("ju")-msn+12)%12)+1))Y.push(B.gaja);if(sgn("su")==sgn("me"))Y.push(B.budha);if(sgn("mo")==sgn("ma"))Y.push(B.cm);
+ for(const k of["ma","me","ju","ve","sa"]){const g=sgn(k);if(([1,4,7,10].includes(hOf(k)))&&(EXA[k]===g||LORD[g]==k))Y.push(B.mp[k])}
+ for(const[x,y]of[[4,5],[4,9],[7,5],[7,9],[10,5],[10,9]]){const a=lordOf(x),b=lordOf(y);if(a!=b&&sgn(a)==sgn(b))Y.push(F(B.raja,{a:nm(a),b:nm(b)}))}
+ for(const[x,y]of[[2,11],[2,5],[9,11],[5,11]]){const a=lordOf(x),b=lordOf(y);if(a!=b&&sgn(a)==sgn(b))Y.push(F(B.dhana,{a:nm(a),b:nm(b)}))}
+ h+=H4(B.yogaT)+UL+(Y.length?[...new Set(Y)]:[B.none]).map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+  {eclEns();const X=ECX[ECX[LG]?LG:"en"],j0=cur/864e5+2440587.5,tz=N.c[3],list=ECL.filter(e=>e.jd>=j0&&e.jd<j0+5*365.25),bn=ECL.find(e=>Math.abs(e.jd-(N.ms/864e5+2440587.5))<3);
+  h+=H4(X.bT)+UL+(bn?"<li><b>"+F(X.bb,{d:eclFmt(bn,tz),ty:eclName(bn)})+"</b></li>":"")+(list.length?list.map(e=>{const hs=((Math.floor(e.lon/30)-N.ls+12)%12)+1;let c="";
+   for(const[k,v]of[["lg",N.lg]].concat(P9.map(x=>[x,N.sd[x]]))){const d=Math.abs(e.lon-v),sep=Math.min(d,360-d),nmk=k=="lg"?tt("lagna"):nm(k);if(sep<=5)c+=F(X.cj,{p:nmk,o:sep.toFixed(1)});else if(sep>=177)c+=F(X.op,{p:nmk,o:(180-sep).toFixed(1)})}
+   return "<li>"+F(X.bL,{d:eclFmt(e,tz),ty:eclName(e),sg:RS[Math.floor(e.lon/30)],dg:dm(e.lon%30),h:hs,ht:B.hth[hs-1],c})+"</li>"}).join(""):"<li>"+X.bN+"</li>")+"</ul><p style='font-size:12px;color:var(--mut);margin:4px 0'>"+X.bD+"</p>"}
+ $("bOut").innerHTML=h}
+const BS0=Date.UTC(1926,0,1);
+function setRefDays(d){const x=new Date(BS0+d*864e5);$("bRef").value=x.getUTCFullYear()+"-"+p2(x.getUTCMonth()+1)+"-"+p2(x.getUTCDate());$("bRs").value=d}
+function setRefToday(){const n=new Date(Date.now()+330*6e4);setRefDays(Math.max(0,Math.min(73050,Math.round((Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate())-BS0)/864e5))))}
+function bRefMs(){const v=($("bRef").value||"").split("-").map(Number);return v[0]?Date.UTC(v[0],v[1]-1,v[2]):Date.UTC(2026,0,1)}
+let TB=0,bTimer=null,bAct=null;const BSID={c:"bstc",y:"bsty",d:"bstd"},BAB={c:"bac",y:"bay",d:"bad"};
+function bUtc(Tm){const day=Math.floor(Tm/1440),mn=Tm%1440,w=START+day*864e5+mn*6e4;return w-tzOff(NAT.c[3],w)*6e4}
+function bSignsAt(Tm){const jd=bUtc(Tm)/864e5+2440587.5,L=lons(jd),ay=23.8533+.01397*(jd-2451545)/365.25,o={};for(const[k]of PLA)o[k]=Math.floor(mod(L[k]-ay)/30);o.lg=Math.floor(mod(asc(jd,NAT.c[1],NAT.c[2])-ay)/30);return o}
+function dKey(Tm){const u=bUtc(Tm),x=NAT.subs.find(z=>u>=z.a&&u<z.b);return x?x.m+"/"+x.lord:"-"}
+function buildBStop(){const ck={};document.querySelectorAll("input.bstp").forEach(x=>ck[x.value]=x.checked);const B=BT[BT[LG]?LG:"en"];
+ $("bStopRow").innerHTML=PLA.map(p=>`<label style="margin-right:10px;white-space:nowrap"><input type="checkbox" class="bstp" value="${p[0]}" ${(p[0]=="ur"||p[0]=="ne"?ck[p[0]]===true:ck[p[0]]!==false)?"checked":""}> ${p[2]}</label>`).join("")+`<label style="margin-right:10px;white-space:nowrap"><input type="checkbox" class="bstp" value="lg" ${ck.lg?"checked":""}> ${tt("lgcb")}</label><label style="white-space:nowrap"><input type="checkbox" class="bstp" value="ds" ${ck.ds===false?"":"checked"}> ${B.dsL}</label><label style="white-space:nowrap;margin-left:10px"><input type="checkbox" class="bstp" value="ecl" ${ck.ecl===false?"":"checked"}> ${ECX[ECX[LG]?LG:"en"].chk}</label>`}
+function bStop(){clearInterval(bTimer);bTimer=null;if(bAct)$(BAB[bAct]).textContent=tt("auto");bAct=null}
+function bStart(s){const same=bAct==s;bStop();if(same)return;if(!NAT)return;bAct=s;$("bIng").style.display="none";$(BAB[s]).textContent=tt("pause");bTimer=setInterval(bTick,140)}
+function bTick(){if(!NAT){bStop();return}const To=TB,st=+$(BSID[bAct]).value;let Tn;
+ if(bAct=="c"){Tn=To+st;if(Tn>MAXT)Tn=0}
+ else if(bAct=="y"){const day=Math.floor(To/1440),y=new Date(START+day*864e5).getUTCFullYear(),d0=Math.round((Date.UTC(y,0,1)-START)/864e5),len=Math.round((Date.UTC(y+1,0,1)-Date.UTC(y,0,1))/864e5);let nd=day-d0+st/1440;if(nd>=len)nd-=len;Tn=(d0+nd)*1440+To%1440}
+ else Tn=Math.floor(To/1440)*1440+(To%1440+st)%1440;
+ let ecl=null;if(Tn>To&&[...document.querySelectorAll("input.bstp")].some(x=>x.checked&&x.value=="ecl")){const j0=bUtc(To)/864e5+2440587.5,j1=bUtc(Tn)/864e5+2440587.5;ecl=eclBetween(j0,j1);if(ecl)Tn=Math.max(To+1,Math.round(To+(ecl.jd-j0)/(j1-j0)*(Tn-To)))}
+ TB=Tn;const keys=[...document.querySelectorAll("input.bstp")].filter(x=>x.checked).map(x=>x.value),pk=keys.filter(k=>k!="ds"&&k!="ecl"),wd=keys.includes("ds");
+ if(Tn>To&&keys.length){const a=bSignsAt(To),b=bSignsAt(Tn),ch=pk.filter(k=>a[k]!=b[k]),da=wd?dKey(To):"",dchg=wd&&dKey(Tn)!=da;
+  if(ch.length||dchg){let best=Tn;const bis=f=>{let lo=To,hi=Tn;while(hi-lo>1){const m=(lo+hi)>>1;if(f(m))hi=m;else lo=m}return hi};
+   for(const k of ch)best=Math.min(best,bis(m=>bSignsAt(m)[k]!=a[k]));if(dchg)best=Math.min(best,bis(m=>dKey(m)!=da));
+   TB=best;const p=bSignsAt(best-1),q=bSignsAt(best),nm=k=>k=="lg"?tt("lagna"):PLA.find(x=>x[0]==k)[1],parts=pk.filter(k=>p[k]!=q[k]).map(k=>nm(k)+" → "+RS[q[k]]+tt("sg")),B=BT[BT[LG]?LG:"en"];
+   if(wd&&dKey(best-1)!=dKey(best))parts.push(B.dch+": "+dKey(best).split("/").map(x=>PL[PI[x]][1]).join(" / "));
+   bStop();renderBirthTab();$("bIng").textContent="⏸ "+parts.join(", ")+" · "+$("bdl").textContent+" "+$("btl").textContent;$("bIng").style.display="block";return}}
+ if(ecl){bStop();renderBirthTab();$("bIng").textContent="⏸ "+eclName(ecl)+" · "+$("bdl").textContent+" "+$("btl").textContent;$("bIng").style.display="block";return}
+ renderBirthTab()}
+function renderBirthTab(){if(!NAT){renderBirth({},0,null);return}
+ TB=Math.max(0,Math.min(MAXT,TB));const day=Math.floor(TB/1440),mn=TB%1440,ms0=START+day*864e5,dt=new Date(ms0),y=dt.getUTCFullYear(),mo=dt.getUTCMonth()+1,dd=dt.getUTCDate(),utc=bUtc(TB),jd=utc/864e5+2440587.5,L=lons(jd),ay=23.8533+.01397*(jd-2451545)/365.25,sd={};
+ for(const[k]of PLA)sd[k]=mod(L[k]-ay);const lg=mod(asc(jd,NAT.c[1],NAT.c[2])-ay),ds=p2(dd)+"-"+p2(mo)+"-"+y,ts=p2(Math.floor(mn/60))+":"+p2(mn%60),d0=Date.UTC(y,0,1),len=Math.round((Date.UTC(y+1,0,1)-d0)/864e5),doy=Math.round((ms0-d0)/864e5);
+ $("bdl").textContent=ds;$("bdr").value=day;$("byl").textContent=y+" · "+MO[mo-1]+" · "+tt("dayw")+" "+(doy+1)+"/"+len;$("bys").max=len-1;$("bys").value=doy;$("btl").textContent=ts;$("btr").value=Math.floor(mn/5)*5;
+ renderBirth(sd,ms0,{ls:Math.floor(lg/30),lg,sd,utc,cap:ds+" "+ts})}
+function showScreen(sc){if(sc!="A")stopAuto();if(sc!="B")bStop();const M={home:"paneHome",A:"paneA",B:"paneB",H:"paneH"};for(const k in M)$(M[k]).style.display=k==sc?(k=="home"?"flex":""):"none";
+ $("hdr").style.display=sc=="home"?"none":"";$("bBack").style.display=sc=="home"?"none":"";if(typeof scrollTo=="function")scrollTo(0,0);if(sc=="A")render();if(sc=="B")renderBirthTab()}
+const showTab=t=>showScreen(t);
+function renderHelp(){const H=HELP[HELP[LG]?LG:"en"];$("paneH").innerHTML='<div class="card"><h3>'+tt("helpB")+'</h3>'+H.map(([t,l])=>`<h4 style="margin:14px 0 4px">${t}</h4><ul style="margin:0;padding-left:20px;line-height:1.55">${l.map(x=>"<li>"+x+"</li>").join("")}</ul>`).join("")+"</div>"}
+const PL2=[["ur","हर्षल ✦","ह","#2aa7a7"],["ne","नेपच्यून ✦","ने","#3f6fd6"]],PLA=PL.concat(PL2);
+const ECX={"mr":{"t":"ग्रहण (सूर्य आणि चंद्र)","SP":"सूर्यग्रहण (खंडग्रास)","SA":"सूर्यग्रहण (कंकणाकृती)","ST":"सूर्यग्रहण (खग्रास)","LN":"चंद्रग्रहण (उपछाया)","LP":"चंद्रग्रहण (खंडग्रास)","LT":"चंद्रग्रहण (खग्रास)","prev":"◀ मागचे ग्रहण","next":"पुढचे ग्रहण ▶","now":"निवडलेल्या वेळी ग्रहण: ","none":"निवडलेल्या वेळेच्या जवळ ग्रहण नाही.","year":"या वर्षातील ग्रहणे","loc":"(स्थानिक)","mag":"मान","vis":"या शहरातून (अंदाजे): चंद्र {s} ({a}°)","up":"क्षितिजावर","dn":"क्षितिजाखाली","vs":"सूर्यग्रहण या शहरातून दिसते का याचा अंदाज येथे दिला नाही; पंचांग किंवा NASA पहा.","chk":"ग्रहण","d":"ग्रहणाचा प्रकार आणि वेळ अंदाजे आहे; अचूक माहितीसाठी पंचांग किंवा NASA पहा. पारंपरिक मान्यतेनुसार ग्रहणकाळ संयम आणि आत्मपरीक्षणाचा मानला जातो; ही वैज्ञानिक भविष्यवाणी नाही.","bT":"ग्रहणांचा तुमच्या कुंडलीवर प्रभाव (पुढची ५ वर्षे)","bL":"{d} {ty}: {sg} राशीत {dg}, तुमच्या {h} व्या घरात ({ht}){c}","cj":"; {p} शी युती (अंतर {o}°)","op":"; {p} च्या समोर (अंतर {o}°)","bN":"या कालावधीत ग्रहण नाही.","bb":"जन्म ग्रहणाजवळ झाला: {d} {ty}.","bD":"पारंपरिक मान्यतेनुसार, ज्या घरात किंवा ग्रहावर ग्रहण पडते त्या विषयांत बदल किंवा आत्मपरीक्षणाचा काळ येऊ शकतो; हे ठाम भाकीत नाही."},"hi":{"t":"ग्रहण (सूर्य और चंद्र)","SP":"सूर्य ग्रहण (आंशिक)","SA":"सूर्य ग्रहण (वलयाकार)","ST":"सूर्य ग्रहण (पूर्ण)","LN":"चंद्र ग्रहण (उपछाया)","LP":"चंद्र ग्रहण (आंशिक)","LT":"चंद्र ग्रहण (पूर्ण)","prev":"◀ पिछला ग्रहण","next":"अगला ग्रहण ▶","now":"चुने हुए समय पर ग्रहण: ","none":"चुने हुए समय के पास कोई ग्रहण नहीं।","year":"इस वर्ष के ग्रहण","loc":"(स्थानीय)","mag":"परिमाण","vis":"इस शहर से (अनुमानित): चंद्रमा {s} ({a}°)","up":"क्षितिज के ऊपर","dn":"क्षितिज के नीचे","vs":"सूर्य ग्रहण इस शहर से दिखेगा या नहीं, इसका अनुमान यहाँ नहीं दिया गया; पंचांग या NASA देखें।","chk":"ग्रहण","d":"ग्रहण का प्रकार और समय अनुमानित है; सटीक जानकारी के लिए पंचांग या NASA देखें। पारंपरिक मान्यता में ग्रहण काल संयम और आत्मचिंतन का माना जाता है; यह वैज्ञानिक भविष्यवाणी नहीं है।","bT":"ग्रहणों का आपकी कुंडली पर प्रभाव (अगले 5 वर्ष)","bL":"{d} {ty}: {sg} राशि में {dg}, आपके {h} वें भाव ({ht}) में{c}","cj":"; {p} से युति (अंतर {o}°)","op":"; {p} के सामने (अंतर {o}°)","bN":"इस अवधि में कोई ग्रहण नहीं।","bb":"जन्म ग्रहण के पास हुआ: {d} {ty}।","bD":"पारंपरिक मान्यता के अनुसार, जिस भाव या ग्रह पर ग्रहण पड़ता है उन विषयों में बदलाव या आत्मचिंतन का समय आ सकता है; यह कोई निश्चित भविष्यवाणी नहीं है।"},"en":{"t":"Eclipses (solar and lunar)","SP":"Solar eclipse (partial)","SA":"Solar eclipse (annular)","ST":"Solar eclipse (total)","LN":"Lunar eclipse (penumbral)","LP":"Lunar eclipse (partial)","LT":"Lunar eclipse (total)","prev":"◀ Previous eclipse","next":"Next eclipse ▶","now":"Eclipse at the selected time: ","none":"No eclipse near the selected time.","year":"Eclipses this year","loc":"(local)","mag":"magnitude","vis":"From this city (approx.): the Moon is {s} ({a}°)","up":"above the horizon","dn":"below the horizon","vs":"Whether a solar eclipse is visible from this city is not estimated here; check a panchang or NASA.","chk":"Eclipse","d":"Eclipse type and time are approximate; check a panchang or NASA for exact details. Tradition regards an eclipse period as a time for restraint and reflection; this is not a scientific prediction.","bT":"Effect of eclipses on your chart (next 5 years)","bL":"{d} {ty}: in {sg} at {dg}, in your house {h} ({ht}){c}","cj":"; conjunct your {p} (orb {o}°)","op":"; opposite your {p} (orb {o}°)","bN":"No eclipse in this period.","bb":"Born near an eclipse: {d} {ty}.","bD":"Traditionally, the area or planet touched by an eclipse may see change or a period of reflection; this is not a firm prediction."}};
+let ECL=null,ECLJD=0;
+function moonLat(jd){const d=jd-2451543.5,m=kep(EL.mo,d),Mm=m.M,Nm=EL.mo[0]+EL.mo[1]*d,Ms=mod(EL.su[9]+EL.su[10]*d),Ls=Ms+EL.su[4]+EL.su[5]*d,Lm=Mm+EL.mo[4]+EL.mo[5]*d+Nm,Dm=Lm-Ls,F=Lm-Nm;let b=Math.atan2(m.z,Math.hypot(m.x,m.y))/R;b+=-.173*sn(F-2*Dm)-.055*sn(Mm-F-2*Dm)-.046*sn(Mm+F-2*Dm)+.033*sn(F+2*Dm)+.017*sn(2*Mm+F);return{b,r:Math.hypot(m.x,m.y,m.z)}}
+function eclInit(){ECL=[];const j0=Date.UTC(1925,10,1)/864e5+2440587.5,j1=Date.UTC(2127,0,1)/864e5+2440587.5,SY=29.530588861;
+ for(let n=Math.floor((j0-2451550.1)/SY);;n++){for(const ph of[0,.5]){let t=2451550.1+(n+ph)*SY;if(t<j0)continue;if(t>j1)return;
+  for(let it=0;it<4;it++){const L=lons(t),df=((L.mo-L.su-ph*360+540)%360)-180;t-=df/12.19}
+  const L=lons(t),mb=moonLat(t),B=Math.abs(mb.b),pm=Math.asin(1/mb.r)/R,S=kep(EL.su,t-2451543.5),Rs=Math.hypot(S.x,S.y),ps=8.794/3600/Rs,ss=.2666/Rs,sm=.2725*pm,ay=23.8533+.01397*(t-2451545)/365.25;
+  if(ph==0){if(B<pm-ps+ss+sm)ECL.push({jd:t,k:"S",ty:B<.9972*(pm-ps)?(sm>ss?"T":"A"):"P",lon:mod(L.su-ay),b:mb.b})}
+  else{const um=1.02*(pm+ps-ss),pe=1.02*(pm+ps+ss);if(B<pe+sm+.03)ECL.push({jd:t,k:"L",ty:B<um-sm?"T":B<um+sm+.03?"P":"N",lon:mod(L.mo-ay),b:mb.b,mag:Math.max(0,(um+sm-B)/(2*sm))})}}}}
+const eclEns=()=>{if(!ECL)eclInit()},eclBetween=(a,b)=>{eclEns();return ECL.find(e=>e.jd>a&&e.jd<=b)||null};
+const eclName=e=>ECX[ECX[LG]?LG:"en"][e.k+e.ty];
+function eclFmt(e,tz){const u=(e.jd-2440587.5)*864e5,d=new Date(u+offAt(tz,u)*6e4);return p2(d.getUTCDate())+"-"+p2(d.getUTCMonth()+1)+"-"+d.getUTCFullYear()+" "+p2(d.getUTCHours())+":"+p2(d.getUTCMinutes())}
+function moonAltAt(e,lat,lon){const jd=e.jd,eps=Dg(23.4393-.0130042*(jd-2451545)/36525),tl=Dg(mod(e.lon+23.8533+.01397*(jd-2451545)/365.25)),b=Dg(e.b),ra=Math.atan2(Math.sin(tl)*Math.cos(eps)-Math.tan(b)*Math.sin(eps),Math.cos(tl)),dec=Math.asin(Math.sin(b)*Math.cos(eps)+Math.cos(b)*Math.sin(eps)*Math.sin(tl)),th=Dg(280.46061837+360.98564736629*(jd-2451545)+lon)-ra,la=Dg(lat),alt=Math.asin(Math.sin(la)*Math.sin(dec)+Math.cos(la)*Math.cos(dec)*Math.cos(th))/R;return alt-.95*Math.cos(Dg(alt))}
+function eclGo(e){if(!e)return;const u=(e.jd-2440587.5)*864e5,off=offAt(CITY[3],u);stopAuto();T=Math.max(0,Math.min(MAXT,Math.round((u+off*6e4-START)/6e4)));render()}
+function renderEcl(jd){eclEns();ECLJD=jd;const X=ECX[ECX[LG]?LG:"en"],F2=(t,o)=>t.replace(/\{(\w+)\}/g,(_,x)=>o[x]);$("eclT").textContent=X.t;$("eclD").textContent=X.d;$("eclPrev").textContent=X.prev;$("eclNext").textContent=X.next;
+ const tz=CITY[3],near=ECL.find(e=>Math.abs(e.jd-jd)<1.5),
+  row=e=>{const i=info(e.lon);let v="";if(e.k=="L"){const a=moonAltAt(e,LAT,LON);v=" — "+F2(X.vis,{s:a>-.57?X.up:X.dn,a:a.toFixed(0)})}
+   return `<li><b>${eclFmt(e,tz)}</b> ${X.loc} — ${eclName(e)} · ${RS[Math.floor(e.lon/30)]} ${dm(e.lon%30)}, ${NK[i.n]}${e.mag!==undefined&&e.ty!="N"?" · "+X.mag+" "+e.mag.toFixed(2):""}${v} <button data-j="${e.jd}" style="padding:2px 8px;font-size:12px">⏩</button></li>`};
+ $("eclNow").innerHTML=near?`<p style="margin:0 0 6px"><b>${X.now}</b>${eclName(near)} — ${eclFmt(near,tz)}</p>`:`<p style="margin:0 0 6px;color:var(--mut)">${X.none}</p>`;
+ const y=new Date((jd-2440587.5)*864e5).getUTCFullYear(),yr=ECL.filter(e=>new Date((e.jd-2440587.5)*864e5).getUTCFullYear()==y);
+ $("eclList").innerHTML="<b>"+X.year+" ("+y+")</b><ul style='margin:4px 0 0;padding-left:18px;font-size:13.5px'>"+yr.map(row).join("")+"</ul><p style='font-size:12px;color:var(--mut);margin:4px 0'>"+X.vs+"</p>"}
+function render(){
+ T=Math.max(0,Math.min(MAXT,T));const day=Math.floor(T/1440),mn=T%1440,ms0=START+day*864e5,dt=new Date(ms0);
+ const y=dt.getUTCFullYear(),mo=dt.getUTCMonth()+1,dd=dt.getUTCDate(),h=Math.floor(mn/60),mi=mn%60;
+ const off=tzOff(CITY[3],ms0+mn*6e4),jd=(ms0+(mn-off)*6e4)/864e5+2440587.5,ay=23.8533+.01397*(jd-2451545)/365.25;
+ const L=lons(jd),a=lons(jd-.5),b=lons(jd+.5),sd={},rt={};
+ for(const[k]of PLA){sd[k]=mod(L[k]-ay);rt[k]=k=="ra"||k=="ke"||(((b[k]-a[k]+540)%360)-180)<0}
+ const lg=mod(asc(jd,LAT,LON)-ay),li=info(lg),ds=p2(dd)+"-"+p2(mo)+"-"+y,ts=p2(h)+":"+p2(mi);
+ $("fy").value=y;$("fm").value=mo;$("fd").value=dd;$("fh").value=h;$("fi").value=mi;$("dr").value=day;$("tr").value=Math.min(1435,Math.floor(mn/5)*5);
+ $("dl").textContent=ds;{const d0=Date.UTC(y,0,1),len=Math.round((Date.UTC(y+1,0,1)-d0)/864e5),doy=Math.round((ms0-d0)/864e5);$("ys").max=len-1;$("ys").value=doy;$("yl").textContent=y+" · "+MO[mo-1]+" · "+tt("dayw")+" "+(doy+1)+"/"+len}$("tl").textContent=ts;$("big").textContent=ds+"  "+ts+" "+tt("loc");
+ const rows=[],H={};
+ const hs=s=>mode==1?s+1:((s-li.s+12)%12)+1;
+ let svg='<rect x="2" y="2" width="396" height="396" fill="none" stroke="var(--line)" stroke-width="2.5"/><path d="M2 2L398 398M398 2L2 398M200 2L398 200L200 398L2 200Z" fill="none" stroke="var(--line)" stroke-width="1.6"/>';
+ for(let s=0;s<12;s++){const hh=hs(s);H[hh]=[];}
+ const hl=hs(li.s);H[hl].push({t:tt("lgc"),c:"#b3121f",big:1,n:tt("lagna")});
+ for(const[k,n,ab,c]of PL){const i=info(sd[k]);H[hs(i.s)].push({t:ab,c,k,n:n+" "+dm(i.d)})}for(const[k,n,ab,c]of PL2){const i=info(sd[k]);H[hs(i.s)].push({t:ab,c,k,n:n+" "+dm(i.d)})}
+ for(let s=0;s<12;s++){const hh=hs(s),[cx,cy]=HC[hh],it=H[hh],cols=it.length>6?4:3,rowsN=Math.ceil(it.length/cols);
+  svg+=`<text x="${cx}" y="${cy-(it.length?rowsN*14+4:0)}" text-anchor="middle" font-size="12" fill="var(--mut)" font-weight="700">${s+1}${mode==1?" "+RS[s]:""}</text>`;
+  it.forEach((o,j)=>{const r=Math.floor(j/cols),cc=j%cols,cnt=Math.min(cols,it.length-r*cols),x=cx+(cc-(cnt-1)/2)*27,yy=cy+(r-(rowsN-1)/2)*28+2;
+   svg+=(o.k?`<g><title>${o.n}</title><use href="#g-${o.k}" x="${x-12}" y="${yy-12}" width="24" height="24"/><text x="${x+8}" y="${yy+13}" font-size="8" font-weight="700" fill="var(--ink)" stroke="var(--card)" stroke-width="2" paint-order="stroke" text-anchor="middle">${o.t}</text></g>`:`<g><title>${o.n}</title><circle cx="${x}" cy="${yy}" r="${o.big?12:11}" fill="${o.c}" stroke="${o.big?"#f7dfa0":"none"}" stroke-width="2"/><text x="${x}" y="${yy+4}" text-anchor="middle" font-size="${o.t.length>1?9:11}" fill="#fff" font-weight="700">${o.t}</text></g>`)})}
+ $("svg").innerHTML=svg;
+ let lh="",tb='<tr><th>'+tt("graha")+'</th><th>'+tt("rashiH")+'</th><th>'+tt("ansh")+'</th><th>'+tt("nakH")+'</th><th>'+tt("statH")+'</th></tr>';
+ tb+=`<tr><td><b>${tt("lagna")}</b></td><td>${RS[li.s]}</td><td>${dm(li.d)}</td><td>${NK[li.n]} (${li.pd})</td><td>—</td></tr>`;
+ for(const[k,n,ab,c]of PLA){const i=info(sd[k]),st=rt[k]?'<span class="v">'+tt("retro")+'</span>':'<span class="m">'+tt("direct")+'</span>';
+  lh+=`<div class="pl"><svg class="ic"><use href="#g-${k}"/></svg><div class="t"><b>${n}</b> (${ab})<br><small>${RS[i.s]} ${dm(i.d)} · ${NK[i.n]} (${tt("pada")} ${i.pd})</small></div>${st}</div>`;
+  tb+=`<tr><td>${n}</td><td>${RS[i.s]}</td><td>${dm(i.d)}</td><td>${NK[i.n]} (${i.pd})</td><td>${st}</td></tr>`}
+ $("pl").innerHTML=lh;$("tb").innerHTML=tb;renderIndia(sd,rt);renderPat(sd,Math.floor(ms0/864e5));renderEcl(jd);
+ $("ng").innerHTML=PL.map(([k,n,ab,c])=>{const i=info(sd[k]);return `<div class="ngi"><div class="ic2"><svg width="44" height="44"><use href="#g-${k}"/></svg></div><b>${n}</b><small>${RS[i.s]} ${dm(i.d)}</small></div>`}).join("");
+ const st=sunT(ms0,off),ad=Math.floor(ay),am=Math.floor((ay-ad)*60),as=Math.round(((ay-ad)*60-am)*60),mi2=info(sd.mo);
+ $("ex").innerHTML=`<div><span>${tt("place")}</span><span>${cname(CITY)} (${LAT}°, ${LON}°)</span></div><div><span>${tt("lagna")}</span><span>${RS[li.s]} (${dm(li.d)})</span></div><div><span>${tt("moonNak")}</span><span>${NK[mi2.n]} (${tt("pada")} ${mi2.pd})</span></div><div><span>${tt("dtl")}</span><span>${ds} ${ts}</span></div><div><span>${tt("sunrise")}</span><span>${st[0]}</span></div><div><span>${tt("sunset")}</span><span>${st[1]}</span></div>`;
+}
+let cur="y",act=null;const SID={c:"stc",y:"sty",d:"std"},AB={c:"ac",y:"ay",d:"ad"};
+const step=()=>+$(SID[cur]).value;
+function jdAt(Tm){const day=Math.floor(Tm/1440),mn=Tm%1440,ms0=START+day*864e5,off=tzOff(CITY[3],ms0+mn*6e4);return(ms0+(mn-off)*6e4)/864e5+2440587.5}
+function signsAt(Tm){const jd=jdAt(Tm),L=lons(jd),ay=23.8533+.01397*(jd-2451545)/365.25,o={};for(const[k]of PLA)o[k]=Math.floor(mod(L[k]-ay)/30);o.lg=Math.floor(mod(asc(jd,LAT,LON)-ay)/30);return o}
+const stopKeys=()=>[...document.querySelectorAll("input.stp")].filter(x=>x.checked).map(x=>x.value);
+buildStop();
+function stopAuto(){clearInterval(timer);timer=null;if(act)$(AB[act]).textContent=tt("auto");act=null}
+function startAuto(s){const same=act==s;stopAuto();if(same)return;act=s;cur=s;$("ing").style.display="none";$(AB[s]).textContent=tt("pause");timer=setInterval(tick,140)}
+function tick(){const To=T,st=step();let Tn;
+ if(act=="c"){Tn=To+st;if(Tn>MAXT)Tn=0}
+ else if(act=="y"){const day=Math.floor(To/1440),y=new Date(START+day*864e5).getUTCFullYear(),d0=Math.round((Date.UTC(y,0,1)-START)/864e5),len=Math.round((Date.UTC(y+1,0,1)-Date.UTC(y,0,1))/864e5);let nd=day-d0+st/1440;if(nd>=len)nd-=len;Tn=(d0+nd)*1440+To%1440}
+ else Tn=Math.floor(To/1440)*1440+(To%1440+st)%1440;
+ let ecl=null;if(Tn>To&&stopKeys().includes("ecl")){const j0=jdAt(To),j1=jdAt(Tn);ecl=eclBetween(j0,j1);if(ecl)Tn=Math.max(To+1,Math.round(To+(ecl.jd-j0)/(j1-j0)*(Tn-To)))}
+ T=Tn;const keys=stopKeys();
+ if(Tn>To&&keys.length){const a=signsAt(To),b=signsAt(Tn),ch=keys.filter(k=>a[k]!=b[k]);
+  if(ch.length){let best=Tn;for(const k of ch){let lo=To,hi=Tn;while(hi-lo>1){const m=(lo+hi)>>1;if(signsAt(m)[k]!=a[k])hi=m;else lo=m}best=Math.min(best,hi)}
+   T=best;const p=signsAt(best-1),q=signsAt(best),nm=k=>k=="lg"?tt("lagna"):PLA.find(x=>x[0]==k)[1];
+   stopAuto();render();
+   $("ing").textContent="⏸ "+keys.filter(k=>p[k]!=q[k]).map(k=>nm(k)+" → "+RS[q[k]]+tt("sg")).join(", ")+" · "+$("big").textContent;$("ing").style.display="block";return}}
+ if(ecl){stopAuto();render();$("ing").textContent="⏸ "+eclName(ecl)+" · "+$("big").textContent;$("ing").style.display="block";return}
+ render()}
+for(const s of["c","y","d"])$(AB[s]).onclick=()=>startAuto(s);
+$("prev").onclick=()=>{T-=step();render()};$("next").onclick=()=>{T+=step();render()};
+$("dr").oninput=e=>{cur="c";stopAuto();T=+e.target.value*1440+T%1440;render()};
+$("tr").oninput=e=>{cur="d";stopAuto();T=Math.floor(T/1440)*1440+ +e.target.value;render()};
+$("ys").oninput=e=>{cur="y";stopAuto();const y=new Date(START+Math.floor(T/1440)*864e5).getUTCFullYear();T=Math.round((Date.UTC(y,0,1)-START)/864e5+ +e.target.value)*1440+T%1440;render()};
+$("apply").onclick=()=>{const t=(Date.UTC(+$("fy").value,+$("fm").value-1,+$("fd").value)-START)/864e5;T=Math.round(t)*1440+$("fh").value*60+ +$("fi").value;render()};
+$("now").onclick=()=>{const n=new Date(Date.now()+offAt(CITY[3],Date.now())*6e4);T=Math.round((Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate())-START)/864e5)*1440+n.getUTCHours()*60+n.getUTCMinutes();render()};
+$("m1").onclick=()=>{mode=1;$("m1").className="on";$("m2").className="";render()};
+$("m2").onclick=()=>{mode=2;$("m2").className="on";$("m1").className="";render()};
+$("fs").onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+$("bGo").onclick=bBuild;$("eclPrev").onclick=()=>{eclEns();eclGo([...ECL].reverse().find(e=>e.jd<ECLJD-.01))};$("eclNext").onclick=()=>{eclEns();eclGo(ECL.find(e=>e.jd>ECLJD+.01))};$("eclList").onclick=ev=>{const j=ev.target&&ev.target.getAttribute&&ev.target.getAttribute("data-j");if(j){eclEns();eclGo(ECL.find(e=>String(e.jd)==j))}};$("cardA").onclick=()=>showScreen("A");$("cardB").onclick=()=>showScreen("B");$("cardH").onclick=()=>showScreen("H");$("bBack").onclick=()=>showScreen("home");for(const k of["c","y","d"])$(BAB[k]).onclick=()=>bStart(k);
+$("bdr").oninput=e=>{bStop();TB=+e.target.value*1440+TB%1440;renderBirthTab()};
+$("bys").oninput=e=>{bStop();const y=new Date(START+Math.floor(TB/1440)*864e5).getUTCFullYear();TB=Math.round((Date.UTC(y,0,1)-START)/864e5+ +e.target.value)*1440+TB%1440;renderBirthTab()};
+$("btr").oninput=e=>{bStop();TB=Math.floor(TB/1440)*1440+ +e.target.value;renderBirthTab()};$("lang").value=LG;$("lang").onchange=e=>{try{localStorage.setItem("kk-lang",e.target.value)}catch(_){}applyLang(e.target.value)};applyLang(LG);$("now").click();showScreen("home");
 
-<section id="faq"><div class="in"><h2>वारंवार विचारले जाणारे प्रश्न</h2><p class="sub"></p>
-<details><summary>गणना किती अचूक आहे?</summary><p>सोप्या कक्षा-सूत्रांनी ब्राउझरमध्येच गणना होते. अचूकता सुमारे १–२ कला आहे. महत्त्वाच्या निर्णयांसाठी पंचांग पडताळावे.</p></details>
-<details><summary>कोणता अयनांश वापरला आहे?</summary><p>निरयण लाहिरी अयनांश, तुम्ही निवडलेल्या शहरासाठी (१४ शहरे), भारतीय प्रमाण वेळेनुसार.</p></details>
-<details><summary>राहू-केतू कोणते?</summary><p>मध्यम (mean) राहू वापरला आहे. केतू त्याच्या समोर १८०° वर आहे. दोन्ही नेहमी वक्री दाखवले जातात.</p></details>
-<details><summary>इंटरनेट लागते का?</summary><p>गणना फोनवरच होते. फक्त देवनागरी फॉन्ट इंटरनेटवरून येतो, तो नसल्यास सिस्टीम फॉन्ट वापरला जातो.</p></details></div></section>
-
-<section class="cta" id="get"><div class="in"><h2 style="color:#f7dfa0">आजच अनुभव घ्या</h2><p>वेब अ‍ॅप थेट उघडा, किंवा फोनच्या ब्राउझरमध्ये "Add to Home screen" निवडा.</p><a class="btn alt" style="background:#c79a3a;color:#2a1606" href="app/">अ‍ॅप उघडा</a></div></section>
-<footer><a href="privacy.html">गोपनीयता</a> · <a href="about.html">आमच्याबद्दल</a> · <a href="contact.html">संपर्क</a><br>ॐ वैदिक कालचक्र कुंडली · ही गणना माहितीसाठी आहे, भविष्यकथनासाठी नाही.</footer>
-</body></html>
+if("serviceWorker"in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>

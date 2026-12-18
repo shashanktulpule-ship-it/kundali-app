@@ -1,9 +1,4 @@
-# वैदिक कालचक्र कुंडली – संपूर्ण वेबसाइट
-
-फाइल्स: index.html (मुख्य), app/ (टाईम-लॅप्स कुंडली), ephemeris.html (ग्रह तक्ता), guide/grah/rashi/about/contact/privacy.html, kundali.js, style.css.
-
-## GitHub Pages वर लाइव्ह करणे
-1. रिपॉझिटरीत सर्व फाइल्स (फोल्डरसह) मूळ पातळीवर अपलोड करा. जुन्या फाइल्स बदला.
-2. Settings → Pages → Branch: main, folder: / (root) → Save.
-3. 1–2 मिनिटांनी https://USERNAME.github.io/REPO/ उघडा.
-4. contact.html मध्ये your-email@example.com बदला. sitemap.xml व robots.txt मध्ये YOUR-USERNAME / YOUR-REPO बदला.
+# ज्योतिष संकेत – वेबसाइट
+index.html = संपूर्ण अ‍ॅप (स्वतःचे लँडिंग पान). privacy.html = गोपनीयता धोरण. manifest/sw/icons = फोनवर 'Add to Home screen' आणि ऑफलाइनसाठी.
+GitHub Pages: Settings > Pages > Branch main, folder / (root).
+बदला: privacy.html मधील your-email@example.com, तसेच sitemap.xml आणि robots.txt मधील YOUR-USERNAME / YOUR-REPO.
